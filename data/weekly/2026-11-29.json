@@ -1,0 +1,211 @@
+{
+ "overview": "The week's dominant thread was AI data centers colliding with regulated grids and local politics. Alberta, TVA, Texas, Ohio, Aurora and the NextEra–Dominion review each set a different rule for who pays for large loads and where they may locate, and EIA proposed the first mandatory facility-level survey of data center energy use. A second thread was supply policy used as a weapon or a shield: the DRC's cobalt export halt, Russia's buckwheat ban, USTR's proposed Section 301 tariffs and the Nvidia shipment pause. Meanwhile ESG rules and corporate climate targets were softened or reinterpreted across Australia, the US, the EU, California and shipping.",
+ "patterns": [
+  {
+   "title": "Large-load cost allocation and siting become explicit policy instruments",
+   "explanation": "Within one week, jurisdictions chose sharply different ways to handle AI-driven load. Alberta would make developers self-fund their wires and adds setbacks. TVA charges about $1.5M per MW of requested capacity, priced by cohort. Texas lifted a freeze just before a governor who promises limits takes office. Ohio approved off-grid gas over a local vote, and Aurora passed a moratorium. Because thresholds (1, 5 and 10 MW) and effective dates are discrete and staggered, this is unusually clean variation for studying interconnection timing, facility location and self-supply versus grid choices. The EIA-872 survey and the MIT health-damage study add measurement on both the load side and the externality side.",
+   "item_ids": [
+    "2026-11-23#1",
+    "2026-11-24#3",
+    "2026-11-25#1",
+    "2026-11-25#2",
+    "2026-11-26#2",
+    "2026-11-27#3",
+    "2026-11-28#2",
+    "2026-11-29#2"
+   ]
+  },
+  {
+   "title": "Discretionary, state-driven supply shocks with uncertain reopening",
+   "explanation": "Several disruptions this week came from policy rather than nature, and their restart terms are themselves random. Examples are the DRC's cobalt ban followed by a quota, Russia's buckwheat ban with an EAEU leakage channel, Nvidia's blanket halt after a licence rule, and Section 301 rates that depend on negotiations. Firm responses are already visible: Suzuki shifting to domestic LFP, and ACEA lobbying to delay localisation rules. These shocks are better modeled as procurement and stockpiling under regime uncertainty, or as cartel-like supply management, than as one-time capacity losses.",
+   "item_ids": [
+    "2026-11-24#1",
+    "2026-11-28#5",
+    "2026-11-27#1",
+    "2026-11-26#1",
+    "2026-11-26#5",
+    "2026-11-29#3"
+   ]
+  },
+  {
+   "title": "Western midstream and circular capacity: built, then idled or divested",
+   "explanation": "BASF is selling its new battery recycling business to a specialist and idling cathode plants, and Albemarle has mothballed all of Kemerton while saying it preserves optionality. IRENA finds that price-only renewable auctions failed most often when input shocks hit. China, by contrast, is tightening producer responsibility and battery traceability to channel recycling feedstock. Together these are cases for real-options models of operate, idle or exit decisions, and for the gap between firm-optimal capacity and the supply security governments want.",
+   "item_ids": [
+    "2026-11-23#4",
+    "2026-11-28#3",
+    "2026-11-29#4",
+    "2026-11-23#2"
+   ]
+  },
+  {
+   "title": "Disclosure rules and climate targets loosened or reinterpreted",
+   "explanation": "Regulators and firms trimmed sustainability commitments without formally abandoning them. Examples: Australia's proposed drop of mandatory climate reporting for Group 3 firms and its industry-average Scope 3; DOL's ERISA reversal; the EU Taxonomy simplification; CMA CGM conceding 2050; CAA seeking an SB 54 exemption to 2030; and Cargill lobbying against the EUDR while claiming readiness. Self-reported progress such as Primark's 21% Scope 3 cut and Michelin's deforestation-free claim mixes real change with measurement and activity effects. For OM researchers, the question is when disclosure changes operations and when it only changes labels.",
+   "item_ids": [
+    "2026-11-23#3",
+    "2026-11-24#2",
+    "2026-11-27#5",
+    "2026-11-25#3",
+    "2026-11-25#4",
+    "2026-11-26#4",
+    "2026-11-28#4",
+    "2026-11-27#4"
+   ]
+  }
+ ],
+ "developing": [
+  {
+   "title": "IMO Net-Zero Framework vote",
+   "update": "Talks resume in London around 30 November, with four rival proposals ranging from protecting the framework to reopening it. US threats against supporters are unresolved, and CMA CGM has already said it will miss 2050. Watch whether the emissions charge survives; that outcome is the event date for studies of newbuild orders and fuel choice.",
+   "item_ids": [
+    "2026-11-23#5",
+    "2026-11-29#1",
+    "2026-11-25#3"
+   ]
+  },
+  {
+   "title": "DRC cobalt export halt and 2027 quota",
+   "update": "The four-month ban starts 30 November, and Chinese refined cobalt prices jumped above 300,000 yuan/t. Watch for the separate decision setting restart volumes and quota allocation, and whether downstream buyers actually pay the higher prices.",
+   "item_ids": [
+    "2026-11-24#1"
+   ]
+  },
+  {
+   "title": "Data center grid-access politics heading into January",
+   "update": "Texas is clearing more than 1,800 stalled large-load projects before Governor-elect Hinojosa takes office. Virginia's regulator reportedly must rule on NextEra–Dominion by 11 January. Alberta's Bill 42 is still pending. Developers are racing to file before rules tighten, so expect a spike in approvals and filings.",
+   "item_ids": [
+    "2026-11-27#3",
+    "2026-11-29#2",
+    "2026-11-23#1",
+    "2026-11-25#2"
+   ]
+  },
+  {
+   "title": "Container freight: high rates as congestion persists",
+   "update": "Far East–USEC spot rates are about 4x year on year and easing slowly. DHL says 3.6m TEU is idled at congested ports and the backlog will last into early summer 2027. Watch 2027 contract tenders and the East–West Coast spread as capacity returns.",
+   "item_ids": [
+    "2026-11-24#5",
+    "2026-11-27#2"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Racing the regime: anticipated tightening and the timing of large-load interconnection requests",
+   "question": "When data center developers expect stricter siting or cost-allocation rules, do they speed up interconnection filings and approvals, and do these rushed requests convert into energized load at lower rates (that is, are they more speculative) than requests filed under stable rules?",
+   "why_now": "Texas offers a rare sequence of policy dates for the same queue: a freeze in August, partial tightening in October, a reversal in November, and a known regime change in January. Aurora shows a firm abandoning a project even though it was grandfathered. TVA's cohort pricing and Alberta's 10 MW designation add explicit thresholds and repricing dates. EIA-872 will later supply facility-level consumption to check which requests actually materialize.",
+   "data": "ERCOT large-load interconnection status reports and PUCT dockets (request date, MW, status), with LBNL Queued Up and PJM load forecasts for comparison regions. EIA-930 balancing-authority load and EIA-861 utility sales to track realized load. TVA 10-K/10-Q disclosures of large-load cohorts. AESO large-load connection lists and AUC proceedings. Municipal moratorium resolutions (e.g., Aurora R2026-146) dated from council records.",
+   "identification": "Event study of monthly ERCOT request counts and MW around each announcement date, compared with PJM and other regions that had no freeze, using difference-in-differences to net out the national AI demand trend. Test for speculation by comparing later withdrawal and energization rates of cohorts filed in the pre-January window against earlier cohorts. Look for bunching just below the size thresholds (TVA 5 MW, Alberta 10 MW). Main threat: developers file duplicate, placeholder requests across many jurisdictions at once, so queue entries measure options rather than projects. A second threat is that hyperscaler capex announcements coincide with the policy dates. Address both by matching requests to developer identity and by testing for cross-state substitution.",
+   "literature": "Real-options logic from 'Lumpy Capacity Investment and Disinvestment Dynamics' and 'Political Uncertainty and the Timing of Mass Layoffs' predicts that an expected future restriction can either accelerate or delay investment. 'Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty' frames the cross-jurisdiction spreading of requests. 'Bunching with the Stars: How Firms Respond to Environmental Certification' provides the threshold-bunching method.",
+   "item_ids": [
+    "2026-11-27#3",
+    "2026-11-25#2",
+    "2026-11-25#1",
+    "2026-11-23#1",
+    "2026-11-26#2",
+    "2026-11-29#2"
+   ]
+  },
+  {
+   "title": "Procurement under a repeated export ban: cobalt inventories, chemistry substitution and supplier switching",
+   "question": "How did Chinese cathode and battery makers respond to the DRC's February 2025 ban and the November 2026 ban plus quota: inventory build-up, origin switching (e.g., Indonesian MHP), or a shift toward low-cobalt or cobalt-free chemistries? Does the response depend on how uncertain the restart terms are, rather than on the size of the supply cut?",
+   "why_now": "There are now two bans separated by a quota period. The first followed a price slump and the second follows a 31% price drop, which allows comparison across shocks with different expectations. In parallel, firms like Suzuki are moving to LFP partly for supply security, so chemistry substitution may be observable.",
+   "data": "UN Comtrade and China customs monthly imports of cobalt intermediates and refined cobalt by origin (HS 2605, 8105, 2822). SMM/Benchmark cobalt price series. Inventory days and raw-material balances from annual and quarterly reports of Chinese listed cathode and precursor makers (CSMAR/Wind). China Automotive Battery Innovation Alliance monthly installations by chemistry (LFP vs NMC). USGS Mineral Commodity Summaries for DRC production.",
+   "identification": "Event study around both ban dates, with treatment intensity given by each firm's pre-period cobalt share of cathode output and its DRC origin share. Compare inventory and origin-switching responses across the two episodes, and around the separate restart announcement, to separate the effect of the supply cut from the effect of uncertainty about restart terms. Main threat: the bans may be timed endogenously to price troughs (supply management), so price movements partly reflect the DRC's information rather than the shock. Smuggling and re-routed origins also contaminate the trade data. Use mine-level CMOC disclosures and mirror statistics as checks.",
+   "literature": "'Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty' gives the framework for diversification versus concentration under policy risk. 'Blockchain for Supply Chain Traceability: Business Requirements and Critical Success Factors' is relevant to verifying origin when leakage undermines official trade flows.",
+   "item_ids": [
+    "2026-11-24#1",
+    "2026-11-26#5",
+    "2026-11-28#3"
+   ]
+  },
+  {
+   "title": "Real cuts or accounting? Decomposing Scope 3 reductions when firms switch to supplier-specific data",
+   "question": "How much of reported Scope 3 declines comes from three sources: methodology changes (moving from spend-based to supplier-specific primary data), lower activity, and genuine supplier emissions-intensity improvements? Does adopting primary data cause supplier-level decarbonization, or does it only move the reported baseline?",
+   "why_now": "Primark's 21% cut explicitly mixes all three drivers. Australia's Productivity Commission proposes letting firms use industry averages instead of supplier data for Scope 3. The EU Taxonomy revision creates a parallel relabelling problem. Regulators are actively deciding how much measurement precision to require, so evidence on whether primary data changes behavior is directly policy-relevant.",
+   "data": "CDP climate change and supply chain modules (Scope 3 calculation-method fields, restatements, supplier responses), retailer and apparel sustainability reports, the SBTi target dashboard (absolute versus intensity targets, base years), and revenue or COGS from Compustat as activity proxies. NGER data are available as an Australian cross-check.",
+   "identification": "Use an index decomposition (activity, intensity, method) for each reporting firm. Then run a staggered difference-in-differences using the year a buyer switches a category to supplier-specific data, and test whether its CDP-reporting suppliers' Scope 1–2 intensities bend afterwards relative to suppliers of non-switching buyers. Main threat: firms choose to switch methods when the switch flatters results or when suppliers are already decarbonizing, so the switch timing is endogenous. Mitigate with pre-trends, buyer-imposed supplier programs as an instrument, and placebo tests on categories that were not switched.",
+   "literature": "Builds on 'Organizing Buyer‐Side Scope 3 Governance: Sensemaking in Supply Network Decarbonization' and 'Customer base environmental disclosure and supplier greenhouse gas emissions: A signaling theory perspective' for the buyer-to-supplier mechanism. 'Are Firms Voluntarily Disclosing Emissions Greener?' addresses selection into disclosure. 'Market Reaction to Mandatory Nonfinancial Disclosure' and '\"Glossy Green\" Banks: The Disconnect Between Environmental Disclosures and Lending Activities' cover the gap between disclosure and real activity.",
+   "item_ids": [
+    "2026-11-28#4",
+    "2026-11-23#3",
+    "2026-11-27#5"
+   ]
+  }
+ ],
+ "watch": [
+  "IMO talks in London from about 30 Nov: whether the Net-Zero Framework's excess-emissions charge is adopted, diluted or postponed again.",
+  "DRC cobalt export halt takes effect 30 Nov: SMM refined cobalt prices and any ARECOMS announcement on restart quotas.",
+  "EIA-872 Federal Register notice (2026-24077, published 27 Nov) opens comments on the data center survey design. Australia's Productivity Commission submissions close 18 Dec. The EUDR applies to large and medium firms from 30 Dec.",
+  "Texas large-load approvals before the January governor transition. USTR Section 301 comments due 5 Jan. Virginia's ruling on NextEra–Dominion reportedly due by 11 Jan."
+ ],
+ "items": {
+  "2026-11-23#1": "Alberta's Bill 42 would make data centres of 10 MW or more pay for their own power infrastructure and would add province-wide siting limits",
+  "2026-11-23#2": "China's 2026 rules for recycling EV traction batteries require full lifecycle tracking and make battery and EV makers responsible for recycling",
+  "2026-11-23#3": "Australia's Productivity Commission recommends not extending mandatory climate reporting to mid-sized 'Group 3' companies",
+  "2026-11-23#4": "BASF agrees to sell its battery recycling business, including the Schwarzheide black mass plant, to cylib",
+  "2026-11-23#5": "IMO enters two weeks of critical talks on whether to adopt its Net-Zero Framework for shipping emissions",
+  "2026-11-24#1": "DRC to halt all cobalt exports for four months from November 30, 2026, and caps 2027 exports at 65,250 tonnes",
+  "2026-11-24#2": "US Labor Department proposes removing ESG tiebreaker and participant-preference provisions from ERISA investment rule",
+  "2026-11-24#3": "Ohio Power Siting Board approves 800 MW off-grid gas plant for Ashville data center after 81% of local voters opposed the deal",
+  "2026-11-24#4": "Dell, Lenovo, Supermicro and HPE reportedly raise AI server prices 25–45% after contracts are signed, citing memory shortage",
+  "2026-11-24#5": "Far East–US East Coast spot container rates reach $10,901 per FEU, up 297.8% year over year, as capacity grows",
+  "2026-11-25#1": "TVA books $1.7B from an unnamed data center under its new large-load tariff, priced at about $1.5M per MW",
+  "2026-11-25#2": "Vantage abandons its 500 MW Trident site the night Aurora, Colorado, passes a data center moratorium",
+  "2026-11-25#3": "CMA CGM's CEO says the carrier will not meet its 2050 net-zero goal 'in current circumstances'",
+  "2026-11-25#4": "California's packaging PRO says producers will miss SB 54's 2027 source-reduction target and seeks an exemption to 2030",
+  "2026-11-25#5": "J.B. Hunt asks the STB to reject the UP–Norfolk Southern merger, disputing its projected 1.2 million truck-to-rail conversions",
+  "2026-11-26#1": "USTR proposes Section 301 tariffs of 15–35% on 14 economies over 'structural excess capacity' in manufacturing",
+  "2026-11-26#2": "EIA proposes mandatory annual Data Center Energy Consumption Survey (Form EIA-872) for facilities of 1 MW and above",
+  "2026-11-26#3": "Flooding in Thailand's eastern industrial belt cuts October vehicle output 35% to a six-year low",
+  "2026-11-26#4": "Earthsight probe: Cargill publicly backs EU Deforestation Regulation while lobbying to weaken and delay it",
+  "2026-11-26#5": "Suzuki to develop LFP batteries with Japan's Eliiy Power amid worries over reliance on China",
+  "2026-11-27#1": "Nvidia reportedly pauses server shipments to Malaysia, Singapore, Thailand and Indonesia after new US export-licence rule",
+  "2026-11-27#2": "DHL: ocean container rates up 138% year on year as port congestion idles 3.6m TEUs",
+  "2026-11-27#3": "Texas resumes approvals for 1,800+ stalled large-load projects, mostly data centers, before governor transition",
+  "2026-11-27#4": "Michelin claims 100% deforestation-free natural rubber sourcing worldwide, extending EUDR standard beyond Europe",
+  "2026-11-27#5": "European Commission adopts two delegated acts simplifying EU Taxonomy technical criteria",
+  "2026-11-28#1": "EU and CPTPP members set up a joint Supply Chain Early Warning Network",
+  "2026-11-28#2": "MIT-led study estimates data center electricity demand linked to about 650 US premature deaths in 2023",
+  "2026-11-28#3": "Albemarle's idled Kemerton lithium refinery shows the 'post-construction' problem facing Western mineral processing",
+  "2026-11-28#4": "Primark reports a 21% Scope 3 cut, crediting lower supplier emissions, more primary factory data and lower order volumes",
+  "2026-11-28#5": "Russia bans buckwheat exports for six months after drought-hit harvest and rising prices",
+  "2026-11-29#1": "IMO resumes talks in London on global carbon charge and fuel standard for shipping after 2025 postponement",
+  "2026-11-29#2": "NextEra–Dominion merger, pitched on AI data-center growth, faces regulators focused on rising PJM power bills",
+  "2026-11-29#3": "ACEA asks EU to delay 'made in EU' battery component rules for trucks until supply is proven, citing likely shortfall before 2035",
+  "2026-11-29#4": "IRENA report: lowest-price renewable auctions suffered most from 2020–2026 supply shocks; urges indexation and multi-criteria scoring"
+ },
+ "dataset_candidates": [
+  {
+   "name": "Trase supply chain data",
+   "mentions": 4
+  },
+  {
+   "name": "Global Forest Watch tree cover loss data",
+   "mentions": 3
+  },
+  {
+   "name": "CISA ICS security advisories",
+   "mentions": 2
+  },
+  {
+   "name": "NESO Transmission Entry Capacity (TEC) Register",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat Comext trade database",
+   "mentions": 2
+  },
+  {
+   "name": "IMO Data Collection System (DCS) fuel consumption reports",
+   "mentions": 2
+  },
+  {
+   "name": "Drewry World Container Index",
+   "mentions": 2
+  },
+  {
+   "name": "Shanghai Containerized Freight Index (SCFI)",
+   "mentions": 2
+  }
+ ]
+}
