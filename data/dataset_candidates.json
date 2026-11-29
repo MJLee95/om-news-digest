@@ -239,9 +239,10 @@
   "name": "Eurostat Comext trade database",
   "first_seen": "2026-10-20",
   "items": [
-   "2026-10-20#5"
+   "2026-10-20#5",
+   "2026-11-29#3"
   ],
-  "last_seen": "2026-10-20"
+  "last_seen": "2026-11-29"
  },
  "colorado caa producer responsibility program plan and fee schedule": {
   "name": "Colorado CAA producer responsibility program plan and fee schedule",
@@ -1610,9 +1611,10 @@
   "name": "IMO Data Collection System (DCS) fuel consumption reports",
   "first_seen": "2026-11-23",
   "items": [
-   "2026-11-23#5"
+   "2026-11-23#5",
+   "2026-11-29#1"
   ],
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-11-29"
  },
  "shanghai metals market refined cobalt price series": {
   "name": "Shanghai Metals Market refined cobalt price series",
@@ -1831,5 +1833,29 @@
    "2026-11-28#5"
   ],
   "last_seen": "2026-11-28"
+ },
+ "eu mrv (thetis-mrv) ship emissions data": {
+  "name": "EU MRV (THETIS-MRV) ship emissions data",
+  "first_seen": "2026-11-29",
+  "items": [
+   "2026-11-29#1"
+  ],
+  "last_seen": "2026-11-29"
+ },
+ "aures ii renewable energy auction database": {
+  "name": "AURES II renewable energy auction database",
+  "first_seen": "2026-11-29",
+  "items": [
+   "2026-11-29#4"
+  ],
+  "last_seen": "2026-11-29"
+ },
+ "uk contracts for difference allocation round results": {
+  "name": "UK Contracts for Difference allocation round results",
+  "first_seen": "2026-11-29",
+  "items": [
+   "2026-11-29#4"
+  ],
+  "last_seen": "2026-11-29"
  }
 }
