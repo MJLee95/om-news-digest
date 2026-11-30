@@ -1,0 +1,403 @@
+{
+ "intro": "Today's issue covers five policy and market shocks. Shipping's global carbon price is losing support, EU deforestation rules are reshaping soymeal trade, Thailand is moving to choke the inputs to Myanmar's rare earth mines, Gazprom wants to repurpose idle pipeline assets to power data centers, and Spanish growers are destroying lettuce in the field to prop up prices.",
+ "items": [
+  {
+   "candidate_id": 123,
+   "headline": "Panama reportedly joins Saudi Arabia and US in opposing IMO global shipping carbon price",
+   "theme": "Logistics Decarbonization",
+   "original_url": "",
+   "summary": "A Financial Times item dated 30 November 2026 reports that Panama has aligned with Saudi Arabia and the US against the International Maritime Organization's (IMO) global shipping carbon charge. The details of Panama's latest move were not available. In October 2025, IMO members voted 57 to 49 to delay the Net-Zero Framework by a year, on a Saudi motion reportedly backed by the US, UAE and China.",
+   "background": "The Net-Zero Framework would combine a global fuel standard with a carbon price on ships whose emissions exceed a set limit. Ships over 5,000 gross tonnes would have to cut greenhouse gas intensity by 30% by 2035 and 65% by 2040, against 2008 levels. Before the October 2025 vote, the US campaigned against the measure and threatened sanctions and tariffs on supporters. Earlier, at MEPC 84, a US-led coalition including Panama, Saudi Arabia, Liberia and Argentina pushed the IMO to consider alternative proposals and set up a working group.",
+   "problem": "Carriers face open-ended uncertainty over whether a binding global carbon price and fuel standard will exist at all. That uncertainty bears on decisions with 20-plus-year horizons: dual-fuel newbuilds, retrofits, alternative-fuel offtake contracts and speed and routing choices. A coalition that includes major flag states weakens the prospect of a uniform global rule. Regional regimes may then fill the gap instead.",
+   "where_why": "The friction sits at the multilateral rule-making stage. Adoption needs broad agreement, and flag states earn revenue from registering ships. A flag state that holds out can attract tonnage if a charge is later applied unevenly. Geopolitical pressure (tariff and sanction threats) also shifts countries' votes. For firms, the result is regulatory uncertainty layered onto capital-intensive, irreversible fleet investment.",
+   "stakeholders": [
+    {
+     "name": "Ocean carriers and shipowners",
+     "stake": "Need a clear signal before committing capital to alternative-fuel vessels; a carbon price would raise operating costs for older, less efficient tonnage"
+    },
+    {
+     "name": "Flag registries such as Panama and Liberia",
+     "stake": "Registry revenue and competitiveness depend on how costly it is to fly their flag under any new regime"
+    },
+    {
+     "name": "US and Saudi governments",
+     "stake": "Oppose a global levy on trade and on fossil fuel demand"
+    },
+    {
+     "name": "Alternative-fuel producers and ports",
+     "stake": "Investment in green fuel supply depends on a binding demand signal from shipping"
+    },
+    {
+     "name": "Cargo owners",
+     "stake": "Face pass-through of any carbon cost, and also pressure to cut their own scope 3 emissions"
+    }
+   ],
+   "hints": [
+    "Real-options models of fleet investment, where the probability that the regulation is adopted is itself the state variable",
+    "Compare orderbook fuel choices before and after the October 2025 delay as an event-style shock",
+    "Flag-of-convenience switching: watch whether reflagging patterns move with expected regulatory stringency"
+   ],
+   "data_leads": "Clarksons or IHS orderbook data (commercial). Public alternatives: the EU MRV shipping emissions database, the IMO GISIS fuel consumption data, and NOAA AIS tracks for speed and routing.",
+   "keywords": [
+    "maritime policy",
+    "regulatory uncertainty",
+    "capacity investment under uncertainty",
+    "fleet turnover",
+    "corporate lobbying"
+   ],
+   "dataset_candidates": [
+    "EU MRV (THETIS) ship emissions data",
+    "IMO GISIS fuel oil consumption database"
+   ],
+   "datasets": [
+    "noaa_ais"
+   ],
+   "related": [
+    {
+     "title": "Mitigating the financial risk behind emission cap compliance: A case in maritime transportation",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13837",
+     "cites": 21,
+     "why": "Models how ocean carriers manage the financial risk of complying with the IMO 2020 sulfur cap, a direct template for carbon-cap compliance under uncertainty."
+    },
+    {
+     "title": "Vessel sharing and its impact on maritime operations and carbon emissions",
+     "journal": "Production and Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1111/poms.13730",
+     "cites": 45,
+     "why": "Quantifies how vessel-sharing coordination changes emissions and service, an operational lever that matters more if carbon is priced."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbG1aeXdLTldINndwVmZaTHRvY0xfdGVvQ2dPd1pvOGZKZDVabmdMS19FRmptSjJVWXVYMTZIWjJRX1R0QmFRMlBHeWdPWXNuZzZFT0pwSmtMVFdPTThWeUJFMTFmRmRzNURfY0l4ZVBrR3JQaEdDOURxaTRXY01BV082N3k?oc=5",
+   "follows": [
+    {
+     "id": "2026-11-23#5",
+     "label": "Nov 23 · IMO enters two weeks of critical talks on whether to adopt its Net-Zero Framewor"
+    },
+    {
+     "id": "2026-11-29#1",
+     "label": "Nov 29 · IMO resumes talks in London on global carbon charge and fuel standard for shippi"
+    }
+   ],
+   "source": "Financial Times",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 97,
+   "headline": "Argentina positions soymeal for EU market as deforestation rules threaten Brazilian exports",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "",
+   "summary": "Reuters reports that Argentine soymeal is gaining an edge over Brazilian supply in the EU ahead of the EU Deforestation Regulation (EUDR), which starts on 30 December. Price premium figures could not be verified. In an earlier October 2026 Reuters story, FEFAC (the European feed industry federation) warned that up to 4 million tons of Brazilian soymeal (about 17% of its exports) could be shut out. Argentina's crushers chamber said it can 'easily fill that gap'.",
+   "background": "The EUDR requires importers to prove that products are not linked to land cleared after 2020, with penalties for non-compliance. FEFAC rates Brazil 'medium' risk, citing hurdles in Mato Grosso, and rates Argentina and Paraguay 'low' risk. It expects nearly all Argentine soymeal in the first half of 2027 to comply. Brazil exported a record 23.3 million tons in 2025. Argentina, the world's largest soymeal exporter, shipped about 27 million tons last year, roughly a quarter of it to Southeast Asia. CIARA-CEC puts Brazil's possible losses at 5 to 6 million tons. Brazil's growers group Aprosoja says the law unfairly targets Brazil.",
+   "problem": "A due-diligence rule is acting like a country-level sourcing restriction. EU buyers may pay more for supply that is easier to verify, whether or not individual Brazilian lots are deforestation-free. Brazilian volume may simply be diverted to non-EU buyers. The open questions are how much of the price and volume shift reflects real deforestation risk, and how much reflects the cost of traceability.",
+   "where_why": "The problem arises at the importer's compliance stage. Proving origin requires geolocation traceability back to farm level, through crushers and traders. Information asymmetry about upstream land use, combined with liability falling on the importer, makes buyers favor whole origins with low risk ratings. That creates a premium for verifiability, and possibly trade diversion as volumes are reshuffled across destinations.",
+   "stakeholders": [
+    {
+     "name": "EU feed compounders and importers",
+     "stake": "Want compliant supply at low cost and bear the penalties for non-compliance"
+    },
+    {
+     "name": "Argentine crushers (CIARA-CEC)",
+     "stake": "Can gain EU market share and price premia"
+    },
+    {
+     "name": "Brazilian soy growers (Aprosoja)",
+     "stake": "Risk losing EU access or receiving discounted prices, especially in Mato Grosso"
+    },
+    {
+     "name": "Commodity traders",
+     "stake": "Must invest in segregation and traceability systems, or redirect flows to other markets"
+    },
+    {
+     "name": "Southeast Asian buyers",
+     "stake": "May face tighter Argentine supply, or cheaper diverted Brazilian meal"
+    }
+   ],
+   "hints": [
+    "Treat the EUDR start date and FEFAC's country risk tiers as a natural experiment for origin-level price spreads",
+    "Trade diversion lens: does Brazilian meal shift toward Asia as Argentine meal shifts toward the EU?",
+    "Multi-tier agency: who in the crusher–trader–importer chain actually bears the cost of traceability?"
+   ],
+   "data_leads": "UN Comtrade and Eurostat Comext for bilateral soymeal flows by month. Argentine and Brazilian export price series from national agriculture ministries. FEFAC country risk assessments.",
+   "keywords": [
+    "deforestation",
+    "mandatory due diligence",
+    "trade diversion",
+    "multi-tier traceability",
+    "sourcing restrictions"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext monthly trade data",
+    "Trase supply chain deforestation data"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier",
+     "journal": "Journal of Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.jom.2015.11.001",
+     "cites": 724,
+     "why": "Shows how first-tier suppliers act as agents for the lead firm's sustainability compliance, which maps onto crushers and traders under EUDR."
+    },
+    {
+     "title": "Toward “Omniscient” supply chains: Enabling and incentivizing sustainable operations",
+     "journal": "Production and Operations Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1177/10591478261493185",
+     "cites": 0,
+     "why": "Analyzes the incentives and enabling conditions for full value-chain due diligence, the core mechanism the EUDR mandates."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjZNYzh0VENCTzlIYl85T29YVnN6elUyb3VydWMxZjVzYkNiMV91SHBOX3dad1M2WEhuN014eElNc0J5LURpNk1RYTRZb0ZIZkxaZlkwTGZhdzRRendBYzZTc09HMUMxUFAyeXZCZVdxSkdVN3lRcHJfM21hVm9iQXhNMTFndnRTV1ZjRndfcDlpLXl0ZmZDcVdySHFGenpzN1l2S2FjVi1sWHBYaXRGNmp3M2trWWhNd1JKX1AyU2pMckY5UklSQmxR?oc=5",
+   "follows": [],
+   "source": "Reuters",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 92,
+   "headline": "Thailand bans exports and transit of chemicals used in Myanmar rare earth mining after river arsenic alarm",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.arabnews.com/world/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday-3014388",
+   "summary": "On 28 November 2026, Thai Prime Minister Anutin Charnvirakul said the Defence Ministry would issue a ban on Monday (30 November) on exporting chemicals used in rare earth mining in Myanmar. Reports say the ban also covers transit of the chemicals. The move follows high arsenic levels in the Kok, Sai and Ruak rivers, Mekong tributaries that flow from Myanmar's Shan State into northern Thailand.",
+   "background": "Thailand's Deputy PM said data showed Shan State mines were polluting rivers flowing into northern Thailand. Myanmar has asked for more evidence. The two countries agreed on 12 water sampling sites, with joint sampling expected in December and January. Thailand asked China for help, because much of the mines' output goes to China. A secondary source says the mines are run by private Chinese firms, which is unconfirmed. Which chemicals are listed, how the ban will be enforced, and how many mines are affected are all still unknown.",
+   "problem": "Thailand is restricting a key upstream input (processing chemicals) rather than the mineral itself, to force an environmental change across a border. If the ban binds, it could tighten supply of heavy rare earths. If it leaks through other routes or substitutes, it could fail on both its environmental and its supply goals. Downstream magnet makers face the risk of a supply shock they cannot see coming.",
+   "where_why": "The shock enters at the reagent-supply link into informal or lightly regulated mines in a conflict-affected region. Pollution there is a cross-border externality that Myanmar has little capacity or incentive to regulate. Enforcement capacity at the border, the availability of alternative chemical routes, and opaque ownership of the mines determine whether this becomes a real supply disruption.",
+   "stakeholders": [
+    {
+     "name": "Northern Thai communities",
+     "stake": "Want clean water and health protection; currently need alternative water sources"
+    },
+    {
+     "name": "Myanmar mine operators (reportedly Chinese-run)",
+     "stake": "Lose access to processing inputs or face higher costs through other routes"
+    },
+    {
+     "name": "Chinese rare earth processors and magnet makers",
+     "stake": "Depend on Myanmar heavy rare earth feedstock"
+    },
+    {
+     "name": "Thai government",
+     "stake": "Wants to stop the pollution without a diplomatic rupture with Myanmar and China"
+    },
+    {
+     "name": "Thai chemical exporters",
+     "stake": "Lose sales"
+    }
+   ],
+   "hints": [
+    "Input-side export controls as a lever over an upstream externality: compare with sanctions spillover channels",
+    "Cascading disruption: trace the reagent → Myanmar ore → Chinese separation → magnet chain and look for nexus nodes",
+    "Watch for leakage: do chemical exports from other neighbors of Myanmar rise after the ban?"
+   ],
+   "data_leads": "UN Comtrade for Thai chemical exports to Myanmar and Myanmar rare earth exports to China. China customs monthly rare earth import data. USGS Mineral Commodity Summaries for heavy rare earth supply context.",
+   "keywords": [
+    "export controls",
+    "raw material security",
+    "cascading disruptions",
+    "air pollution externalities",
+    "supplier region risk"
+   ],
+   "dataset_candidates": [
+    "China General Administration of Customs rare earth import statistics",
+    "Thai Pollution Control Department river water quality monitoring"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "usgs_minerals"
+   ],
+   "related": [
+    {
+     "title": "Cascading disruptions: Impact of modularity and nexus supplier predictions",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1111/jscm.12326",
+     "cites": 36,
+     "why": "Models how disruptions ripple through supply networks via nexus suppliers, relevant to a reagent shock propagating to magnet makers."
+    },
+    {
+     "title": "Undiversity, Inequity, and Exclusion in Supply Chains: The Unintended Fallout of Economic Sanctions and Consumer Boycotts",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478231226021",
+     "cites": 32,
+     "why": "Identifies channels through which sanctions spill over to supply chain members beyond the intended target, as an input ban on mines may."
+    }
+   ],
+   "url": "https://www.arabnews.com/world/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday-3014388",
+   "follows": [],
+   "source": "Mining.com",
+   "date": "Nov 29"
+  },
+  {
+   "candidate_id": 11,
+   "headline": "Gazprom identifies 400 MW of pilots to convert idle gas compressor stations into power plants for data centers",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+   "summary": "Reuters reported on 27 November 2026 that Gazprom has identified 400 MW of pilot projects to convert idle gas compressor stations into power plants for data centers. Officials say conversion would take about 18 months and be faster and cheaper than new builds. An Energy Ministry official said the government could assign the work to Gazprom under an existing mechanism for power-short regions where investors won't bid.",
+   "background": "Most of Russia's data centers are in the Moscow region. A September Energy Ministry estimate says data center power demand could triple to 15 GW by 2030. In September, Russia also banned Bitcoin mining in Moscow and the surrounding region to ease grid strain. Putin has proposed a public-private partnership framework to speed data center construction. A secondary source links the idle compressor stations to the halt of gas exports to Europe via Nord Stream, Yamal-Europe and Ukraine. The 400 MW is planned pilot capacity: no sites, costs or final decision have been reported.",
+   "problem": "Data center load is growing faster than grid generation and transmission in a concentrated region. The proposal repurposes stranded midstream assets as behind-the-meter or nearby generation. The trade-offs are speed against efficiency and emissions, state-assigned investment against competitive bidding, and the risk of locking data center siting to wherever stranded gas assets happen to sit.",
+   "where_why": "The problem arises at the siting and grid-connection stage. Demand is concentrated around Moscow, but the idle assets sit along export pipeline corridors. Investors won't bid in power-short regions, a market failure the government covers by assigning projects to Gazprom. Stranded capacity from lost export markets creates a cheap option to repurpose rather than build new.",
+   "stakeholders": [
+    {
+     "name": "Gazprom",
+     "stake": "Can monetize stranded compressor assets and secure domestic gas demand"
+    },
+    {
+     "name": "Data center developers",
+     "stake": "Want fast, reliable power; may have to site near pipelines instead of near users"
+    },
+    {
+     "name": "Russian Energy Ministry",
+     "stake": "Must meet a possible 15 GW of data center load by 2030 without destabilizing the grid"
+    },
+    {
+     "name": "Grid operator and existing consumers",
+     "stake": "Exposed to reliability strain and cost allocation from large new loads"
+    }
+   ],
+   "hints": [
+    "Brownfield vs. greenfield siting: model the value of co-locating load at stranded energy assets",
+    "Compare with US cases of data centers at retired plants or gas-fired behind-the-meter projects",
+    "Regulated assignment vs. auction: when is a state-designated builder optimal for lumpy capacity?"
+   ],
+   "data_leads": "Russian System Operator (SO UPS) regional demand data. US comparison sites from EIA-860 generator inventory and LBNL interconnection queues for co-located gas projects serving data centers.",
+   "keywords": [
+    "data center electricity demand",
+    "facility siting",
+    "gas turbines",
+    "capacity investment under uncertainty",
+    "stranded assets"
+   ],
+   "dataset_candidates": [
+    "System Operator of the Unified Energy System of Russia (SO UPS) regional consumption reports"
+   ],
+   "datasets": [
+    "eia860",
+    "lbnl_queues"
+   ],
+   "related": [
+    {
+     "title": "Online Rack Placement in Large-Scale Data Centers: Online Sampling Optimization and Deployment",
+     "journal": "Operations Research",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/opre.2025.1992",
+     "cites": 8,
+     "why": "Optimizes rack placement in data centers under power and cooling constraints, showing how power availability shapes data center operations at a finer scale."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 137,
+   "headline": "Murcia growers destroy up to 30% of lettuce crop as prices fall below production costs",
+   "theme": "Food & Agriculture",
+   "original_url": "https://valenciafruits.com/los-productores-murcianos-destruyen-hasta-un-30-de-las-lechugas-para-frenar-la-caida-de-precios/",
+   "summary": "On 30 November 2026, Murcia's producer association Proexport-AOPFH and farm cooperative federation Fecoam said growers have destroyed up to 30% of the expected lettuce crop, across all varieties, in the field. They say sale prices fell well below production costs. The 30% figure is the groups' own estimate and has not been independently checked.",
+   "background": "High temperatures and recent rain brought plantings forward by about 10 days and produced bigger heads, so harvest volumes bunched up. The groups also blame large European retailers for 'unfair practices': aggressive promotions agreed without the sector, which they say pushed prices down despite no real oversupply. Local coverage calls this a one-off rather than structural crisis. Price levels, destroyed tonnage and hectares, and the retailers involved were not reported.",
+   "problem": "Growers are withdrawing perishable supply to defend price, which creates food loss. Meanwhile, the cause is disputed. Growers point to retailer promotions and buyer power, while weather pulled harvests forward and created a timing glut. Which of the two explains the collapse matters for whether the remedy is supply coordination, contract regulation or better forecasting.",
+   "where_why": "The problem arises at the grower–retailer link for a highly perishable product with no storage buffer. Weather-driven random yield and harvest timing collide with retail promotion calendars set in advance. Many small growers face concentrated buyers, an imbalance in bargaining power. Coordinating field destruction is a collective action that is hard to sustain, because each grower is tempted to sell.",
+   "stakeholders": [
+    {
+     "name": "Murcia lettuce growers and cooperatives",
+     "stake": "Need prices above production cost; destruction sacrifices output to raise prices"
+    },
+    {
+     "name": "Large European retailers",
+     "stake": "Use promotions to drive traffic; accused of unfair practices"
+    },
+    {
+     "name": "Consumers",
+     "stake": "Benefit from low promo prices short-term; exposed to volatility"
+    },
+    {
+     "name": "Food loss policymakers",
+     "stake": "Field destruction counts against food waste goals"
+    }
+   ],
+   "hints": [
+    "Perishable newsvendor with random yield and buyer-power-driven pricing: when is destroying the crop privately optimal?",
+    "Collective supply withdrawal as a cartel-stability problem among cooperatives",
+    "Puzzle: the groups say there is 'no real oversupply' yet prices collapsed; separate promotion effects from weather timing"
+   ],
+   "data_leads": "Spain's Ministry of Agriculture (MAPA) weekly origin price observatory for lettuce. Eurostat agricultural price statistics. For a US analogue, USDA AMS Market News shipping-point prices.",
+   "keywords": [
+    "perishable inventory",
+    "random yield",
+    "produce supply chains",
+    "price floors",
+    "household food waste"
+   ],
+   "dataset_candidates": [
+    "Spain MAPA Observatorio de Precios weekly fruit and vegetable prices"
+   ],
+   "datasets": [
+    "usda_ams"
+   ],
+   "related": [
+    {
+     "title": "Great Expectations: The Moderating Effects of Supplier Service Model and Market Dynamics on Relational Contract Performance",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241277463",
+     "cites": 2,
+     "why": "Examines how market dynamics affect whether buyer–supplier relational contracts hold, relevant to grower–retailer promotion disputes."
+    }
+   ],
+   "url": "https://valenciafruits.com/los-productores-murcianos-destruyen-hasta-un-30-de-las-lechugas-para-frenar-la-caida-de-precios/",
+   "follows": [],
+   "source": "Fruitnet",
+   "date": "Nov 30"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 16,
+   "takeaway": "The paper studies online assignment of arriving jobs to resources whose limit is throughput rather than budget. The decision-maker pays assignment costs plus penalties for deviating from time-varying target rates, and the paper proposes proxy-assignment policies to minimize total cost.",
+   "connection": "Time-varying capacity targets resemble power-constrained data center load allocation, as in the Gazprom story, and also retailer–grower volume commitments under perishable supply.",
+   "title": "Online Allocation of Throughput-Constrained Resources Using Proxy Assignments",
+   "journal": "M&SOM",
+   "url": "https://doi.org/10.1287/msom.2025.0811"
+  }
+ ],
+ "thread_to_pull": "Three stories turn on control of an upstream chokepoint: flag states holding up a global carbon price, Thailand cutting off mining reagents, and the EU making market access conditional on traceability. Each shifts costs or flows without directly regulating the final product. Comparing how such input- or access-level levers leak, divert trade or get absorbed (soymeal diversion to Asia, reflagging, alternative chemical routes) could yield a common framework for indirect regulation in supply chains.",
+ "also": [
+  {
+   "title": "US bars RETN from transit, peering, and data center interconnections",
+   "url": "https://www.datacenterdynamics.com/en/news/us-bars-retn-from-transit-peering-and-data-center-interconnections/",
+   "source": "DatacenterDynamics",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Korea AI Data Center Breaks Ground Beside Coal Plant That Grid Limits Leave Underused",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGtPRVB0Y1lMTmRLRi1YYTdpaVRreE9vbVZTVVhsaUk5Q2hCSkNDUFMwUXViMkZrNVVfNWZ2LWRVU2ZVaERxTWJnWFJyaXQ0Ym9DM0drc3A0RUNHbHNKY3l4QWZnNkNZcU8taEtkZ1BvU2N4TzZFZ211anZRSTdlY0pMYXIzamUyRnc0VTFJbXAxUGVjNHJCY2JpcWVNTHFqT09WdXJEd3ppbTFCdVhHMFZSTmR6d0VUVXBLcjFVZGxWU2FhV2lrZjhtbWlKb1JKd20zbzJXaw?oc=5",
+   "source": "Tech Times",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
+   "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
+   "source": "Inside Climate News",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Macau to open 150-tonne daily food waste treatment centre in 2027",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2ZjN1ZwaDBpMkFtTGkzeDlTRU9lcXR5aHdobkVLRlNtY0tla1ZrQTN6d2JSbU5keE1YRGdjZ3U0cS1vTVBVS0ZJV2h1MVloR1BESFNQVi1QeWdXVUtoVWw5OVpLa0FHU01YQmFISmdJTTFpMDAzczhBMGtuaGRXeEthWnNGR1pVYW9DR2h5cFVkRDRPZjlz?oc=5",
+   "source": "Macau Business",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "Canadian firms are consolidating sustainability reporting around fewer frameworks, says ISF",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHB5S1JKaDk2a1ppMW15WEswN1ZtUE5NYjVxZjNoMVhXTE4waUwzQVB4dVV3WWRfSzhmZ1NCWE9jaTl2VWNNZnRGQzlQYXJjN3FDTUJpbm40S3p6ZEkzbVA1ejNudUR5cTY2ZWtjZEt6Q3ZFdl81VjNIaWZpQ2JJay14b3lOa3I3WVZuenk5bXg3d3Nfb2RlYWxyMGQwS2NYS05tdFVUYmFWeDUyM3Z6OE5aR1Nkemx5cGpGZVIzNEtoSHNndnB1SQ?oc=5",
+   "source": "Sustainability Online",
+   "theme": "ESG & Disclosure"
+  }
+ ]
+}

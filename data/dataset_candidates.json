@@ -755,9 +755,10 @@
   "name": "Eurostat Comext monthly trade data",
   "first_seen": "2026-11-01",
   "items": [
-   "2026-11-01#3"
+   "2026-11-01#3",
+   "2026-11-30#2"
   ],
-  "last_seen": "2026-11-01"
+  "last_seen": "2026-11-30"
  },
  "trase supply chain soy trade data": {
   "name": "Trase supply chain soy trade data",
@@ -1857,5 +1858,61 @@
    "2026-11-29#4"
   ],
   "last_seen": "2026-11-29"
+ },
+ "eu mrv (thetis) ship emissions data": {
+  "name": "EU MRV (THETIS) ship emissions data",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#1"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "imo gisis fuel oil consumption database": {
+  "name": "IMO GISIS fuel oil consumption database",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#1"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "trase supply chain deforestation data": {
+  "name": "Trase supply chain deforestation data",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#2"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "china general administration of customs rare earth import statistics": {
+  "name": "China General Administration of Customs rare earth import statistics",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#3"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "thai pollution control department river water quality monitoring": {
+  "name": "Thai Pollution Control Department river water quality monitoring",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#3"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "system operator of the unified energy system of russia (so ups) regional consumption reports": {
+  "name": "System Operator of the Unified Energy System of Russia (SO UPS) regional consumption reports",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#4"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "spain mapa observatorio de precios weekly fruit and vegetable prices": {
+  "name": "Spain MAPA Observatorio de Precios weekly fruit and vegetable prices",
+  "first_seen": "2026-11-30",
+  "items": [
+   "2026-11-30#5"
+  ],
+  "last_seen": "2026-11-30"
  }
 }

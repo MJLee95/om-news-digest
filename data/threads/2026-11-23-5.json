@@ -9,88 +9,162 @@
     "2026-11-29#1"
    ],
    "note": "New thread, opened by coverage of the IMO's return to London (MEPC 85 from 30 Nov 2026) for a renewed attempt to adopt the Net-Zero Framework after the October 2025 one-year postponement. The working group that ended 27 Nov failed to agree a text, so adoption next week looks unlikely."
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    "2026-11-30#1"
+   ],
+   "note": "The new FT item (30 Nov 2026) reports that Panama, which voted for the NZF in April 2025 and had not declared its position as of 26 Nov, has aligned with the US and Saudi Arabia against the carbon charge as MEPC 85 opened. That weakens the case for adoption on 4 December. The research notes also confirm the 'four proposals' (Circular Letters 5213–5216), including Japan's compromise and the Liberia–Panama–Argentina option without pricing."
   }
  ],
- "history": [],
+ "history": [
+  {
+   "date": "2026-11-29",
+   "brief": {
+    "title": "IMO Net-Zero Framework: adoption fight over global shipping carbon pricing",
+    "summary": "IMO member states meet in London from 30 November 2026 at MEPC 85 to try again to agree the Net-Zero Framework (NZF), a global fuel-intensity standard plus emissions charge for large ships, after a US- and Saudi-backed adjournment in October 2025. The preparatory working group ended 27 November without an agreed text, and the chance of an adoption vote at the resumed extraordinary session on 4 December looks low.",
+    "origin": "The 2023 IMO GHG Strategy (MEPC 80) set net zero 'by or around 2050', with checkpoints of 20% cuts by 2030 and 70% by 2040. At MEPC 83 (7–11 Apr 2025) the environment committee approved draft MARPOL Annex VI amendments creating the NZF, reportedly by 63 delegations to 16; the US walked out and threatened reciprocal measures. At the extraordinary session meant to adopt it (14–17 Oct 2025), the US publicly attacked the plan and reportedly pressed smaller states with threats of tariffs, port fees and port bans. A Saudi motion to adjourn for one year passed 57–49, with 21 abstentions; Greece and Cyprus switched to abstaining. At MEPC 84 (Apr 2026), 51 delegations argued to reopen the text and 55 were against, according to Carnegie, and major flag states said support had eroded. ISWG-GHG 22 ended 4 Sep 2026 without agreement on lifecycle rules, the starting fuel-standard trajectory or the guidelines. ISWG-GHG 23 (23–27 Nov 2026) also closed without a convergence text.",
+    "causes": "Shipping causes about 2–3% of global GHG emissions and needs a global regime to avoid overlapping regional rules. Several conflicts block agreement. First, the US and oil producers object to a UN-run levy and fund, which the US calls a 'global tax', and want LNG and more fuel pathways counted toward compliance. Second, open-registry flag states (Liberia, Panama, Marshall Islands, holding nearly half of world tonnage) can block entry into force and are pushing for consensus. Third, EU unity is fragile, with Greece, Cyprus and Malta wavering. Fourth, there is a procedural fight over tacit versus explicit acceptance; under explicit acceptance the rules would bind only states that ratify. Industry and climate-vulnerable states want one binding global standard with revenue recycling.",
+    "actors": [
+     {
+      "name": "United States government (White House, FMC, IMO delegation)",
+      "role": "Leads opposition; used tariff and port-access threats in 2025; says any viable proposal must count LNG",
+      "stake": "Avoid a UN-administered levy, protect LNG and fossil fuel exports, secure a carve-out or explicit acceptance"
+     },
+     {
+      "name": "Saudi Arabia and other oil producers",
+      "role": "Moved the 2025 adjournment; want key elements, especially the fund, scrapped",
+      "stake": "Demand for oil-based marine fuels; more fuels and pathways accepted"
+     },
+     {
+      "name": "EU, UK, Brazil, China and Pacific states (e.g., Tuvalu)",
+      "role": "Back adopting the design approved at MEPC 83; Tuvalu urges a vote without consensus",
+      "stake": "Credible global decarbonisation path, fund revenue for vulnerable countries, alignment with EU regional measures"
+     },
+     {
+      "name": "Major flag states (Liberia, Panama, Marshall Islands)",
+      "role": "Call for consensus; hold enough tonnage to block entry into force",
+      "stake": "Registry competitiveness, avoiding a split regime among their shipowners"
+     },
+     {
+      "name": "Shipping and bunker industry (ICS, IBIA, Danish and Norwegian shipowners)",
+      "role": "Lobby for one binding global regime rather than overlapping regional ones",
+      "stake": "Regulatory certainty for fleet renewal, fuel procurement and bunkering investment"
+     },
+     {
+      "name": "IMO Secretariat and working-group facilitators (Japan, Singapore, others)",
+      "role": "Broker compromise texts; the Secretary-General calls the NZF 'very much alive'",
+      "stake": "Institutional credibility as the global shipping regulator"
+     }
+    ],
+    "status": "The NZF text approved at MEPC 83 has two parts. The global fuel intensity (GFI) standard sets well-to-wake GHG intensity limits that tighten each year. The pricing mechanism makes ships above the limits buy remedial units, reportedly in two tiers of about $100 and $380 per tonne of CO2e, paid into an IMO fund that rewards zero and near-zero fuels and supports vulnerable states. It would cover ships of 5,000 GT and above on international voyages, about 85% of the sector's emissions. T&E estimated about $10bn a year in revenue to 2035. The original plan was entry into force in 2027 with first compliance in 2028, a timetable that will likely slip. ISWG-GHG 23 produced only an informal summary, which was not adopted. Most states that spoke still back the approved design. UCL rates the chance of an adoption vote next week as low and sees agreement in principle at MEPC 85, with adoption in the first half of 2027, as the alternative. Reported rival proposals range from protecting the NZF to reopening it; the 'four proposals' count is unverified. Still open: lifecycle emissions rules, the starting GFI trajectory, the fund design, the treatment of LNG and the acceptance procedure.",
+    "watch": [
+     "MEPC 85, London, starting 30 Nov 2026 and ending 3 or 4 Dec (sources differ): whether it produces an agreed text or an agreement in principle",
+     "4 Dec 2026: the adjourned extraordinary session resumes only if MEPC 85 yields a text to vote on; adoption needs two-thirds of parties voting",
+     "First half of 2027: possible adoption date if MEPC 85 settles on agreement in principle",
+     "After any adoption, a 10-month objection window: objections from one-third of the 108 parties, or from parties holding 50% of world tonnage, would block entry into force"
+    ],
+    "research": [
+     {
+      "question": "How does regulatory uncertainty about a global carbon price affect shipowners' fleet-renewal and dual-fuel or alternative-fuel newbuild orders, and port bunkering investment?",
+      "shock": "The 17 Oct 2025 surprise adjournment vote (57–49), and the MEPC 85 outcome in Dec 2026",
+      "data": "Newbuild orderbooks by fuel type (e.g., Clarksons), DNV Alternative Fuels Insight, ship-level registry data, bunkering infrastructure announcements"
+     },
+     {
+      "question": "Do open-registry flag states' negotiating positions predict reflagging or registry-choice responses by shipowners exposed to the proposed remedial-unit costs?",
+      "shock": "Flag-state statements at MEPC 84 (Apr 2026), and adoption or delay at MEPC 85",
+      "data": "IHS/Equasis flag histories, IMO DCS fuel-consumption data, EU MRV emissions data"
+     },
+     {
+      "question": "How would a two-tier GFI price (about $100 and $380 per tCO2e) change optimal speed, routing and fuel-blending decisions, and how large would the resulting cost pass-through to supply chains be?",
+      "shock": "Ex ante policy design, comparing the MEPC 83 approved text with possible amended variants such as LNG crediting",
+      "data": "AIS speed and route data, EU MRV per-ship CO2 and fuel data, freight rate indices, bunker price series"
+     }
+    ]
+   }
+  }
+ ],
  "brief": {
-  "title": "IMO Net-Zero Framework: adoption fight over global shipping carbon pricing",
-  "summary": "IMO member states meet in London from 30 November 2026 at MEPC 85 to try again to agree the Net-Zero Framework (NZF), a global fuel-intensity standard plus emissions charge for large ships, after a US- and Saudi-backed adjournment in October 2025. The preparatory working group ended 27 November without an agreed text, and the chance of an adoption vote at the resumed extraordinary session on 4 December looks low.",
-  "origin": "The 2023 IMO GHG Strategy (MEPC 80) set net zero 'by or around 2050', with checkpoints of 20% cuts by 2030 and 70% by 2040. At MEPC 83 (7–11 Apr 2025) the environment committee approved draft MARPOL Annex VI amendments creating the NZF, reportedly by 63 delegations to 16; the US walked out and threatened reciprocal measures. At the extraordinary session meant to adopt it (14–17 Oct 2025), the US publicly attacked the plan and reportedly pressed smaller states with threats of tariffs, port fees and port bans. A Saudi motion to adjourn for one year passed 57–49, with 21 abstentions; Greece and Cyprus switched to abstaining. At MEPC 84 (Apr 2026), 51 delegations argued to reopen the text and 55 were against, according to Carnegie, and major flag states said support had eroded. ISWG-GHG 22 ended 4 Sep 2026 without agreement on lifecycle rules, the starting fuel-standard trajectory or the guidelines. ISWG-GHG 23 (23–27 Nov 2026) also closed without a convergence text.",
-  "causes": "Shipping causes about 2–3% of global GHG emissions and needs a global regime to avoid overlapping regional rules. Several conflicts block agreement. First, the US and oil producers object to a UN-run levy and fund, which the US calls a 'global tax', and want LNG and more fuel pathways counted toward compliance. Second, open-registry flag states (Liberia, Panama, Marshall Islands, holding nearly half of world tonnage) can block entry into force and are pushing for consensus. Third, EU unity is fragile, with Greece, Cyprus and Malta wavering. Fourth, there is a procedural fight over tacit versus explicit acceptance; under explicit acceptance the rules would bind only states that ratify. Industry and climate-vulnerable states want one binding global standard with revenue recycling.",
+  "title": "IMO Net-Zero Framework: the fight over adopting global shipping carbon pricing",
+  "summary": "IMO member states opened MEPC 85 in London on 30 November 2026, their second attempt to agree the Net-Zero Framework (NZF), a global fuel-intensity standard plus emissions charge for large ships, after a US- and Saudi-backed one-year adjournment in October 2025. The preparatory working group ended without an agreed text, four rival options are on the table, and the FT reports that pivotal flag state Panama has now aligned with the US and Saudi Arabia against the carbon charge, so adoption at the resumed 4 December session looks unlikely.",
+  "origin": "The 2023 IMO GHG Strategy (MEPC 80, July 2023) set net zero 'by or around 2050'. At MEPC 83 (7–11 Apr 2025) the committee approved draft MARPOL Annex VI amendments (a new Chapter 5) creating the NZF. The commonly cited vote was 63–16 with 24 abstentions, among 103 participating countries; the US walked out. Panama voted in favour. At the extraordinary session meant to adopt it (MEPC/ES.2, 14–17 Oct 2025), President Trump posted that he was 'outraged' by a 'global carbon tax'. The US reportedly threatened port bans, visa restrictions, sanctions and tariffs against supporters. A Saudi motion to adjourn for one year then passed 57–49, with 21 abstentions and 8 absent. Panama voted to postpone, and Greece and Cyprus switched to abstaining. The FT reports that the US, UAE and China backed the motion; China's position is unconfirmed. Before MEPC 84 the US asked the IMO to 'end consideration' of the NZF and backed a proposal from Algeria, Bahrain, Iraq, Kuwait, Russia, Saudi Arabia, Somalia and the UAE. MEPC 84 (27 Apr–1 May 2026) kept the framework alive but set no adoption timeline, and agreed two more intersessional meetings. The US State Department credited itself, Saudi Arabia, Liberia, Panama and Argentina with opening discussion of alternatives. Four options were then circulated (Circular Letters 5213–5216). ISWG-GHG 22 (ended 4 Sep 2026) and ISWG-GHG 23 (23–27 Nov 2026) closed without a convergence text. The original October 2026 deadline passed, and the resumed session was moved to 4 December 2026.",
+  "causes": "Shipping emits about 2–3% of global GHG and needs a single global regime to avoid overlapping regional rules. Agreement is blocked by several conflicts:\n- The US and oil producers object to a UN-run levy and fund, which the US calls 'a global carbon tax on American consumers', and want LNG and more fuel pathways to count toward compliance.\n- Open-registry flag states hold enough tonnage to block entry into force. Liberia and Panama alone register about a third of commercial shipping. With Argentina they champion a counter-proposal with no carbon price, no IMO fund and LNG kept as a transition fuel; it is backed by Greek shipowners.\n- A compromise camp, led by Japan's proposal, would ease fuel-intensity targets from 2030 and drop mandatory payments to the fund. Norway, Tanzania and Singapore see it as a basis for compromise.\n- EU unity is fragile.\n- There is a procedural fight over tacit versus explicit acceptance.\nUS diplomatic and trade pressure on smaller states, especially Panama, has been decisive in shifting votes.",
   "actors": [
    {
-    "name": "United States government (White House, FMC, IMO delegation)",
-    "role": "Leads opposition; used tariff and port-access threats in 2025; says any viable proposal must count LNG",
-    "stake": "Avoid a UN-administered levy, protect LNG and fossil fuel exports, secure a carve-out or explicit acceptance"
+    "name": "United States government (White House, State Department, IMO delegation)",
+    "role": "Leads opposition. Used tariff, port-ban, visa and sanction threats in 2025, asked the IMO to end consideration of the NZF, and says any proposal must count LNG.",
+    "stake": "Avoid a UN-administered levy, protect LNG and fossil fuel exports, scrap or gut the NZF"
    },
    {
-    "name": "Saudi Arabia and other oil producers",
-    "role": "Moved the 2025 adjournment; want key elements, especially the fund, scrapped",
-    "stake": "Demand for oil-based marine fuels; more fuels and pathways accepted"
+    "name": "Saudi Arabia and other oil producers (UAE, Kuwait, Iraq, Bahrain, Algeria, Russia)",
+    "role": "Moved the 2025 adjournment and back proposals to scrap the pricing and the fund",
+    "stake": "Demand for oil-based marine fuels"
    },
    {
-    "name": "EU, UK, Brazil, China and Pacific states (e.g., Tuvalu)",
-    "role": "Back adopting the design approved at MEPC 83; Tuvalu urges a vote without consensus",
-    "stake": "Credible global decarbonisation path, fund revenue for vulnerable countries, alignment with EU regional measures"
+    "name": "Panama, Liberia and Argentina (with Marshall Islands as another major registry)",
+    "role": "Panama shifted from supporting the NZF in Apr 2025 to voting for delay in Oct 2025, and is now reported (FT, 30 Nov 2026) to oppose the carbon charge. Liberia and Panama co-lead a counter-proposal without pricing.",
+    "stake": "Registry competitiveness, relations with the US (including Canal ties), and blocking power over entry into force"
    },
    {
-    "name": "Major flag states (Liberia, Panama, Marshall Islands)",
-    "role": "Call for consensus; hold enough tonnage to block entry into force",
-    "stake": "Registry competitiveness, avoiding a split regime among their shipowners"
+    "name": "Supporters: EU, Canada, Australia, Chile, Brazil, Mexico, South Africa, Pacific states",
+    "role": "Back adopting the MEPC 83 design or something close to it",
+    "stake": "A credible global decarbonisation path, fund revenue for vulnerable countries, alignment with EU regional measures"
    },
    {
-    "name": "Shipping and bunker industry (ICS, IBIA, Danish and Norwegian shipowners)",
-    "role": "Lobby for one binding global regime rather than overlapping regional ones",
-    "stake": "Regulatory certainty for fleet renewal, fuel procurement and bunkering investment"
+    "name": "Compromise camp (Japan, Norway, Singapore, Tanzania)",
+    "role": "Japan proposes softer post-2030 targets and no mandatory fund payments",
+    "stake": "Reaching a deal that holds a global regime together"
    },
    {
-    "name": "IMO Secretariat and working-group facilitators (Japan, Singapore, others)",
-    "role": "Broker compromise texts; the Secretary-General calls the NZF 'very much alive'",
-    "stake": "Institutional credibility as the global shipping regulator"
+    "name": "Shipping industry and NGOs (ICS, Danish and Norwegian shipowners, Clean Shipping Coalition, EDF, WWF)",
+    "role": "Industry lobbies for one binding global rule. NGOs urged Panama in a 25 Nov 2026 letter to back adoption.",
+    "stake": "Regulatory certainty for fleet renewal and fuel investment, and climate ambition"
    }
   ],
-  "status": "The NZF text approved at MEPC 83 has two parts. The global fuel intensity (GFI) standard sets well-to-wake GHG intensity limits that tighten each year. The pricing mechanism makes ships above the limits buy remedial units, reportedly in two tiers of about $100 and $380 per tonne of CO2e, paid into an IMO fund that rewards zero and near-zero fuels and supports vulnerable states. It would cover ships of 5,000 GT and above on international voyages, about 85% of the sector's emissions. T&E estimated about $10bn a year in revenue to 2035. The original plan was entry into force in 2027 with first compliance in 2028, a timetable that will likely slip. ISWG-GHG 23 produced only an informal summary, which was not adopted. Most states that spoke still back the approved design. UCL rates the chance of an adoption vote next week as low and sees agreement in principle at MEPC 85, with adoption in the first half of 2027, as the alternative. Reported rival proposals range from protecting the NZF to reopening it; the 'four proposals' count is unverified. Still open: lifecycle emissions rules, the starting GFI trajectory, the fund design, the treatment of LNG and the acceptance procedure.",
+  "status": "The approved NZF text has two parts:\n- A global fuel intensity (GFI) standard with well-to-wake limits that tighten each year.\n- A pricing mechanism: ships above the limits buy remedial units, reportedly in tiers of about $100 and $380 per tCO2e (weakly sourced), paid into an IMO fund.\nIt would cover ships of 5,000 GT and above, and would require high emitters to start cutting in 2028.\n\nRevenue estimates for the current NZF are about $10–12bn a year. A levy variant would raise over $100bn a year.\n\nFour options are before MEPC 85, ranging from protecting the NZF to a 'fundamental redesign' without pricing. A UCL-linked modelling study submitted to the IMO says the no-pricing redesign performs worst against the Strategy's goals.\n\nTimetable:\n- MEPC 85 runs 30 Nov–3 Dec 2026.\n- The resumed extraordinary session on 4 Dec would vote only if a text emerges; adoption reportedly needs two-thirds of parties voting.\n- Even if adopted, the earliest entry into force is 1 March 2028.\n- UCL rated an adoption vote unlikely and saw agreement in principle with adoption in the first half of 2027 as the alternative.\n\nPanama's reported alignment with the US and Saudi Arabia (FT, not independently confirmed; on 26 Nov Panama had not declared its vote) weakens the supporters' arithmetic. Still open: lifecycle rules, the starting GFI trajectory, whether pricing and the fund survive, LNG treatment, and the acceptance procedure. MEPC 85's outcome is not yet known.",
   "watch": [
-   "MEPC 85, London, starting 30 Nov 2026 and ending 3 or 4 Dec (sources differ): whether it produces an agreed text or an agreement in principle",
-   "4 Dec 2026: the adjourned extraordinary session resumes only if MEPC 85 yields a text to vote on; adoption needs two-thirds of parties voting",
-   "First half of 2027: possible adoption date if MEPC 85 settles on agreement in principle",
-   "After any adoption, a 10-month objection window: objections from one-third of the 108 parties, or from parties holding 50% of world tonnage, would block entry into force"
+   "MEPC 85, London, 30 Nov–3 Dec 2026: which of the four options advances, and whether there is an agreed text or only an agreement in principle",
+   "4 Dec 2026: whether the resumed extraordinary session goes ahead and holds an adoption vote (two-thirds majority)",
+   "Panama's formal vote and statements, and whether Liberia, Marshall Islands or EU waverers follow",
+   "First half of 2027: possible adoption date. After any adoption, a 10-month objection window: objections from one-third of parties, or from parties holding 50% of world tonnage, would block entry into force (earliest 1 Mar 2028)."
   ],
   "research": [
    {
-    "question": "How does regulatory uncertainty about a global carbon price affect shipowners' fleet-renewal and dual-fuel or alternative-fuel newbuild orders, and port bunkering investment?",
-    "shock": "The 17 Oct 2025 surprise adjournment vote (57–49), and the MEPC 85 outcome in Dec 2026",
-    "data": "Newbuild orderbooks by fuel type (e.g., Clarksons), DNV Alternative Fuels Insight, ship-level registry data, bunkering infrastructure announcements"
+    "question": "How does regulatory uncertainty about a global carbon price affect shipowners' alternative-fuel and dual-fuel newbuild orders and port bunkering investment?",
+    "shock": "The 17 Oct 2025 adjournment vote (57–49), and the MEPC 85 outcome in Dec 2026",
+    "data": "Clarksons orderbooks by fuel type, DNV Alternative Fuels Insight, registry data, bunkering infrastructure announcements"
    },
    {
-    "question": "Do open-registry flag states' negotiating positions predict reflagging or registry-choice responses by shipowners exposed to the proposed remedial-unit costs?",
-    "shock": "Flag-state statements at MEPC 84 (Apr 2026), and adoption or delay at MEPC 85",
-    "data": "IHS/Equasis flag histories, IMO DCS fuel-consumption data, EU MRV emissions data"
+    "question": "Do flag states' negotiating positions, such as Panama's switch, predict reflagging or registry-choice responses by shipowners exposed to remedial-unit costs?",
+    "shock": "Panama's move from supporting the NZF (Apr 2025) to opposing it (Oct 2025 and Nov 2026), and the MEPC 85 result",
+    "data": "IHS/Equasis flag histories, IMO DCS fuel data, EU MRV emissions data"
    },
    {
-    "question": "How would a two-tier GFI price (about $100 and $380 per tCO2e) change optimal speed, routing and fuel-blending decisions, and how large would the resulting cost pass-through to supply chains be?",
-    "shock": "Ex ante policy design, comparing the MEPC 83 approved text with possible amended variants such as LNG crediting",
-    "data": "AIS speed and route data, EU MRV per-ship CO2 and fuel data, freight rate indices, bunker price series"
+    "question": "How would the competing designs (tiered GFI pricing, a levy, Japan's no-mandatory-fund compromise, a no-pricing redesign) change optimal speed, routing and fuel choice, and how large would cost pass-through to supply chains be?",
+    "shock": "Ex ante comparison of the four options in Circular Letters 5213–5216",
+    "data": "AIS speed and route data, EU MRV per-ship CO2, freight rate indices, bunker price series, the UCL modelling submission"
    }
   ]
  },
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   "2026-11-23#5",
-  "2026-11-29#1"
+  "2026-11-29#1",
+  "2026-11-30#1"
  ],
  "sources": [
-  "https://www.marinelink.com/news/imo-approves-netzero-regulations-global-524607",
+  "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-approves-netzero-regulations.aspx",
   "https://www.cimac.com/news-press/news/extraordinary-imo-mepc-meeting-fails-to-adopt-net-zero-framework.html",
-  "https://carnegieendowment.org/emissary/2026/11/imo-shipping-net-zero-framework-us-taxes-seas",
-  "https://safety4sea.com/imo-mepc-83-approves-net-zero-framework/",
-  "https://www.imo.org/en/mediacentre/hottopics/pages/faqs-the-imo-net-zero-framework.aspx",
-  "https://maritime-executive.com/index.php/article/imo-fails-to-adopt-and-adjourns-for-one-year-the-net-zero-framework",
-  "https://www.seatrade-maritime.com/regulations/imo-delays-adoption-of-net-zero-framework-by-year",
-  "https://www.kslaw.com/insights/articles/impacts-of-postponed-imo-vote-on-global-carbon-pricing-rules-on-shipping",
-  "https://globalmaritimeforum.org/news/a-guide-to-the-imos-net-zero-framework/",
-  "https://maritime-executive.com/article/imo-concludes-next-round-of-net-zero-discussions-still-divided",
-  "https://tidesignalnews.com/imo-net-zero-talks-2026/",
-  "https://www.rivieramm.com/news-content-hub/imo-climate-talks-a-simplifying-choice-around-whether-to-adopt-the-nzf-architecture-or-face-delay-90701"
+  "https://dieselnet.com/news/2025/10imo.php",
+  "https://shipandbunker.com/news/am/274290-climate-groups-urge-panama-to-back-imo-net-zero-framework-at-next-weeks-vote",
+  "https://www.engine.online/news/mepc-84-us-wants-imo-to-scrap-net-zero-framework-7905",
+  "https://www.dnv.com/news/2026/imo-mepc-84-revisiting-the-net-zero-framework/",
+  "https://www.carbonbrief.org/qa-how-countries-got-the-global-net-zero-shipping-deal-back-on-track",
+  "https://maritime-executive.com/article/imo-delays-decisions-but-maps-steps-for-net-zero-framework-at-close-of-mpec",
+  "https://www.shippingandoceans.com/post/new-analysis-shows-only-one-of-the-four-net-zero-framework-policy-options-can-meet-imo-targets",
+  "https://www.engine.online/news/mepc-84-ambition-vs-realism-clash-deepens-net-zero-divide-7ace",
+  "https://dataportuaria.com/en/destacadas/environmental-ngos-urge-panama-to-back-imo-decarbonization-framework-22a65d",
+  "https://safety4sea.com/imo-mepc-es-2-key-outcomes/"
  ]
 }
