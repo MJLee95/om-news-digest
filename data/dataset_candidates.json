@@ -240,9 +240,10 @@
   "first_seen": "2026-10-20",
   "items": [
    "2026-10-20#5",
-   "2026-11-29#3"
+   "2026-11-29#3",
+   "2026-12-01#1"
   ],
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-12-01"
  },
  "colorado caa producer responsibility program plan and fee schedule": {
   "name": "Colorado CAA producer responsibility program plan and fee schedule",
@@ -1914,5 +1915,53 @@
    "2026-11-30#5"
   ],
   "last_seen": "2026-11-30"
+ },
+ "eu transaction log (eutl) ets compliance data": {
+  "name": "EU Transaction Log (EUTL) ETS compliance data",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#1"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "cleanview data center tracker": {
+  "name": "Cleanview data center tracker",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#2"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "washington state legislature bill records (hb 2515)": {
+  "name": "Washington State Legislature bill records (HB 2515)",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#2"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "swiss federal council nufg legislative dossier (fedlex/curia vista)": {
+  "name": "Swiss Federal Council NUFG legislative dossier (Fedlex/Curia Vista)",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#4"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "nyc local law 84 energy and water benchmarking data (nyc open data)": {
+  "name": "NYC Local Law 84 energy and water benchmarking data (NYC Open Data)",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#5"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "d.c. doee building energy benchmarking disclosure data": {
+  "name": "D.C. DOEE building energy benchmarking disclosure data",
+  "first_seen": "2026-12-01",
+  "items": [
+   "2026-12-01#5"
+  ],
+  "last_seen": "2026-12-01"
  }
 }

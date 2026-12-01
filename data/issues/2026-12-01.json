@@ -1,0 +1,400 @@
+{
+ "intro": "Today's issue covers five policy and supply shocks. The EU more than doubles the import value covered by its carbon border tax, Washington's governor proposes sweeping data center rules, and AI demand stretches optical-equipment lead times to 18 months. Switzerland cuts its sustainability-reporting scope nearly in half, and early results arrive from US building performance standards.",
+ "items": [
+  {
+   "candidate_id": 18,
+   "headline": "EU provisional deal adds 417 downstream products to CBAM, more than doubling covered imports to about €265bn from 2028",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/",
+   "summary": "The European Parliament and EU member states reached a provisional deal adding 417 downstream products to the Carbon Border Adjustment Mechanism (CBAM). According to the European Commission, most are steel- and aluminium-intensive industrial supply-chain goods. The Commission says annual covered imports will more than double, to about €265bn, with the new products expected to be covered from the start of 2028. The deal goes far beyond the Commission's December 2025 proposal of roughly 180 products, such as machinery, vehicle components, appliances and construction equipment.",
+   "background": "CBAM was adopted in 2023 and entered into force at the start of 2026. It currently covers basic materials such as aluminium, cement, electricity and steel. Importers must buy CBAM certificates that mirror the carbon price paid under the EU Emissions Trading System (ETS). Covering only basic materials leaves an obvious gap: carbon cost can be avoided by importing the finished or semi-finished goods that embed those materials rather than the materials themselves. The deal also adds:\n- stronger anti-abuse powers;\n- provisions favoring cleaner electricity imports;\n- a framework for temporary exemptions when serious unforeseen events hit the internal market or EU prices stay high;\n- possible limited exemptions for some goods consumed locally in the EU's import-dependent outermost regions;\n- measures to stop non-EU sellers circumventing CBAM through online platforms.",
+   "problem": "Extending a carbon charge to complex downstream goods forces importers to obtain embedded-emissions data from multi-tier suppliers for hundreds of new product lines. That raises compliance costs and creates incentives to reshuffle sourcing. The new temporary-exemption framework adds policy uncertainty: firms cannot be sure the charge will bind when prices spike. The deal still needs formal adoption by Parliament and Council. The full product list, the method behind the €265bn figure and the exemption triggers were not available in the source.",
+   "where_why": "The friction sits at the import border and upstream in the supplier base:\n- Information asymmetry: foreign producers know their emissions intensity, while EU importers must verify it.\n- Leakage incentives: buyers can switch to lower-carbon suppliers, shift sourcing toward goods still outside scope, or route sales through e-commerce channels.\n- Uneven exposure: cost pass-through will differ between EU downstream manufacturers with non-EU supply chains and those that source domestically.",
+   "stakeholders": [
+    {
+     "name": "EU importers and downstream manufacturers",
+     "stake": "Face new certificate costs and data-collection burdens on 417 product lines; may change suppliers or source within the EU"
+    },
+    {
+     "name": "Non-EU steel and aluminium goods exporters",
+     "stake": "Risk losing EU market share unless they can document lower embedded emissions"
+    },
+    {
+     "name": "European Commission (Commissioner Wopke Hoekstra)",
+     "stake": "Wants to close carbon-leakage loopholes and support EU competitiveness and 'strategic independence'"
+    },
+    {
+     "name": "EU producers in covered sectors",
+     "stake": "Gain protection from imports not subject to a carbon price"
+    },
+    {
+     "name": "Online platforms and cross-border sellers",
+     "stake": "Become targets of anti-circumvention measures"
+    }
+   ],
+   "hints": [
+    "The 2028 start date for downstream goods gives a staggered treatment: compare covered vs. not-yet-covered HS codes, and watch for anticipatory pre-buying or supplier switching in 2026–2027.",
+    "Read this as a multi-tier emissions-verification problem: an importer has to elicit or audit supplier carbon intensity under asymmetric information, which is a mechanism-design or screening setup.",
+    "Puzzle: does pushing the border charge downstream reduce leakage, or just move it to products that remain outside scope?"
+   ],
+   "data_leads": "Trade flows by product line from UN Comtrade or Eurostat Comext; ETS carbon prices and installation emissions from the EU Transaction Log; supplier emissions from CDP supply chain responses; returns of EU buyers around deal announcements from CRSP or Compustat Global.",
+   "keywords": [
+    "carbon leakage",
+    "embodied carbon",
+    "trade diversion",
+    "supplier emissions",
+    "product carbon footprint"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext trade database",
+    "EU Transaction Log (EUTL) ETS compliance data"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Crossborder Carbon Taxes and Shareholder Wealth",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2024.07171",
+     "cites": 3,
+     "why": "Event study showing that EU purchasers of CBAM-covered products, especially those with non-EU supply chains, lose value on CBAM announcements; this extension is a natural new event."
+    },
+    {
+     "title": "Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12336",
+     "cites": 67,
+     "why": "Examines whether firms diversify or concentrate sourcing under policy uncertainty, which matches importer responses to CBAM scope changes and exemption triggers."
+    }
+   ],
+   "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 01"
+  },
+  {
+   "candidate_id": 131,
+   "headline": "Washington governor proposes data center package with higher power rates, grid-flex duties, water rules and end of last tax break",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://lynnwoodtimes.com/2026/11/30/data-centers/",
+   "summary": "On 30 November 2026, Gov. Bob Ferguson backed what he called the 'most comprehensive data center regulations in the entire United States.' He appeared alongside Sens. Beth Doglio and Victoria Hunt and community advocates; GeekWire says the event was hosted by POWER over Data Centers. The package would:\n- charge data centers higher electricity rates;\n- require them to adjust power use during grid strain;\n- impose stricter water-efficiency standards and require contributions to clean-energy goals;\n- require public reporting of water and energy use;\n- ban state and local agencies from signing nondisclosure agreements on data center projects.\nHis 2027–2029 budget proposal would also end the state's last remaining tax exemption for new data centers, which his office estimates would raise more than $25 million a year.",
+   "background": "The proposals closely track HB 2515, a Doglio bill that passed the House but stalled in the Senate Ways and Means Committee. Sen. Sharon Shewmake alleged that the tech industry watered down and then killed it. FOX13/Yahoo report that a tax break for new data center equipment, worth more than $60 million a year, ended in 2025. Axios reports that a sales-tax break for refurbishing existing data centers and replacing servers was also ended this year, but an exemption for some construction and equipment costs of new facilities remains. Local moratoriums are spreading:\n- Snohomish County adopted a six-month moratorium on 24 June 2026.\n- The Lynnwood Times reports a one-year moratorium in Seattle and lists others in Spokane, Pasco, Federal Way and Burien.\nEstimates of how many data centers Washington has differ: 134 per the Seattle Times, versus 57 operating buildings on 33 campuses per the tracker Cleanview.",
+   "problem": "The core trade-off is how to allocate grid, water and fiscal costs between large new loads and existing ratepayers without driving data center investment to other states. No bill text has been released, so there are no rate levels, water standards or size thresholds yet. Passage is uncertain: the session starts 11 January, Ferguson told Axios 'It's getting done this year,' and the prior bill died in committee. The industry's response was not covered in the sources.",
+   "where_why": "The friction arises at several points:\n- Utility rate design: cost allocation for large loads, where existing customers may subsidize grid upgrades.\n- Grid operations: flexibility mandates during grid stress.\n- Local permitting: the moratoriums.\n- Information gaps: NDAs and the absence of usage reporting hide the true resource footprint from regulators and communities.\nThe state and local layers interact: tax and rate policy at the state level overlays a patchwork of local moratoriums, which creates jurisdictional competition for siting.",
+   "stakeholders": [
+    {
+     "name": "Data center developers and hyperscalers",
+     "stake": "Face higher rates, flexibility obligations, disclosure requirements and loss of a tax exemption; may site elsewhere"
+    },
+    {
+     "name": "Residential and business ratepayers",
+     "stake": "Want protection from grid-upgrade costs driven by large loads"
+    },
+    {
+     "name": "Washington state government (Gov. Ferguson, Sens. Doglio and Hunt)",
+     "stake": "Seek more than $25M a year in revenue, resource protection and transparency"
+    },
+    {
+     "name": "Local governments with moratoriums (Snohomish County, Seattle and others)",
+     "stake": "Balance local tax base against water, power and land-use impacts"
+    },
+    {
+     "name": "Utilities",
+     "stake": "Must design large-load tariffs and demand-flexibility programs and plan capacity"
+    }
+   ],
+   "hints": [
+    "Treat the large-load tariff plus mandatory curtailment as a contract-design problem: how do the price and an interruptibility requirement jointly shape a data center's siting and capacity choice?",
+    "Washington and neighboring states with differing tax treatment and staggered local moratoriums offer a setting to compare data center siting decisions across jurisdictions.",
+    "Mandated public reporting of water and energy use would create a new facility-level dataset worth tracking from day one."
+   ],
+   "data_leads": "State PUC tariff dockets for large-load rates; EIA-861 utility sales by customer class; Cleanview and local moratorium records for data center locations; HB 2515 legislative history from the Washington legislature.",
+   "keywords": [
+    "large-load tariffs",
+    "siting moratorium",
+    "interruptible load",
+    "data center electricity demand",
+    "state environmental policy"
+   ],
+   "dataset_candidates": [
+    "Cleanview data center tracker",
+    "Washington State Legislature bill records (HB 2515)"
+   ],
+   "datasets": [
+    "state_puc",
+    "eia861"
+   ],
+   "related": [
+    {
+     "title": "A Deep Demand Response Program for Local Electricity Systems",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251363654",
+     "cites": 4,
+     "why": "Models utility demand-response programs that use retail price adjustment, which is directly relevant to requiring data centers to flex load under grid strain."
+    },
+    {
+     "title": "Electricity Time‐of‐Use Tariff with Stochastic Demand",
+     "journal": "Production and Operations Management",
+     "year": 2017,
+     "url": "https://doi.org/10.1111/poms.12610",
+     "cites": 67,
+     "why": "Analyzes tariff design (time-of-use vs. flat rate) under stochastic demand, a starting point for thinking about differentiated data center rates."
+    }
+   ],
+   "url": "https://lynnwoodtimes.com/2026/11/30/data-centers/",
+   "follows": [],
+   "source": "Lynnwood Times",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 51,
+   "headline": "RETN white paper: AI demand stretches optical network equipment lead times from 3 to 12–18 months, prices up about 50%",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.sdxcentral.com/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+   "summary": "A white paper titled 'AI, Connected' from RETN, a UK-based network and colocation provider, says AI data centers are competing with telecoms companies for chips and components. Typical optical networking equipment lead times have risen from about 3 months to 12–15 months, and up to 18 months in some cases. Optical equipment prices are up about 50% in 2026, driven by demand for DWDM gear. RETN advises planning networks 2–5 years before a site goes live and is already planning its own equipment needs for the second half of 2027.",
+   "background": "Earlier reports, separate from RETN, said equipment makers raised prices by as much as 45% months after contracts were signed. Other contributing factors cited:\n- memory shortages;\n- shortages of skilled labor;\n- geopolitical tensions;\n- energy limits;\n- carriers having postponed network upgrades.\nAccording to an aggregator, the paper also says:\n- memory prices have risen four- to fivefold over the past year;\n- a diverse redundant circuit costs €1,800 a month versus €600 for a standard route;\n- the shortage is 'as bad as, if not worse than' the pandemic.\nRETN CEO Tony O'Sullivan: 'We are at the very beginning of the changes AI is bringing to the network.'",
+   "problem": "Upstream component suppliers are rationing scarce capacity between deep-pocketed AI data center buyers and traditional telecom carriers. Smaller network operators face long waits and post-contract price increases. Redundancy, in the form of diverse routes, becomes three times as expensive, which may push operators toward less resilient networks. All figures come from one vendor's white paper with unknown methodology; whether the 50% figure is year-to-date or full-year varies between write-ups.",
+   "where_why": "The bottleneck is in component and optical-equipment manufacturing, at the link between equipment makers and network buyers. Several frictions compound:\n- Capacity shortfall: fixed short-run supply of chips and memory.\n- Allocation favoring large buyers.\n- Weak contract enforcement: prices rising after signature.\n- Deferred carrier upgrades now arriving at the same time as AI demand.\nThe effect is a bullwhip-like surge in orders.",
+   "stakeholders": [
+    {
+     "name": "Telecom and network operators (e.g. RETN)",
+     "stake": "Face 12–18 month delays and higher capex; must forecast needs 2–5 years ahead"
+    },
+    {
+     "name": "AI data center builders",
+     "stake": "Need connectivity on time; compete for the same components"
+    },
+    {
+     "name": "Optical equipment and component makers",
+     "stake": "Gain pricing power but must allocate scarce output among customers"
+    },
+    {
+     "name": "Enterprise customers buying redundant circuits",
+     "stake": "Pay €1,800 vs €600 a month for diverse routing, trading cost against resilience"
+    }
+   ],
+   "hints": [
+    "Look at this through supplier capacity-allocation models such as proportional or turn-and-earn rationing, and the order-inflation behavior they induce.",
+    "Price increases after contract signature point to incomplete-contract and hold-up questions in procurement.",
+    "Puzzle: when long lead times make redundancy expensive, do buyers' resilience investments fall precisely when exposure rises?"
+   ],
+   "data_leads": "10-K and 10-Q filings from optical equipment makers (backlog, lead-time and pricing disclosures) on SEC EDGAR; earnings call transcripts mentioning lead times; supplier–customer links in FactSet Revere, or Compustat customer segments as an alternative.",
+   "keywords": [
+    "supplier concentration",
+    "capacity utilization",
+    "long-term supply contracts",
+    "pre-buy behavior",
+    "data center electricity demand"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "sec_edgar",
+    "call_transcripts"
+   ],
+   "related": [
+    {
+     "title": "Analysis of Tailored Base-Surge Policies in Dual Sourcing Inventory Systems",
+     "journal": "Management Science",
+     "year": 2014,
+     "url": "https://doi.org/10.1287/mnsc.2014.1971",
+     "cites": 87,
+     "why": "The tailored base-surge dual-sourcing model trades a cheap slow source against a costly fast one, which is relevant when lead times jump from 3 to 18 months."
+    },
+    {
+     "title": "Joint Capacity Allocation and Job Assignment Under Uncertainty",
+     "journal": "Operations Research",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/opre.2022.0255",
+     "cites": 4,
+     "why": "Joint capacity allocation under random supply and demand offers tools for thinking about how vendors ration scarce equipment across customer classes."
+    }
+   ],
+   "url": "https://www.sdxcentral.com/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 24,
+   "headline": "Swiss Federal Council proposes NUFG, cutting sustainability-reporting coverage from about 200 to 110 firms to align with EU Omnibus",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/",
+   "summary": "Switzerland's Federal Council adopted its proposal for the Federal Act on Sustainable Corporate Governance (NUFG) and sent it to Parliament, aligning with the EU's CSRD and CSDDD as scaled back by Omnibus I. Reporting would apply to firms with more than 1,000 employees and more than CHF450m in revenue: about 110 companies, down from about 200 today. Due diligence would apply to firms with more than 5,000 employees and more than CHF1.5bn in revenue: about 30 to at most 60 companies.",
+   "background": "Current Swiss rules cover listed companies, banks and insurers with more than 500 employees. Changes from the draft released earlier in 2026:\n- Due diligence is more risk-based.\n- Obligations to support smaller business partners are clarified.\n- Potential sanctions are lower.\n- Liability applies to culpable breaches, the burden of proof sits with the harmed party, and firms are not liable for damage caused only by their business partners.\n- Reports would no longer need shareholder approval but would need assurance from a licensed audit firm.\n- Reporting would follow ESRS or equivalent standards recognized by the Federal Council.\nExisting child-labor and conflict-minerals due diligence rules stay in place. The planned revision of the Climate Disclosures Ordinance is postponed for coordination with the NUFG.",
+   "problem": "Switzerland is shrinking its disclosure perimeter even as the content of disclosure becomes more demanding (ESRS plus third-party assurance) and due diligence widens to human-rights and environmental risks across supply chains. That creates a tension between lower compliance burden and less transparency, especially for mid-sized firms that drop out. Parliament must still approve it, no effective date is given, and the company counts are government estimates.",
+   "where_why": "The friction comes from regulatory thresholds combining employee and revenue cutoffs, plus the need for cross-border alignment. Firms near the cutoffs have incentives to manage size or legal structure. Supply chains are affected too: suppliers of the 30–60 due diligence firms may still face data requests even if they are out of scope themselves. Weaker liability (burden of proof on the claimant) may reduce enforcement pressure.",
+   "stakeholders": [
+    {
+     "name": "Swiss firms that drop out of scope (around 90)",
+     "stake": "Save compliance costs; may cut or keep voluntary reporting"
+    },
+    {
+     "name": "Large multinationals (30–60) under due diligence",
+     "stake": "Must identify, prevent and remediate supply-chain human-rights and environmental risks"
+    },
+    {
+     "name": "Licensed audit firms",
+     "stake": "Gain a mandatory assurance market"
+    },
+    {
+     "name": "Investors and NGOs",
+     "stake": "Risk losing comparable ESG data and legal recourse against harms"
+    },
+    {
+     "name": "Swiss Parliament",
+     "stake": "Decides final thresholds and timing"
+    }
+   ],
+   "hints": [
+    "Size thresholds that change over time (500 employees today, 1,000 employees plus CHF450m proposed) are a natural setting for regression discontinuity or difference-in-differences on disclosure behavior.",
+    "Watch whether firms that lose their mandate keep reporting voluntarily, and whether supply-chain partners of in-scope firms keep receiving data requests.",
+    "Switzerland copying EU Omnibus thresholds is a case of regulatory diffusion; compare it with jurisdictions that did not follow the EU."
+   ],
+   "data_leads": "Swiss firm sustainability reports and employee/revenue data from Compustat Global or annual reports; ESG disclosure scores from LSEG ESG; Federal Council and Parliament legislative records for event dates.",
+   "keywords": [
+    "regulatory thresholds",
+    "mandatory due diligence",
+    "sustainability assurance",
+    "voluntary disclosure",
+    "mandatory climate reporting"
+   ],
+   "dataset_candidates": [
+    "Swiss Federal Council NUFG legislative dossier (Fedlex/Curia Vista)"
+   ],
+   "datasets": [
+    "lseg_esg",
+    "compustat"
+   ],
+   "related": [
+    {
+     "title": "Market Reaction to Mandatory Nonfinancial Disclosure",
+     "journal": "Management Science",
+     "year": 2018,
+     "url": "https://doi.org/10.1287/mnsc.2018.3099",
+     "cites": 824,
+     "why": "Event study of market reactions to the EU's mandatory nonfinancial disclosure directive; the Swiss rollback offers a reverse-direction analog."
+    },
+    {
+     "title": "Shareholder Wealth Effects of Modern Slavery Regulation",
+     "journal": "Management Science",
+     "year": 2020,
+     "url": "https://doi.org/10.1287/mnsc.2019.3456",
+     "cites": 106,
+     "why": "Measures shareholder wealth effects of UK Modern Slavery Act supply-chain reporting, comparable to the NUFG's expanded due diligence duties."
+    }
+   ],
+   "url": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Nov 30"
+  },
+  {
+   "candidate_id": 29,
+   "headline": "First building performance standard results: about 95% of NYC Local Law 97 filers meet emissions caps; D.C. reports 13% average energy cut",
+   "theme": "Sustainable Operations",
+   "original_url": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+   "summary": "More than a dozen US cities and states have building performance standards (BPS) requiring large existing buildings to cut energy use or emissions, and first enforcement periods are now starting. In New York City, Local Law 97 covers about 20,000 properties over 25,000 sq ft. In late September 2026 the city said about 95% of properties filed 2024 data and 95% of market-rate filers met the 2024–2029 caps, above the roughly 80% it had expected. D.C.'s energy department says its policy has already cut energy use in multifamily housing, offices and hotels by 13% on average, ahead of a first reporting deadline next May.",
+   "background": "Local Law 97 passed in 2019 as the first US law to set emissions limits for most large buildings, with limits tightening until net zero in 2050. Buildings produce about 70% of NYC's carbon emissions. NYC used a 'supportive enforcement' approach with a grace period. A secondary source (Noda), not confirmed by the city or Canary, reports 1,014 notices for failing to file and 164 for exceeding limits. James Burton of the Institute for Market Transformation says data from St. Louis, Washington state and others is 'still trickling in.' The quoted NYC official is Laura Popa, Department of Buildings deputy commissioner for sustainability.",
+   "problem": "High early compliance is ambiguous. It could reflect genuine retrofits, or initial caps that were lenient for most buildings, with the binding constraints coming in 2030. Compliance data is incomplete because NYC is still auditing affordable housing and houses of worship, which face looser rules. The D.C. 13% figure has an unclear methodology. Penalty totals and the outlook for the 2030 targets were not reported in the text available.",
+   "where_why": "The problem arises at the facility-operations level: owners choose among retrofits, operational tuning, fuel switching, or paying penalties. Underlying frictions:\n- Split incentives between owners and tenants.\n- Capital constraints, especially for affordable housing.\n- Self-reported data that regulators must audit.\n- Enforcement design: grace periods and 'supportive enforcement' trade strictness against participation.",
+   "stakeholders": [
+    {
+     "name": "Building owners (market-rate, affordable, houses of worship)",
+     "stake": "Face retrofit capex or penalties; affordable housing gets looser rules"
+    },
+    {
+     "name": "NYC Department of Buildings and D.C. energy department",
+     "stake": "Want compliance and emissions cuts while managing enforcement capacity"
+    },
+    {
+     "name": "Tenants",
+     "stake": "May bear pass-through costs or benefit from efficiency"
+    },
+    {
+     "name": "Building performance advocates (IMT)",
+     "stake": "Want evidence that BPS works, to support adoption elsewhere"
+    }
+   ],
+   "hints": [
+    "Bunching of building emissions just below the cap would distinguish strategic compliance from slack caps.",
+    "Compare the 2024–2029 period with the tighter 2030 caps, and cities at different enforcement stages (NYC, D.C., St. Louis, Washington state), as a staggered-adoption setting.",
+    "Choosing between retrofits and penalties is a classic compliance-strategy problem under a per-ton penalty, much like an emissions-permit market."
+   ],
+   "data_leads": "NYC Local Law 84 benchmarking data and LL97 filings on NYC Open Data; D.C. DOEE building energy benchmarking data; IMT's BPS policy tracker for adoption dates.",
+   "keywords": [
+    "regulatory enforcement",
+    "emissions standards",
+    "state environmental policy",
+    "capital expenditure",
+    "building performance standards"
+   ],
+   "dataset_candidates": [
+    "NYC Local Law 84 energy and water benchmarking data (NYC Open Data)",
+    "D.C. DOEE building energy benchmarking disclosure data"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Compliance Strategies under Permits for Emissions",
+     "journal": "Production and Operations Management",
+     "year": 2007,
+     "url": "https://doi.org/10.1111/j.1937-5956.2007.tb00294.x",
+     "cites": 156,
+     "why": "Models firm trade-offs between abatement investment and buying compliance under an emissions cap, analogous to owners choosing retrofits vs. LL97 penalties."
+    }
+   ],
+   "url": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+   "follows": [],
+   "source": "Canary Media",
+   "date": "Dec 01"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 17,
+   "takeaway": "The paper asks how empirical work in operations management has evolved. It analyzes 5,560 articles in POM, JOM and MSOM through 2025, classifying them by research approach with an LLM-assisted framework validated by humans, and documents a substantial empirical turn in the field over three decades.",
+   "connection": "For a first-year student planning empirical work on policy shocks like CBAM or building performance standards, it maps which methods and data the top OM journals have actually rewarded.",
+   "title": "EXPRESS: The Evolution of Empirical Scholarship in Operations Management",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261513978"
+  }
+ ],
+ "thread_to_pull": "Several of today's stories pair a new mandated or proposed reporting regime with a design choice about thresholds and enforcement. Examples are CBAM's embedded-emissions data, Washington's proposed water and energy reporting, Swiss NUFG size cutoffs, and NYC's 'supportive enforcement' grace period. Comparing how coverage thresholds and leniency affect both compliance and the quality of the resulting data could link the disclosure literature to operational outcomes. The optical-equipment squeeze is a reminder that AI data center growth creates costs upstream in component supply, not just on the grid.",
+ "also": [
+  {
+   "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
+   "url": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+   "source": "Canary Media",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "CalRecycle further delays compostables law, BPI announces",
+   "url": "https://www.wastedive.com/news/california-compostables-law-extension-2028-ab1201-bpi/875876/",
+   "source": "Waste Dive",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+   "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853/",
+   "source": "Utility Dive",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Los Angeles County landfill eruption sparks backlash",
+   "url": "https://www.wastedive.com/news/waste-connections-chiquita-canyon-landfill-eruption-public-health-response/875863/",
+   "source": "Waste Dive",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Sustainable Investments from $85 Billion EU Green Bond Program “Materially Overstated”: Auditor",
+   "url": "https://www.esgtoday.com/sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor/?utm_source=rss&utm_medium=rss&utm_campaign=sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor",
+   "source": "ESG Today",
+   "theme": "ESG & Disclosure"
+  }
+ ]
+}
