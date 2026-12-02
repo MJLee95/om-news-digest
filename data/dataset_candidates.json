@@ -353,9 +353,10 @@
   "name": "EIA weekly retail on-highway diesel prices",
   "first_seen": "2026-10-23",
   "items": [
-   "2026-10-23#5"
+   "2026-10-23#5",
+   "2026-12-02#3"
   ],
-  "last_seen": "2026-10-23"
+  "last_seen": "2026-12-02"
  },
  "fastmarkets risi pulp and paper price indices": {
   "name": "Fastmarkets RISI pulp and paper price indices",
@@ -1963,5 +1964,45 @@
    "2026-12-01#5"
   ],
   "last_seen": "2026-12-01"
+ },
+ "ceq nepa environmental impact statement database": {
+  "name": "CEQ NEPA environmental impact statement database",
+  "first_seen": "2026-12-02",
+  "items": [
+   "2026-12-02#1"
+  ],
+  "last_seen": "2026-12-02"
+ },
+ "bnef lithium-ion battery price survey": {
+  "name": "BNEF Lithium-ion Battery Price Survey",
+  "first_seen": "2026-12-02",
+  "items": [
+   "2026-12-02#2"
+  ],
+  "last_seen": "2026-12-02"
+ },
+ "port of los angeles port optimizer/rail dwell statistics": {
+  "name": "Port of Los Angeles Port Optimizer/rail dwell statistics",
+  "first_seen": "2026-12-02",
+  "items": [
+   "2026-12-02#3"
+  ],
+  "last_seen": "2026-12-02"
+ },
+ "eu mrv thetis ship co2 emissions data": {
+  "name": "EU MRV THETIS ship CO2 emissions data",
+  "first_seen": "2026-12-02",
+  "items": [
+   "2026-12-02#4"
+  ],
+  "last_seen": "2026-12-02"
+ },
+ "unfi fy26 impact report": {
+  "name": "UNFI FY26 Impact Report",
+  "first_seen": "2026-12-02",
+  "items": [
+   "2026-12-02#5"
+  ],
+  "last_seen": "2026-12-02"
  }
 }

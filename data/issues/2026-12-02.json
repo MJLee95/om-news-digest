@@ -1,0 +1,412 @@
+{
+ "intro": "Today's issue covers a US permitting overhaul that also sets data-center grid cost rules, and the first battery pack price rise since 2022. It also looks at freight congestion and diesel costs at Williams-Sonoma, another delay to the IMO's global shipping carbon price, and UNFI's gap between distribution-center energy savings and its scope 3 goals.",
+ "items": [
+  {
+   "candidate_id": 51,
+   "headline": "House passes bipartisan permitting overhaul 249-176, sending it to Trump; bill bars passing large data centers' incremental grid costs to other ratepayers",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+   "summary": "On Dec. 1, 2026, the House passed the Bipartisan American Affordability and Jobs Act (BAAJA) 249-176. The yes votes came from 202 Republicans, 46 Democrats and one independent; 11 Republicans voted no. The Senate passed the bill last month, so it now goes to President Trump, who is expected to sign it but had not yet done so. The bill makes federal permits easier to obtain, narrows environmental lawsuits against energy projects by targeting the 1970 environmental-review law, and, per The Hill, bars passing any 'incremental cost' of a large data center on to other ratepayers.",
+   "background": "Federal environmental review under the 1970 law, and the lawsuits it enables, have long been cited as a bottleneck for transmission, wind, solar and gas projects. At the same time, large data-center loads are raising questions about who pays for the grid upgrades they require. Inside Climate News notes that this major law comes about a month before Republicans give up control of a Congress described as 'one of the least productive on record.'",
+   "problem": "The bill trades environmental and legal scrutiny for speed, and it is unclear which technologies will benefit most. Clean-power groups (the American Clean Power Association says it will 'unleash a new era of clean power') and fossil-fuel groups both support it. Opponents, including Rep. Jared Huffman, warn of a gas-plant buildout and the 'most sweeping rollback of environmental protections in modern history.' A separate contested question is how much the data-center cost rule will shift the economics of hyperscale siting once utilities and regulators must isolate 'incremental' costs.",
+   "where_why": "The friction sits at two links. The first is the permitting and litigation stage of project development, where review time and legal risk delay capacity additions. The second is utility rate design, where it is hard to attribute shared grid costs to a single large load. That attribution problem creates information asymmetry and cross-subsidy risk between data centers and other ratepayers. Tribal sovereignty adds a coordination conflict: the National Congress of American Indians and 10 other Indigenous groups oppose the bill, while the Crow Tribe supports it.",
+   "stakeholders": [
+    {
+     "name": "Clean energy and transmission developers",
+     "stake": "Fewer barriers and shorter timelines for transmission, wind and solar"
+    },
+    {
+     "name": "Fossil fuel and gas power developers",
+     "stake": "Weaker legal challenges, which could speed up gas plant construction"
+    },
+    {
+     "name": "Data center operators and utilities",
+     "stake": "Must bear incremental grid costs, which affects siting economics and how tariffs are designed"
+    },
+    {
+     "name": "Residential and other ratepayers",
+     "stake": "Protection from cross-subsidizing data-center load growth"
+    },
+    {
+     "name": "Tribes and environmental groups",
+     "stake": "Less say over development on their land and fewer tools to challenge projects"
+    }
+   ],
+   "hints": [
+    "Treat enactment as a policy shock. Compare project timelines and queue withdrawals before and after the law, across technologies (gas vs. solar/wind/storage).",
+    "Defining 'incremental cost' is a cost-allocation problem. Cooperative game or cost-causation models may help formalize what utilities must separate out.",
+    "Puzzle: both clean energy and fossil fuel groups expect to win. Which side's projects actually move faster is an empirical question."
+   ],
+   "data_leads": "LBNL Queued Up interconnection queue data and EIA-860 planned generators for timelines; State PUC large-load tariff dockets and FERC eLibrary for implementation of the cost rule.",
+   "keywords": [
+    "permitting reform",
+    "interconnection queues",
+    "large-load tariffs",
+    "data center electricity demand",
+    "facility siting"
+   ],
+   "dataset_candidates": [
+    "CEQ NEPA environmental impact statement database"
+   ],
+   "datasets": [
+    "lbnl_queues",
+    "state_puc"
+   ],
+   "related": [],
+   "url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+   "follows": [
+    {
+     "id": "2026-11-20#1",
+     "label": "Nov 20 · Senate passes bipartisan permitting reform bill 62–33; House passage still uncer"
+    }
+   ],
+   "source": "Inside Climate News",
+   "date": "Dec 01"
+  },
+  {
+   "candidate_id": 188,
+   "headline": "BNEF: battery pack prices rose 5% to $117/kWh in 2026, only the second annual increase since 2010",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.bloomberg.com/news/articles/2026-12-01/battery-prices-post-rare-annual-rise-as-storage-demand-booms",
+   "summary": "BloombergNEF's 2026 survey finds the global volume-weighted average battery pack price rose 5% in real terms to $117/kWh, the first increase since 2022. BNEF attributes the rise to booming stationary-storage demand, higher raw material costs and shifting trade policy. Storage rack prices rose 23% to $89/kWh. China rose 2% to the world's lowest average, $88/kWh, as strong storage demand tightened supply of some LFP cells.",
+   "background": "Battery prices have followed a steep learning curve, and the only previous increase since 2010 came in 2022 during the lithium and nickel price spike. LFP was the cheapest chemistry, averaging $88/kWh for packs and $58/kWh for cells. This year's survey includes sodium-ion prices for the first time. Bloomberg reports the survey draws on 426 data points.",
+   "problem": "This time the increase is driven partly by demand, with storage competing for LFP cell capacity, and partly by policy, through tariffs, local-content efforts and tax changes. That makes it unclear whether the learning curve has paused or regional prices are permanently diverging. Storage developers, EV makers and data-center backers that plan procurement around falling costs now face uncertainty about future prices. Notes did not confirm whether BNEF expects the rise to be temporary.",
+   "where_why": "The pressure shows up at the cell-manufacturing stage, where LFP capacity is tight as fast-growing stationary storage competes with EVs. It also shows up at trade borders, where tariffs and efforts to build local supply chains split one global price into regional prices. The 23% jump in rack prices, versus a 5% rise for packs, suggests storage-system costs are the most exposed.",
+   "stakeholders": [
+    {
+     "name": "Grid-scale storage developers",
+     "stake": "Higher capital costs for projects already in the pipeline and less certainty in procurement"
+    },
+    {
+     "name": "Chinese LFP cell makers",
+     "stake": "Pricing power from tight supply, offset by tax changes"
+    },
+    {
+     "name": "EV automakers",
+     "stake": "Compete with storage for cell supply"
+    },
+    {
+     "name": "Policymakers pursuing local supply chains",
+     "stake": "Local-content goals traded off against higher prices"
+    }
+   ],
+   "hints": [
+    "Learning-curve models usually assume cost depends on cumulative volume. Ask how to separate demand-driven capacity tightness and tariffs from underlying learning.",
+    "Look at China ($88/kWh) against other regions as a measure of how much tariffs and localization raise battery costs.",
+    "Capacity competition between storage and EV buyers for the same LFP cells could be modeled as an allocation problem."
+   ],
+   "data_leads": "BNEF battery price survey (commercial; the press release figures are public), USITC DataWeb imports of lithium-ion cells by tariff line and origin, and EIA-860 battery storage additions.",
+   "keywords": [
+    "battery storage",
+    "learning curves",
+    "battery chemistry shift",
+    "cost pass-through",
+    "capacity utilization"
+   ],
+   "dataset_candidates": [
+    "BNEF Lithium-ion Battery Price Survey"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "eia860"
+   ],
+   "related": [
+    {
+     "title": "Decarbonizing OCP",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/msom.2022.0467",
+     "cites": 14,
+     "why": "Optimizes a solar-plus-battery investment mix for an industrial firm, a setting where battery cost assumptions drive the solution."
+    },
+    {
+     "title": "Frontiers in Operations: News Event-Driven Forecasting of Commodity Prices",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/msom.2022.0641",
+     "cites": 18,
+     "why": "Uses news events to forecast commodity prices for procurement, relevant to anticipating price shifts driven by inputs and policy."
+    }
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/battery-prices-post-rare-annual-rise-as-storage-demand-booms",
+   "follows": [],
+   "source": "Bloomberg.com",
+   "date": "Dec 01"
+  },
+  {
+   "candidate_id": 1,
+   "headline": "Williams-Sonoma pays for expedited shipping as US port and rail congestion and a 60% rise in diesel push up logistics costs",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "summary": "On its Q3 earnings call, Williams-Sonoma CEO Laura Alber cited longer transit times and higher transport costs from the Middle East conflict and from US port and rail congestion, noting 'containers not making it on.' The company is prioritizing key deliveries and paying for expedited shipping to keep delivery promises. CFO Jeff Howie said diesel prices are up 60% year over year and 20% since August, with the biggest effect on deliveries from distribution centers to homes and stores.",
+   "background": "Molson Coors, Primo Brands and UNFI have also reported higher fuel costs. The Port of Los Angeles reports elevated rail dwell times. Williams-Sonoma says it secured favorable ocean freight rates and is optimizing its distribution network and modernizing warehouses. It did not name the congested ports or rail routes or put a dollar figure on the impact.",
+   "problem": "The firm is choosing between paying expedited-shipping premiums to protect delivery-date promises and letting service levels slip. The CFO says it is 'absorbing incremental costs' rather than passing them to customers. Cheap contracted ocean rates do little to help when the binding constraints are port and rail capacity and domestic diesel.",
+   "where_why": "The bottleneck has moved from ocean freight to the port-rail interface, with containers not getting onto trains, and to domestic final-mile and middle-mile trucking, where diesel exposure is highest. The underlying frictions are capacity shortfalls at intermodal links and fuel price shocks. These interact with delivery-date commitments that make lateness costly.",
+   "stakeholders": [
+    {
+     "name": "Williams-Sonoma",
+     "stake": "Margins versus on-time delivery and customer experience"
+    },
+    {
+     "name": "Ports and railroads (e.g., Port of Los Angeles)",
+     "stake": "Throughput and dwell-time performance under congestion"
+    },
+    {
+     "name": "Trucking and expedited carriers",
+     "stake": "Premium revenue as shippers switch to faster modes"
+    },
+    {
+     "name": "Customers",
+     "stake": "Delivery reliability and possible future price increases"
+    }
+   ],
+   "hints": [
+    "Use earnings-call mentions of congestion or diesel as a firm-level disruption measure, and link them to margins or inventory.",
+    "Expediting is a classic dual-mode inventory problem. Diesel prices and dwell times shift the cost and lead-time gap between the two modes.",
+    "Absorbing versus passing through freight costs is a pricing decision, and retailers in the same sector can be compared."
+   ],
+   "data_leads": "Earnings call transcripts for Williams-Sonoma and its peers, Compustat margins, and port of Los Angeles rail dwell statistics with EIA weekly diesel prices; DAT or SONAR rates (commercial) or BTS freight indicators (public).",
+   "keywords": [
+    "port congestion",
+    "dwell time",
+    "intermodal rail",
+    "cost pass-through",
+    "mode shift"
+   ],
+   "dataset_candidates": [
+    "EIA weekly retail on-highway diesel prices",
+    "Port of Los Angeles Port Optimizer/rail dwell statistics"
+   ],
+   "datasets": [
+    "call_transcripts",
+    "compustat"
+   ],
+   "related": [
+    {
+     "title": "When Complexity Meets Complexity: COVID ‐19‐Induced Supply Chain Disruptions and Strategy Portfolio Efficiency",
+     "journal": "Journal of Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1002/joom.1347",
+     "cites": 26,
+     "why": "Simulates how combinations of COVID-era supply chain disruptions affect how efficient different risk-management strategy portfolios are, a useful frame for Williams-Sonoma's mix of expediting, network optimization and rate contracts."
+    },
+    {
+     "title": "Coordinated Logistics: Joint Replenishment with Capacitated Transportation for a Supply Chain",
+     "journal": "Production and Operations Management",
+     "year": 2014,
+     "url": "https://doi.org/10.1111/poms.12041",
+     "cites": 35,
+     "why": "Models joint inventory replenishment with limited transport capacity, relevant to the domestic delivery constraints and expediting trade-offs that Williams-Sonoma describes."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 01"
+  },
+  {
+   "candidate_id": 193,
+   "headline": "IMO delays adoption of its shipping Net-Zero Framework again, pushing formal adoption well into 2027",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://www.climatechangenews.com/2026/12/01/global-system-to-cut-shipping-emissions-set-to-be-delayed-again/",
+   "summary": "At IMO talks in London, governments moved to delay the Net-Zero Framework (NZF) again. The NZF combines emissions targets for large ships, fees for missing them and rewards for meeting them. Substantial amendments under negotiation would take at least six months to adopt. Reports say member states agreed not to resume the extraordinary session planned for Dec. 4. Secretary-General Arsenio Domínguez said formal adoption cannot happen until well into 2027, though the net-zero-by-around-2050 target stands.",
+   "background": "The NZF, provisionally agreed in April 2025, would be the first global emissions-pricing system for any sector. In October 2025, US and Saudi pressure postponed adoption by a year. There are now proposals to push some obligations past 2028. Climate Home has separately reported Panama fronting the Trump administration's opposition to green shipping rules.",
+   "problem": "Carriers must commit to long-lived vessels and choose fuels without knowing when, or whether, a global carbon price will apply, or how strict it will be. Repeated delays reward waiting and can strand early investments in alternative-fuel ships. At the same time, uncertainty about the amendments could also weaken the 2050 goal.",
+   "where_why": "The friction is in international regulatory coordination: consensus-based IMO rulemaking gives powerful blocs effective veto power. The uncertainty then flows down to capital decisions on fleets, fuel supply and port bunkering, which are decided years before the rules take effect.",
+   "stakeholders": [
+    {
+     "name": "Ocean carriers and shipowners",
+     "stake": "Fleet and fuel investment decisions under an unknown carbon price"
+    },
+    {
+     "name": "US, Saudi Arabia and allied states",
+     "stake": "Weakening or delaying fees on fossil-fuel shipping"
+    },
+    {
+     "name": "Climate-vulnerable and pro-NZF states",
+     "stake": "A credible global price and revenue from the reward mechanism"
+    },
+    {
+     "name": "Alternative-fuel producers and ports",
+     "stake": "Demand certainty for green fuel and bunkering investments"
+    }
+   ],
+   "hints": [
+    "Real-options models of fleet investment under regulatory timing uncertainty fit here. Each delay is a change in the timing of the policy rather than its content.",
+    "IMO 2020 sulfur rules, which carriers had to comply with, contrast with the NZF, which keeps being postponed. Compare how carriers responded with scrubbers or fuels.",
+    "Event-study the October 2025 and December 2026 delays on shipping equities or newbuild orders for alternative-fuel vessels."
+   ],
+   "data_leads": "AIS vessel tracks (NOAA MarineCadastre for US waters), EU MRV ship emissions data (public), and CRSP returns of listed carriers around IMO meeting dates; Clarksons orderbook (commercial) for dual-fuel newbuild orders.",
+   "keywords": [
+    "maritime policy",
+    "regulatory uncertainty",
+    "capacity investment under uncertainty",
+    "fleet turnover",
+    "cap and trade"
+   ],
+   "dataset_candidates": [
+    "EU MRV THETIS ship CO2 emissions data"
+   ],
+   "datasets": [
+    "noaa_ais",
+    "crsp"
+   ],
+   "related": [
+    {
+     "title": "Mitigating the financial risk behind emission cap compliance: A case in maritime transportation",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13837",
+     "cites": 21,
+     "why": "Studies how ocean carriers manage the financial risk of complying with IMO 2020 sulfur rules, a direct comparison for investment choices under the NZF."
+    },
+    {
+     "title": "Vessel sharing and its impact on maritime operations and carbon emissions",
+     "journal": "Production and Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1111/poms.13730",
+     "cites": 45,
+     "why": "Quantifies how vessel sharing changes efficiency and emissions in shipping, an operational lever for cutting emissions while global pricing remains stalled."
+    }
+   ],
+   "url": "https://www.climatechangenews.com/2026/12/01/global-system-to-cut-shipping-emissions-set-to-be-delayed-again/",
+   "follows": [
+    {
+     "id": "2026-11-23#5",
+     "label": "Nov 23 · IMO enters two weeks of critical talks on whether to adopt its Net-Zero Framewor"
+    },
+    {
+     "id": "2026-11-29#1",
+     "label": "Nov 29 · IMO resumes talks in London on global carbon charge and fuel standard for shippi"
+    },
+    {
+     "id": "2026-11-30#1",
+     "label": "Nov 30 · Panama reportedly joins Saudi Arabia and US in opposing IMO global shipping carb"
+    }
+   ],
+   "source": "Climate Home News",
+   "date": "Dec 02"
+  },
+  {
+   "candidate_id": 8,
+   "headline": "UNFI cuts electricity use 4.7% through distribution-center efficiency but is behind on its 2030 scope 3 target",
+   "theme": "Sustainable Operations",
+   "original_url": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
+   "summary": "In its FY26 Impact Report, food distributor UNFI reported a 4.7% year-over-year cut in electricity use (MWh). Most of the cut came from refrigeration-heavy large distribution centers in a multiyear program that had 13 sites enrolled by the end of FY26. The Harrisburg, Pa., site ran about 15% below its projected baseline after HVAC and occupancy-scheduling changes. UNFI says it is behind on its goal to cut absolute scope 3 purchased-goods emissions 25% by 2030 but did not quantify the gap.",
+   "background": "Other initiatives include UNFI's largest solar installation so far, now operating at Riverside, Calif., 2.1 MW (DC) of solar in development at an undisclosed site, and an expanded Gilroy, Calif., array to support fleet electrification. It is also removing underused materials-handling equipment and replacing batteries to make charging more efficient. UNFI diverts 83% of waste from landfill and targets zero-waste distribution centers by 2030.",
+   "problem": "UNFI can cut energy use at the distribution centers it controls, but most of a food distributor's footprint sits in purchased goods (scope 3). Progress in its own operations therefore does not translate into progress on the supply-chain target. The report also discloses no total emissions and no size of the gap, which makes the claims hard to verify.",
+   "where_why": "The gap is at the boundary between the firm's own facilities and its supplier base. Emissions there depend on thousands of suppliers' practices, which UNFI does not control and cannot easily observe. Disclosure discretion compounds the problem because firms choose which wins to quantify.",
+   "stakeholders": [
+    {
+     "name": "UNFI",
+     "stake": "Credibility of its 2030 goals and energy cost savings"
+    },
+    {
+     "name": "Food and grocery suppliers",
+     "stake": "Pressure and costs to cut their own emissions"
+    },
+    {
+     "name": "Investors and ESG raters",
+     "stake": "Comparable scope 3 progress data"
+    },
+    {
+     "name": "Retail customers of UNFI",
+     "stake": "Their own scope 3 accounting depends on UNFI's numbers"
+    }
+   ],
+   "hints": [
+    "Look at the gap between what firms disclose and how they perform: they quantify wins in their own operations but not misses on scope 3.",
+    "Supplier engagement versus switching to lower-emission suppliers are two different levers for cutting purchased-goods emissions.",
+    "Site-level efficiency rollouts across 13 enrolled distribution centers suggest a staggered adoption setting."
+   ],
+   "data_leads": "CDP climate and supply chain responses, SBTi target dashboard for UNFI's target status, and SEC EDGAR 10-K climate disclosures; FactSet Revere (university) for UNFI's supplier links.",
+   "keywords": [
+    "scope 3 disclosure",
+    "supplier engagement",
+    "target backtracking",
+    "cold chain",
+    "voluntary disclosure"
+   ],
+   "dataset_candidates": [
+    "UNFI FY26 Impact Report"
+   ],
+   "datasets": [
+    "cdp",
+    "sbti"
+   ],
+   "related": [
+    {
+     "title": "Customer base environmental disclosure and supplier greenhouse gas emissions: A signaling theory perspective",
+     "journal": "Journal of Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1002/joom.1272",
+     "cites": 214,
+     "why": "Shows whether customers' environmental disclosure leads suppliers to cut emissions, which is the mechanism UNFI needs for its scope 3 goal."
+    },
+    {
+     "title": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier",
+     "journal": "Journal of Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.jom.2015.11.001",
+     "cites": 724,
+     "why": "Explains when first-tier suppliers pass sustainability requirements further up a multi-tier chain, relevant to reaching UNFI's purchased-goods emissions."
+    }
+   ],
+   "url": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
+   "follows": [],
+   "source": "ESG Dive",
+   "date": "Dec 01"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 16,
+   "takeaway": "Using the staggered 2007-2008 rollout of mobile boarding passes at US airports and two difference-in-differences designs, the authors show that even limited early adoption of digital tools measurably changed airline on-time performance. They attribute the effect to how the technology shifted who starts which tasks among passengers, gate agents and airlines.",
+   "connection": "The paper is a template for staggered-adoption designs, applicable to UNFI's site-by-site efficiency rollout or to state-by-state implementation of the permitting law.",
+   "title": "From Disruption to Operational Efficiency: The Impact of Mobile Boarding Pass Adoption on Airline On‐Time Performance",
+   "journal": "Journal of Operations Management",
+   "url": "https://doi.org/10.1002/joom.70062"
+  },
+  {
+   "candidate_id": 11,
+   "takeaway": "The authors use a two-stage game-theoretic model, motivated by the FDA's Predetermined Change Control Plan for AI-enabled medical devices, to compare oversight pathways for AI products that keep changing after approval. They ask whether lighter post-approval review can produce better development practices despite the risk that firms misreport.",
+   "connection": "Like the permitting bill and the IMO delays, the paper examines the trade-off between oversight and speed, and how regulators can trade review intensity against misreporting risk.",
+   "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2024.08402"
+  }
+ ],
+ "thread_to_pull": "Three of today's stories involve regulators changing when rules bind rather than what they require: the permitting law shortens review, the IMO keeps pushing back its carbon price, and tariffs and tax changes reshape battery costs. Each shifts the value of waiting for capacity investments in gas plants, alternative-fuel ships and storage. A shared real-options lens, perhaps informed by the oversight trade-off in paper [11], could compare how investment responds to regulatory timing shocks across these settings.",
+ "also": [
+  {
+   "title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+   "url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+   "source": "DatacenterDynamics",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Tyson takes steps to boost beef supply as production reset shows promise",
+   "url": "https://www.supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
+   "source": "Supply Chain Dive",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+   "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "source": "Carbon Brief",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "PackUK confirms 26/27 packaging extended producer responsibility fees",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVdpX09VeWZJTFJFT1U4VUdXUW9UZ0h4d3B5dFppUGdOUFFfNHB5Y01mMzB3YjBtS3UxWVptaUtWbm1VbG04QkNiaFBkQWJzbFFqYUdSOVV2eXE4YkVld1hMLVJDNV80ZGpEUTJVWWJadUdtcm43UE1rMlUxemNRdzJxZ1pGMGla?oc=5",
+   "source": "IOM3",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "Indiana report details $825 million in data center tax breaks, raises questions about water use",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXRNcUhmbzZVT29rOC00Y1FaTC1xcnNla3lZMUVhbEFld0JWU0dfYkxIbWl5QkRfQXlQZkgtbjVQVUlTQ0hOTVNMWndYRUhXQkZoUk5ZcjY3R29FdmhnX2gzVUNMNzNJdklJNWFaSlJtRnM2ZnNpZ3UzSnl5UzFOamtkMDd0ZUVFWmRQb0gzVW1tazVIeDBWcGpncWhOeEhxVW1tdHpBbC1zYUg5d0VEZ0dMcEs4Y3BTUzlLWk9zeDRBU1VSMThhOTBYZFNseUsyRzZMQy14SVE?oc=5",
+   "source": "Indiana Capital Chronicle",
+   "theme": "Trade & Industrial Policy"
+  }
+ ]
+}

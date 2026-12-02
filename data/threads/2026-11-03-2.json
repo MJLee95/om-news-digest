@@ -16,6 +16,13 @@
     "2026-11-20#1"
    ],
    "note": "New: the Senate passed S. 5653 62–33 on Nov. 19, 2026, after a 73–25 vote to begin debate (Nov. 9), a 70–27 vote on the substitute (Nov. 16) and 65–31 cloture (Nov. 18). The bill now faces an uncertain House path before Democrats take both chambers in January. The Nov. 7 substitute date is now confirmed, but the source of the $55B estimate remains unverified, so the earlier attribution and its supporting figures were dropped."
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    "2026-12-02#1"
+   ],
+   "note": "The House passed BAAJA 249–176 on Dec. 1, 2026 without amendment, with 46 Democrats in favor and 11 Republicans opposed. That ends the uncertainty over House action, and the bill now goes to President Trump, whose signature is expected but unconfirmed."
   }
  ],
  "history": [
@@ -83,93 +90,160 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-11-20",
+   "brief": {
+    "title": "Senate permitting bill S. 5653 (BAAJA) and data center grid costs",
+    "summary": "S. 5653, the Bipartisan American Affordability and Jobs Act, would speed federal permitting, expand FERC's role in interstate transmission, and make 20 MW+ computational loads pay the full incremental cost of serving them. It passed the Senate 62–33 on Nov. 19, 2026, and now goes to a House where passage is uncertain before Democrats take control in January 2027.",
+    "origin": "Background, from the researcher's own knowledge and not checked: Manchin and Barrasso's Energy Permitting Reform Act of 2024 cleared the Senate energy committee in July 2024 but died. The House passed Rep. Westerman's NEPA-focused SPEED Act in December 2025. Both stalled.\n\nAlso in December 2025, Trump halted five offshore wind projects. Sens. Whitehouse and Heinrich then called permitting reform \"dead in the water.\" Courts later ruled against the administration.\n\nA deal came together in late September 2026. Utility Dive, citing Reuters, says it followed Trump assurances to Democrats on fair treatment for wind and solar. The bill lets developers sue over \"disparate\" federal treatment by project type.\n\nTimeline:\n- Sept. 30, 2026: Sens. Capito, Whitehouse, Lee and Heinrich introduced S. 5653.\n- Nov. 2: TechTarget reported a roughly $55B, 10-year transmission cost shift to data centers.\n- Nov. 7: the sponsors released a substitute (manager's) amendment.\n- Nov. 9: Senate voted 73–25 to begin debate.\n- Nov. 16: Senate voted 70–27 to proceed on the substitute.\n- Nov. 18: Senate voted 65–31 to end debate (cloture).\n- Nov. 19: Senate passed the bill 62–33.",
+    "causes": "AI-driven electricity demand is rising fast, and household power bills are going up. That has made \"make data centers pay\" a bipartisan affordability message, and the bill's sponsors frame it as holding big tech to its pledge not to shift costs onto other customers.\n\nEnergy projects of all types have long been slowed by permitting and litigation. Fossil and clean-energy developers both want faster, more predictable approvals.\n\nThe resulting trade:\n- Republicans mainly get NEPA, Clean Water Act, ESA and NHPA streamlining and \"project certainty.\"\n- Democrats mainly get transmission reform, protection for wind and solar, and ratepayer safeguards.\n\nStates' interest in keeping control of siting and retail rates explains the state-first window before FERC's backstop siting authority applies.",
+    "actors": [
+     {
+      "name": "Sens. Capito, Lee, Whitehouse, Heinrich (sponsors)",
+      "role": "Wrote the deal and steered it through the Senate. Capito and Lee pushed faster permits; Heinrich and Whitehouse pushed transmission, wind/solar protection and data-center cost accountability.",
+      "stake": "Getting a durable bipartisan permitting law enacted before the end of the year"
+     },
+     {
+      "name": "House leadership and House Democrats",
+      "role": "Must either amend the bill (sending it back to the Senate) or hold a straight vote that sends it to the President",
+      "stake": "Some Democrats prefer to wait until January 2027, when their party controls both chambers"
+     },
+     {
+      "name": "President Trump and Senate Majority Leader Thune",
+      "role": "Thune brought the bill to the floor; Trump backs it and has promised to sign",
+      "stake": "Faster energy permitting and an affordability win"
+     },
+     {
+      "name": "FERC",
+      "role": "Would gain backstop authority to permit interstate lines after a year of state inaction, and would see its 1994 'higher-of' large-customer pricing policy overridden",
+      "stake": "Wider regulatory scope and implementation workload"
+     },
+     {
+      "name": "Data-center operators and hyperscalers",
+      "role": "As 20 MW+ computational loads, would pay full incremental generation, storage, transmission and distribution costs, plus financial guarantees, exit fees and liability for stranded costs",
+      "stake": "Effectively paying 'double' (embedded plus incremental costs), which changes the economics of siting, service type and on-site generation"
+     },
+     {
+      "name": "States and utility commissions",
+      "role": "Get first review of 345 kV+ lines before FERC's backstop applies, and handle large-load cost recovery at retail",
+      "stake": "Control over siting and retail rates"
+     },
+     {
+      "name": "Environmental groups and opposing Democrats",
+      "role": "31 Democrats and 2 Republicans (Hawley, Rounds) voted no; green groups were split",
+      "stake": "Concern that the bill weakens environmental review and favors fossil fuels"
+     }
+    ],
+    "status": "Passed the Senate 62–33 on Nov. 19, 2026. It passed on the Nov. 7 substitute text only; changes negotiated in the final days were left out.\n\nData-center provisions:\n- Loads of 20 MW or more pay the full incremental cost of serving them (reportedly §2107). That cost cannot be shifted to other customers.\n- Large loads must post financial guarantees, pay exit fees, and remain liable for stranded costs if they leave.\n\nOther reported provisions:\n- FERC backstop permitting of interstate lines after a year of state review. Enverus says the introduced bill already allowed this after a year of state inaction, so how much the Nov. 7 text changed it (MLQ reports a 345 kV+ focus) is uncertain.\n- A DOE Data Center Community Assistance Program and 20-year joint planning of transmission and generation. These come from search snippets only and are unverified.\n\nThe $55B (TechTarget) and $50B (explainx) cost-shift estimates have no verified author or assumptions.\n\nOpen questions:\n- The House has not set a schedule or stated a position. Supporters had wanted 70–75 Senate votes to make House passage safe; the bill got 62.\n- Per Axios, any final version must clear both chambers before the end of the year.",
+    "watch": [
+     "House leadership's decision before the end of 2026: amend the bill (sending it back to the Senate) or hold an up-or-down vote",
+     "Whether House Democrats push to delay action to January 2027, when Democrats control both chambers",
+     "Presidential signature if Congress clears the bill",
+     "FERC and state implementation of the 20 MW+ large-load cost rule and the state-first backstop siting process, if enacted"
+    ],
+    "research": [
+     {
+      "question": "Does requiring 20 MW+ loads to pay full incremental grid costs, plus financial guarantees and exit fees, change where data centers locate and whether they choose firm service, interruptible service or on-site generation?",
+      "shock": "Senate passage on Nov. 19, 2026, and the Sept. 30 introduction as announcement events; enactment, if it occurs, as the treatment",
+      "data": "Large-load interconnection queues by RTO; data-center siting announcements and cancellations; utility large-load tariff filings before and after the bill"
+     },
+     {
+      "question": "How should a utility size transmission capacity under uncertain large-load demand when guarantees, exit fees and stranded-cost liability shift demand risk onto the loads?",
+      "shock": "Move from the 1994 FERC 'higher-of' pricing to a 'large loads pay' rule with stranded-cost liability",
+      "data": "Utility load forecasts versus realized connections; large-load tariff terms (collateral, minimum bills, exit fees); FERC dockets"
+     },
+     {
+      "question": "Does a state-first review window before FERC backstop authority shorten permitting times for high-voltage interstate transmission?",
+      "shock": "The one-year state review requirement (reportedly for 345 kV+ lines), if enacted",
+      "data": "Permitting timelines for interstate high-voltage lines by state; FERC backstop siting dockets"
+     }
+    ]
+   }
   }
  ],
  "brief": {
-  "title": "Senate permitting bill S. 5653 (BAAJA) and data center grid costs",
-  "summary": "S. 5653, the Bipartisan American Affordability and Jobs Act, would speed federal permitting, expand FERC's role in interstate transmission, and make 20 MW+ computational loads pay the full incremental cost of serving them. It passed the Senate 62–33 on Nov. 19, 2026, and now goes to a House where passage is uncertain before Democrats take control in January 2027.",
-  "origin": "Background, from the researcher's own knowledge and not checked: Manchin and Barrasso's Energy Permitting Reform Act of 2024 cleared the Senate energy committee in July 2024 but died. The House passed Rep. Westerman's NEPA-focused SPEED Act in December 2025. Both stalled.\n\nAlso in December 2025, Trump halted five offshore wind projects. Sens. Whitehouse and Heinrich then called permitting reform \"dead in the water.\" Courts later ruled against the administration.\n\nA deal came together in late September 2026. Utility Dive, citing Reuters, says it followed Trump assurances to Democrats on fair treatment for wind and solar. The bill lets developers sue over \"disparate\" federal treatment by project type.\n\nTimeline:\n- Sept. 30, 2026: Sens. Capito, Whitehouse, Lee and Heinrich introduced S. 5653.\n- Nov. 2: TechTarget reported a roughly $55B, 10-year transmission cost shift to data centers.\n- Nov. 7: the sponsors released a substitute (manager's) amendment.\n- Nov. 9: Senate voted 73–25 to begin debate.\n- Nov. 16: Senate voted 70–27 to proceed on the substitute.\n- Nov. 18: Senate voted 65–31 to end debate (cloture).\n- Nov. 19: Senate passed the bill 62–33.",
-  "causes": "AI-driven electricity demand is rising fast, and household power bills are going up. That has made \"make data centers pay\" a bipartisan affordability message, and the bill's sponsors frame it as holding big tech to its pledge not to shift costs onto other customers.\n\nEnergy projects of all types have long been slowed by permitting and litigation. Fossil and clean-energy developers both want faster, more predictable approvals.\n\nThe resulting trade:\n- Republicans mainly get NEPA, Clean Water Act, ESA and NHPA streamlining and \"project certainty.\"\n- Democrats mainly get transmission reform, protection for wind and solar, and ratepayer safeguards.\n\nStates' interest in keeping control of siting and retail rates explains the state-first window before FERC's backstop siting authority applies.",
+  "title": "BAAJA permitting reform and data center 'large loads pay' rule",
+  "summary": "The Bipartisan American Affordability and Jobs Act (S. 5653) speeds federal permitting, expands FERC's backstop role in interstate transmission, and makes new loads of 20 MW or more pay the full incremental cost of serving them. It passed the Senate 62–33 on Nov. 19, 2026, and the House 249–176 on Dec. 1, 2026; it now awaits President Trump's expected but unconfirmed signature.",
+  "origin": "Earlier attempts failed:\n- Dec 2022: the Senate rejected Manchin's permitting amendment to the defense bill (NEPA deadlines, FERC transmission authority).\n- Mar 2023: the House passed H.R. 1, the Lower Energy Costs Act; it stalled in the Senate.\n- 2023: the Fiscal Responsibility Act added some NEPA deadlines.\n- 2024: the Manchin–Barrasso Energy Permitting Reform Act cleared committee but never got a floor vote.\n- Dec 2025: the House passed Rep. Westerman's NEPA-focused SPEED Act (bill number reported as 4776; chamber prefix unverified). The Senate did not take it up. Senators insisted any deal include interregional transmission planning, data center cost allocation and permit certainty; those talks produced BAAJA.\n\nAlso in December 2025, Trump halted offshore wind projects, and Whitehouse and Heinrich called reform \"dead in the water.\" A deal came together in late September 2026 after Trump assured Democrats of fair treatment for wind and solar.\n\n2026 timeline:\n- Sept. 30: Capito, Whitehouse, Lee and Heinrich introduced S. 5653. The text release may have come in October.\n- Oct. 5 to Nov. 12: the WSJ, Washington Post, Bloomberg and NYT editorial boards endorsed the bill.\n- ~Nov. 3: TechTarget reported about $55B in data center transmission charges over 10 years.\n- ~Nov. 7: the manager's amendment was released.\n- Nov. 9: Senate voted 73–25 to begin debate.\n- Nov. 16: Senate voted 70–27 to proceed on the substitute.\n- Nov. 18: Senate invoked cloture 65–31.\n- Nov. 19: Senate passed the bill 62–33.\n- Dec. 1: House passed it 249–176.",
+  "causes": "Grid congestion is worsening, partly because of AI data center demand. New projects often wait 4–9 years to connect.\n\nNEPA reviews and litigation have slowed energy projects and transmission of every type. Both parties' administrations have blocked projects (Biden's January 2024 LNG export pause; Trump's moves against already-permitted offshore wind), so each side now wants protection from the other.\n\nDecarbonization depends heavily on new transmission. Rising household power bills made \"make data centers pay\" a bipartisan affordability message.\n\nThe resulting trade:\n- Republicans mainly get NEPA, Clean Water Act, ESA and NHPA streamlining and project certainty.\n- Democrats mainly get transmission reform, protection for wind and solar, and ratepayer safeguards.\n\nStates' interest in controlling siting and retail rates explains the state-first window before FERC's backstop applies.",
   "actors": [
    {
     "name": "Sens. Capito, Lee, Whitehouse, Heinrich (sponsors)",
-    "role": "Wrote the deal and steered it through the Senate. Capito and Lee pushed faster permits; Heinrich and Whitehouse pushed transmission, wind/solar protection and data-center cost accountability.",
-    "stake": "Getting a durable bipartisan permitting law enacted before the end of the year"
+    "role": "Negotiated the deal and steered it through the Senate. Capito and Lee pushed faster permits; Heinrich and Whitehouse pushed transmission, wind/solar protection and data center cost accountability.",
+    "stake": "A durable bipartisan permitting law"
    },
    {
-    "name": "House leadership and House Democrats",
-    "role": "Must either amend the bill (sending it back to the Senate) or hold a straight vote that sends it to the President",
-    "stake": "Some Democrats prefer to wait until January 2027, when their party controls both chambers"
+    "name": "House Republicans and Democrats",
+    "role": "Passed the Senate text 249–176: 202 R, 46 D and 1 independent voted yes; 11 R voted no. No amendment, so no return trip to the Senate.",
+    "stake": "Republicans: NEPA deadlines and fewer lawsuits. Democrats were split over environmental review versus transmission gains."
    },
    {
-    "name": "President Trump and Senate Majority Leader Thune",
-    "role": "Thune brought the bill to the floor; Trump backs it and has promised to sign",
+    "name": "President Trump",
+    "role": "Backed the bill and is expected to sign; no signing confirmed as of Dec. 2",
     "stake": "Faster energy permitting and an affordability win"
    },
    {
-    "name": "FERC",
-    "role": "Would gain backstop authority to permit interstate lines after a year of state inaction, and would see its 1994 'higher-of' large-customer pricing policy overridden",
+    "name": "FERC and DOE",
+    "role": "FERC gains backstop authority to permit interstate lines after a year of state review (reportedly 345 kV+ lines). DOE runs a new Data Center Community Assistance Program.",
     "stake": "Wider regulatory scope and implementation workload"
    },
    {
-    "name": "Data-center operators and hyperscalers",
-    "role": "As 20 MW+ computational loads, would pay full incremental generation, storage, transmission and distribution costs, plus financial guarantees, exit fees and liability for stranded costs",
-    "stake": "Effectively paying 'double' (embedded plus incremental costs), which changes the economics of siting, service type and on-site generation"
+    "name": "Data center operators and hyperscalers",
+    "role": "As 20 MW+ loads, would pay full incremental grid costs, with financial guarantees, exit fees and stranded-cost liability (per the earlier brief); reportedly about $55B over 10 years",
+    "stake": "Higher interconnection costs that change siting, service type and on-site generation economics. Their stated position was not found."
    },
    {
     "name": "States and utility commissions",
-    "role": "Get first review of 345 kV+ lines before FERC's backstop applies, and handle large-load cost recovery at retail",
+    "role": "Get first review of large interstate lines and handle large-load cost recovery at retail",
     "stake": "Control over siting and retail rates"
    },
    {
-    "name": "Environmental groups and opposing Democrats",
-    "role": "31 Democrats and 2 Republicans (Hawley, Rounds) voted no; green groups were split",
-    "stake": "Concern that the bill weakens environmental review and favors fossil fuels"
+    "name": "Environmental groups",
+    "role": "Bitterly split",
+    "stake": "Transmission gains versus weaker NEPA review and fossil fuel provisions"
    }
   ],
-  "status": "Passed the Senate 62–33 on Nov. 19, 2026. It passed on the Nov. 7 substitute text only; changes negotiated in the final days were left out.\n\nData-center provisions:\n- Loads of 20 MW or more pay the full incremental cost of serving them (reportedly §2107). That cost cannot be shifted to other customers.\n- Large loads must post financial guarantees, pay exit fees, and remain liable for stranded costs if they leave.\n\nOther reported provisions:\n- FERC backstop permitting of interstate lines after a year of state review. Enverus says the introduced bill already allowed this after a year of state inaction, so how much the Nov. 7 text changed it (MLQ reports a 345 kV+ focus) is uncertain.\n- A DOE Data Center Community Assistance Program and 20-year joint planning of transmission and generation. These come from search snippets only and are unverified.\n\nThe $55B (TechTarget) and $50B (explainx) cost-shift estimates have no verified author or assumptions.\n\nOpen questions:\n- The House has not set a schedule or stated a position. Supporters had wanted 70–75 Senate votes to make House passage safe; the bill got 62.\n- Per Axios, any final version must clear both chambers before the end of the year.",
+  "status": "Both chambers have passed the bill. The House vote on Dec. 1, 2026 was 249–176, and the bill was sent to President Trump. He is expected to sign but had not done so as of the latest reporting.\n\nData center provisions:\n- Per The Hill via Inside Climate News, the bill bars passing any \"incremental cost\" of a large data center on to other ratepayers.\n- New loads of 20 MW or more pay the full cost of serving them.\n\nOther reported provisions (several from search snippets only):\n- A one-year state review before FERC backstop siting for 345 kV+ lines.\n- A DOE Data Center Community Assistance Program.\n- NEPA litigation limits.\n\nStill unverified or open:\n- Who made the $55B estimate and what it assumes.\n- Exact wording of the cost rule, including whether FERC or the states define \"incremental cost.\"\n- Implementation rulemakings and timelines.",
   "watch": [
-   "House leadership's decision before the end of 2026: amend the bill (sending it back to the Senate) or hold an up-or-down vote",
-   "Whether House Democrats push to delay action to January 2027, when Democrats control both chambers",
-   "Presidential signature if Congress clears the bill",
-   "FERC and state implementation of the 20 MW+ large-load cost rule and the state-first backstop siting process, if enacted"
+   "Presidential signature and the enactment date (expected after Dec. 1, 2026)",
+   "FERC and DOE rulemakings implementing the 20 MW+ large-load cost rule, the state-first backstop siting process and the community assistance program",
+   "State utility commission large-load tariff filings (collateral, exit fees, minimum bills) responding to the federal rule",
+   "Litigation or legal challenges over the bill's NEPA limits and its \"disparate treatment\" provisions"
   ],
   "research": [
    {
-    "question": "Does requiring 20 MW+ loads to pay full incremental grid costs, plus financial guarantees and exit fees, change where data centers locate and whether they choose firm service, interruptible service or on-site generation?",
-    "shock": "Senate passage on Nov. 19, 2026, and the Sept. 30 introduction as announcement events; enactment, if it occurs, as the treatment",
-    "data": "Large-load interconnection queues by RTO; data-center siting announcements and cancellations; utility large-load tariff filings before and after the bill"
+    "question": "Does requiring 20 MW+ loads to pay full incremental grid costs change where data centers locate and whether they choose firm service, interruptible service or on-site generation?",
+    "shock": "Enactment, expected December 2026, as treatment. Sept. 30 introduction, Nov. 19 Senate passage and Dec. 1 House passage as announcement events.",
+    "data": "RTO large-load interconnection queues; data center siting announcements and cancellations; utility large-load tariff filings before and after enactment"
    },
    {
-    "question": "How should a utility size transmission capacity under uncertain large-load demand when guarantees, exit fees and stranded-cost liability shift demand risk onto the loads?",
-    "shock": "Move from the 1994 FERC 'higher-of' pricing to a 'large loads pay' rule with stranded-cost liability",
-    "data": "Utility load forecasts versus realized connections; large-load tariff terms (collateral, minimum bills, exit fees); FERC dockets"
+    "question": "How should utilities size transmission under uncertain large-load demand when guarantees, exit fees and stranded-cost liability shift demand risk onto the loads?",
+    "shock": "Shift from cost socialization to a statutory 'large loads pay' rule",
+    "data": "Utility load forecasts versus realized connections; large-load tariff terms; FERC implementation dockets"
    },
    {
-    "question": "Does a state-first review window before FERC backstop authority shorten permitting times for high-voltage interstate transmission?",
-    "shock": "The one-year state review requirement (reportedly for 345 kV+ lines), if enacted",
+    "question": "Does a one-year state-first window before FERC backstop authority shorten permitting times for high-voltage interstate transmission?",
+    "shock": "Enactment of the state review window (reportedly for 345 kV+ lines)",
     "data": "Permitting timelines for interstate high-voltage lines by state; FERC backstop siting dockets"
    }
   ]
  },
- "updated": "2026-11-20",
+ "updated": "2026-12-02",
  "items": [
   "2026-11-03#2",
   "2026-11-08#2",
-  "2026-11-20#1"
+  "2026-11-20#1",
+  "2026-12-02#1"
  ],
  "sources": [
+  "https://en.wikipedia.org/wiki/Bipartisan_American_Affordability_and_Jobs_Act_of_2026",
+  "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+  "https://www.latitudemedia.com/news/senate-clears-permitting-reform-after-a-bitter-split-among-greens/",
   "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
-  "https://www.washingtontimes.com/news/2026/nov/19/senate-passes-bipartisan-american-affordability-jobs-act-without/",
-  "https://www.utilitydive.com/news/senate-permitting-bill-would-expand-federal-role-in-electric-transmission-s/831886/",
-  "https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/",
-  "https://www.energy.senate.gov/press/dem/heinrich-lee-capito-and-whitehouse-introduce-bipartisan-american-affordability-and-jobs-act-of-2026/",
-  "https://www.energy.senate.gov/press/rep/lee-capito-heinrich-and-whitehouse-release-substitute-amendment-to-bipartisan-american-affordability-and-jobs-act-of-2026/",
-  "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html",
-  "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=CCD27C16-CBA8-4E56-BFAE-C30D16E0AE61",
-  "https://www.naco.org/news/us-senate-advances-bipartisan-american-affordability-and-jobs-act-initial-procedural-vote",
-  "https://thehill.com/policy/energy-environment/6227652-baaja-bipartisan-permitting-reform-bill-vote/",
-  "https://www.cbsnews.com/news/senate-bipartisan-permitting-reform-bill-energy-baaja-trump/",
-  "http://www.washingtonexaminer.com/news/senate/4807710/senate-democrats-republicans-who-voted-against-permitting-reform/"
+  "https://bipartisanpolicy.org/issue-brief/whats-in-the-speed-act/",
+  "https://thehill.com/policy/energy-environment/3776418-senate-rejects-manchins-energy-permitting-amendment-to-defense-bill/",
+  "https://repeatproject.org/docs/REPEAT_IRA_Transmission_2022-09-22.pdf",
+  "https://apnews.com/article/trump-offshore-wind-energy-projects-fossil-fuels-2240e0178af111dfcff46c902cb646e2"
  ]
 }
