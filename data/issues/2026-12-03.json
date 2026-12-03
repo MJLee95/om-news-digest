@@ -1,0 +1,388 @@
+{
+ "intro": "Today's issue covers five shocks: an islanded gas plant that lets an AI data center skip the Texas grid queue, a new Section 301 tariff proposal that may trigger another trans-Pacific frontloading rush, the DRC cobalt export suspension, a $13.25M New York settlement that comes with a packaging-reduction mandate, and CDP's first A list since it became a for-profit company.",
+ "items": [
+  {
+   "candidate_id": 46,
+   "headline": "Vistra, Diamondback and Helix form JV for 486 MW islanded gas-plus-battery plant to power AI data center near Midland, Texas",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+   "summary": "Vistra, Diamondback Energy and KKR-backed Helix Digital Infrastructure formed a joint venture to invest up to (or about) $2.3B in a 486 MW plant of modular gas generators and battery storage at the Bryant Ranch data center campus near Midland, Texas. An unnamed 'frontier AI lab' signed a 15-year PPA for phase one, which is targeted for Q4 2027 and will run islanded (not connected to the grid). A grid connection adding about 800 MW is expected in early 2029, pending approval from ERCOT.",
+   "background": "AI campuses need hundreds of megawatts faster than grid interconnection can deliver them. 'Bridge-to-grid' on-site generation is one workaround. In this deal each partner contributes a different input. Vistra builds and operates the power system. Diamondback supplies land, natural gas and recycled water through Deep Blue, its water partnership with KKR. Helix supplies the data center infrastructure and capital. Reports say the grid connection depends on ERCOT's 'Batch Zero' study process and a Texas utility commission rule on collateral.",
+   "problem": "The AI lab is locking in 15 years of power from an asset that is only meant to be a 'bridge' until a grid link arrives, and that link is uncertain. Several questions are open: who bears the risk if the 2029 interconnection slips or is denied, how islanded reliability is achieved without grid backup, and what this means for emissions and for how gas assets are used once the campus joins the grid. Ownership shares, financing, and whether the $2.3B covers the buildings were not disclosed.",
+   "where_why": "The problem sits at the interconnection stage of large-load siting. Grid studies and collateral rules run on multi-year timelines, while AI labs want capacity within months. That mismatch pushes firms toward vertically integrated, behind-the-meter supply. Uncertainty about the grid-connection date and the long PPA create a capacity-investment-under-uncertainty problem. Spreading the risk across an energy producer, a utility-scale generator and a developer is a coordination and contracting choice.",
+   "stakeholders": [
+    {
+     "name": "Frontier AI lab (unnamed)",
+     "stake": "Wants fast, firm power; is committed to a 15-year PPA whose terms after the grid connection are unknown"
+    },
+    {
+     "name": "Vistra",
+     "stake": "Gets long-term contracted revenue and a new business line in islanded power for large loads; carries build and operating risk"
+    },
+    {
+     "name": "Diamondback Energy",
+     "stake": "Earns from gas, land and water it already controls in the Permian; gains a local buyer for gas"
+    },
+    {
+     "name": "Helix / KKR",
+     "stake": "Deploys data center capital; needs power delivered on time to lease capacity"
+    },
+    {
+     "name": "ERCOT and Texas PUC",
+     "stake": "Must decide on the 800 MW grid connection and collateral rules while protecting grid reliability"
+    }
+   ],
+   "hints": [
+    "Treat 'bridge-to-grid' as a real option: what is the value of islanded capacity as a function of the distribution of interconnection delay?",
+    "Compare islanded and grid-tied large loads using ERCOT's large-load queue. Do on-site generation deals cluster where queue times or collateral requirements are highest?",
+    "Look at the vertical-integration angle: why bundle gas supply, land and water into one JV instead of contracting for each separately?"
+   ],
+   "data_leads": "ERCOT large-load interconnection reports and Batch Zero filings; EIA-860 for the new gas and battery units; Texas PUC dockets on large-load collateral rules; Vistra and Diamondback SEC filings.",
+   "keywords": [
+    "interconnection queues",
+    "power purchase agreements",
+    "gas turbines",
+    "vertical integration",
+    "collateral requirements"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "eia860"
+   ],
+   "related": [
+    {
+     "title": "Net-Metered Distributed Renewable Energy: A Peril for Utilities?",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3854",
+     "cites": 75,
+     "why": "Models how customer self-generation affects utility profits and welfare under wholesale market dynamics, a useful starting point for thinking about large loads that bypass the grid."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 02"
+  },
+  {
+   "candidate_id": 74,
+   "headline": "USTR proposes Section 301 tariffs restoring struck-down IEEPA rates; Freightos expects trans-Pacific frontloading",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+   "summary": "USTR found that industrial practices in China, the EU and 12 other countries create structural excess capacity and are actionable under Section 301. It proposed tariffs that would mostly restore the 15%–18% emergency (IEEPA) duty levels the Supreme Court struck down in February. China would start at 20%, with 40% if it does not comply, and ceilings for Vietnam, India and Singapore would be 35%, 25% and 20%. Written comments are due January 5 and hearings begin January 25. Freightos expects the wait of at least two months to cause more frontloading before Lunar New Year, even though trans-Pacific rates are currently cooling (West Coast about $7,100/FEU, East Coast about $9,000/FEU).",
+   "background": "The Supreme Court decision in February removed the IEEPA tariffs. Section 301 is a slower legal route that requires findings and hearings, so it creates a known delay between announcement and imposition. The new tariffs would not stack on the forced-labor Section 301 tariffs introduced in July; the higher of the two would apply. Country rates depend on trade deals that are still being negotiated (Vietnam's ceiling would fall to 20%, India's to 17% and Singapore's to 10% if deals are finalized). The U.S.–China trade truce expires January 10.",
+   "problem": "Importers must decide whether to pull orders forward. That means paying today's elevated freight and holding extra inventory to avoid a duty that may or may not arrive, at a rate that may or may not apply. Freight rates are still about $5,000/FEU above May's pre-peak levels, so the hedge is costly. Some rates also depend on bilateral deals, which adds country-specific uncertainty.",
+   "where_why": "The friction comes from the policy process itself. A public comment and hearing period creates a predictable window between when a tariff is announced and when it can be imposed. In that window, importers' inventory timing reacts, and their combined pre-buying pushes up ocean freight demand and rates on specific lanes. Uncertainty about final rates and deal outcomes turns sourcing and inventory decisions into bets.",
+   "stakeholders": [
+    {
+     "name": "US importers and retailers",
+     "stake": "Want to avoid tariffs; risk freight spikes, extra holding costs and overstock"
+    },
+    {
+     "name": "Ocean carriers",
+     "stake": "Gain from a demand surge and higher spot rates around Lunar New Year"
+    },
+    {
+     "name": "USTR / White House",
+     "stake": "Want negotiating leverage with China and other partners ahead of the January 10 truce expiry"
+    },
+    {
+     "name": "Exporters in Vietnam, India and other countries",
+     "stake": "Rates depend on finishing trade deals; risk of losing orders through trade diversion"
+    }
+   ],
+   "hints": [
+    "Run an event study around announcement dates: the IEEPA ruling, this proposal, the hearings and the truce expiry, against weekly container volumes and spot rates.",
+    "Use an inventory model with an anticipated cost jump at an uncertain time and rate to ask when frontloading is optimal and how freight costs cut into the gain.",
+    "Exploit the cross-country variation in proposed ceilings and deal-contingent rates to test for trade diversion."
+   ],
+   "data_leads": "USITC DataWeb and Census USA Trade Online monthly imports by country and tariff line; Federal Register Section 301 notices; Freightos or Xeneta container rate indices (commercial) or public Drewry WCI; Panjiva bill-of-lading data for firm-level timing.",
+   "keywords": [
+    "pre-buy behavior",
+    "freight rates",
+    "inventory management",
+    "trade diversion",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "Freightos Baltic Index (FBX)"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Carrier Portfolio Management for Shipping Seasonal Products",
+     "journal": "Operations Research",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/opre.2017.1616",
+     "cites": 22,
+     "why": "Models a shipper's choice among vessels with different schedules and freight rates, a natural base to extend to choosing shipping timing ahead of a tariff."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+   "follows": [
+    {
+     "id": "2026-11-26#1",
+     "label": "Nov 26 · USTR proposes Section 301 tariffs of 15–35% on 14 economies over 'structural exc"
+    }
+   ],
+   "source": "FreightWaves",
+   "date": "Dec 02"
+  },
+  {
+   "candidate_id": 162,
+   "headline": "DRC cobalt export suspension takes effect; artisanal miners face unpaid deliveries and fewer legal sales channels",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.mining.com/web/congo-artisanal-cobalt-miners-fear-deeper-hardship-after-export-ban-takes-effect/",
+   "summary": "The Democratic Republic of Congo's suspension of cobalt exports took effect on November 30, 2026. Congo produces more than 70% of the world's mined cobalt. State-owned Entreprise Générale du Cobalt (EGC), which holds a monopoly on buying artisanal ore from designated zones, says it will keep buying. Miners told Reuters that EGC issues only receipts, that one group was still unpaid 30 days after delivering, and that they 'will protest again.'",
+   "background": "Congo has stepped into the cobalt market more and more to support prices. The suspension covers both industrial and artisanal output and has no announced end date. Shipments can resume only after the minerals regulator ARECOMS issues a separate authorization. Tens of thousands of artisanal miners in the southern copper-cobalt belt depend on this ore. Many lack identification and documents, and there are few properly developed mining zones, so they are already outside formal supply chains. There were violent miner protests in Kolwezi in October.",
+   "problem": "An export restriction meant to support prices pushes the burden onto the most informal tier of the supply chain. The state buyer's limited funds and capacity create payment delays and could drive ore into informal channels. That undermines traceability, which battery makers' due diligence depends on.",
+   "where_why": "The problem sits at the first link of the chain, where ore is sold from artisanal sites to a single buyer. The causes are monopsony power, EGC's limited cash and capacity, missing formalization (no ID, no legal zones), and an authorization process with no set timeline. Downstream, refiners and battery makers face supply concentration and uncertainty about when exports resume.",
+   "stakeholders": [
+    {
+     "name": "Artisanal miners and their families",
+     "stake": "Income, timely payment and legal sales channels"
+    },
+    {
+     "name": "EGC (state buyer)",
+     "stake": "Keeping its monopoly and credibility; needs funds to absorb output"
+    },
+    {
+     "name": "DRC government / ARECOMS",
+     "stake": "Higher cobalt prices and revenue versus social unrest"
+    },
+    {
+     "name": "Battery and EV makers and refiners",
+     "stake": "Supply security, input costs, and responsible-sourcing compliance"
+    }
+   ],
+   "hints": [
+    "Model a monopsony buyer facing a budget constraint: what happens to informal side-selling when the buyer pays late?",
+    "Use the suspension as a supply shock and compare cobalt price responses with any shift by battery makers toward other chemistries or non-DRC sources.",
+    "Puzzle: price support at the export level may weaken traceability at the mine level. How do the two interact?"
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries for cobalt; UN Comtrade DRC cobalt exports (HS 2605, 8105); Benchmark or Fastmarkets cobalt prices (commercial; public alternative LME cobalt); battery makers' responsible-minerals reports.",
+   "keywords": [
+    "export controls",
+    "raw material security",
+    "multi-tier traceability",
+    "supplier concentration",
+    "smallholder inclusion"
+   ],
+   "dataset_candidates": [
+    "RMI Cobalt Reporting Template / Responsible Minerals Initiative data"
+   ],
+   "datasets": [
+    "usgs_minerals",
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Blockchain for Supply Chain Traceability: Business Requirements and Critical Success Factors",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13147",
+     "cites": 1159,
+     "why": "Uses cobalt mining as a motivating case for traceability requirements, which this ban may make harder to meet."
+    },
+    {
+     "title": "Undiversity, Inequity, and Exclusion in Supply Chains: The Unintended Fallout of Economic Sanctions and Consumer Boycotts",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478231226021",
+     "cites": 32,
+     "why": "Traces how sanctions spill over onto innocent supply-chain members, similar to how export bans hit artisanal miners."
+    }
+   ],
+   "url": "https://www.mining.com/web/congo-artisanal-cobalt-miners-fear-deeper-hardship-after-export-ban-takes-effect/",
+   "follows": [
+    {
+     "id": "2026-11-24#1",
+     "label": "Nov 24 · DRC to halt all cobalt exports for four months from November 30, 2026, and caps "
+    }
+   ],
+   "source": "Mining.com",
+   "date": "Dec 02"
+  },
+  {
+   "candidate_id": 11,
+   "headline": "Target settles NY bag-law violations for $13.25M and must cut 4,000 metric tons of store-brand plastic packaging by FY2031",
+   "theme": "Circular Economy",
+   "original_url": "https://www.packagingdive.com/news/target-new-york-attorney-general-agreement-plastic-bags/876113/",
+   "summary": "NY Attorney General Letitia James announced on December 1, 2026 that Target will pay $13.25 million after at least 53 stores, mostly in the New York City area, handed out non-woven polypropylene bags in violation of the Bag Waste Reduction Act. Under the Assurance of Discontinuance, Target must certify that none of its 109 NY stores distributes plastic bags. It must also cut store-brand plastic packaging by 4,000 metric tons against a 2025 baseline by the end of fiscal 2031, reporting progress every October 1.",
+   "background": "New York's 2020 law has no exemption for plastic bags marketed as reusable. Non-woven polypropylene bags can look like fabric, which made the violation less obvious. New York is one of 12 states that ban plastic bags at checkout. The penalty goes to the state's Environmental Protection Fund, the Department of Environmental Conservation worked on the investigation, and the settlement also limits Target's recyclability claims about the bags.",
+   "problem": "A bag-law enforcement case resulted in a company-wide packaging-reduction obligation. That raises questions about how enforcement can trigger operational changes far beyond the original violation, how a 4,000-ton cut will actually be achieved (lighter packaging, material switches, reformulation), and whether firms can comply with a law by substituting a material that technically fits it.",
+   "where_why": "The problem arises where the retailer specifies store-brand packaging and checkout materials, under state-level rules that differ from state to state. Ambiguity over what counts as a 'reusable' bag invites material substitution that meets the letter but not the intent of the law. Weak monitoring was eventually followed by negotiated settlements that set targets.",
+   "stakeholders": [
+    {
+     "name": "Target",
+     "stake": "Penalty cost; must redesign private-label packaging and report against a 2025 baseline"
+    },
+    {
+     "name": "NY Attorney General and DEC",
+     "stake": "Credible enforcement of the bag law; a deterrent example"
+    },
+    {
+     "name": "Private-label packaging suppliers",
+     "stake": "Must redesign or switch materials to meet Target's reduction"
+    },
+    {
+     "name": "Other retailers in bag-ban states",
+     "stake": "Exposure to similar enforcement over 'reusable' plastic bags"
+    }
+   ],
+   "hints": [
+    "Enforcement settlements as policy instruments: compare targets set by settlements with EPR mandates in how well they produce measurable source reduction.",
+    "Track the annual October 1 reports to see which levers deliver the 4,000 tons (lighter packaging versus switching away from plastic).",
+    "Look at loophole substitution: did plastic bag bans shift retailers toward thicker 'reusable' plastics across the 12 states?"
+   ],
+   "data_leads": "Target's annual progress reports and sustainability disclosures; NY AG settlement documents; state EPR program reports; Mintel GNPD for store-brand packaging changes (or EPA MSW facts as a public baseline).",
+   "keywords": [
+    "packaging regulation",
+    "regulatory enforcement",
+    "state environmental policy",
+    "greenwashing"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_epr",
+    "mintel_gnpd"
+   ],
+   "related": [
+    {
+     "title": "Do E‐Waste Laws Create Behavioral Spillovers? Quasi‐Experimental Evidence from California",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13182",
+     "cites": 49,
+     "why": "Gives quasi-experimental evidence on behavioral spillovers from state waste laws, relevant to how bag bans change behavior beyond what they directly target."
+    }
+   ],
+   "url": "https://www.packagingdive.com/news/target-new-york-attorney-general-agreement-plastic-bags/876113/",
+   "follows": [],
+   "source": "Packaging Dive",
+   "date": "Dec 02"
+  },
+  {
+   "candidate_id": 24,
+   "headline": "CDP's first A list as a for-profit company: ~300 firms join, ~200 drop off; Siemens and AstraZeneca lose A status",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://trellis.net/article/cdp-a-list-2026/",
+   "summary": "CDP published its 2026 A list on December 2, the first since it became a for-profit company. About 17,000 companies were scored. Only 5% received an A for climate, 2% for water security and 0.3% for forests. More than 300 firms joined the list, including Barclays, Mercedes-Benz, BNP Paribas and Applied Materials, and about 200 dropped off, including AstraZeneca, BASF, Siemens and Inditex. China added the most new companies.",
+   "background": "CDP's scores are widely used by investors and buyers as an environmental disclosure benchmark, and CDP's supply-chain program feeds procurement decisions. A secondary source reports the list grew to 1,032 firms from 899 in 2025, though Trellis does not confirm this. The full searchable list usually comes out in January, and no reasons were given for firms dropping off.",
+   "problem": "The rater's governance changed while its ratings shifted. Researchers can ask whether a for-profit CDP has incentives that affect scoring or how easy the list is to get onto (rater conflicts of interest). They can also ask whether the large churn reflects changes in firms' actual environmental performance or changes in scoring methodology and in how firms respond to the questionnaire.",
+   "where_why": "The friction is in the rating step between firm disclosure and stakeholder use. There is an information asymmetry between what firms do and what they report. If the rater's revenue depends on rated firms, its incentives may not line up with users'. Methodology changes can produce mechanical rating shifts that have nothing to do with performance.",
+   "stakeholders": [
+    {
+     "name": "CDP",
+     "stake": "Credibility of its ratings and revenue under the new for-profit model"
+    },
+    {
+     "name": "Rated companies (e.g., Siemens, Barclays)",
+     "stake": "Reputation, investor demand and standing with customers who use CDP scores"
+    },
+    {
+     "name": "Investors and financial institutions",
+     "stake": "Reliable signals; CDP says financial institutions have the most to lose from inaction"
+    },
+    {
+     "name": "Corporate buyers using CDP supply-chain scores",
+     "stake": "Accurate supplier screening"
+    }
+   ],
+   "hints": [
+    "Treat the for-profit conversion as a change in the rater's incentives: compare how many firms move into and out of A grades before and after, against other raters such as MSCI or LSEG.",
+    "Mechanical versus real changes: do firms that lose an A show any change in emissions as reported to EPA GHGRP?",
+    "Look at whether investors or customers react to gaining or losing an A, and whether the reaction differs for financial firms."
+   ],
+   "data_leads": "CDP A list archives and responses (on request); MSCI or LSEG ESG scores for comparison; EPA GHGRP facility emissions for US firms; CRSP returns around December 2.",
+   "keywords": [
+    "esg rating disagreement",
+    "conflicts of interest",
+    "voluntary disclosure",
+    "rating agency regulation"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "cdp",
+    "msci_esg"
+   ],
+   "related": [
+    {
+     "title": "Do Mutual Funds Respond to Mechanical Changes in ESG Ratings?",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2024.06184",
+     "cites": 17,
+     "why": "Shows that mutual funds respond to purely mechanical ESG rating changes, directly relevant if CDP's grade shifts reflect methodology changes rather than performance."
+    },
+    {
+     "title": "Climate Regulation and Emissions Abatement: Theory and Evidence from Firms’ Disclosures",
+     "journal": "Management Science",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/mnsc.2021.00482",
+     "cites": 132,
+     "why": "Uses CDP responses to measure firms' beliefs and abatement, showing how CDP data can be used for rigorous empirical work."
+    }
+   ],
+   "url": "https://trellis.net/article/cdp-a-list-2026/",
+   "follows": [],
+   "source": "Trellis",
+   "date": "Dec 02"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 16,
+   "takeaway": "The paper builds a supply-network method to estimate firms' Scope 3 emissions. It finds that the estimates depend mainly on how much of the supply chain is observed, not on how the transaction links are weighted.",
+   "connection": "It bears on CDP's A-list scoring: if Scope 3 numbers swing with network coverage, rating changes may reflect gaps in what is observed as much as real performance.",
+   "title": "EXPRESS: A Network Approach to Scope 3 Emissions",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261515530"
+  },
+  {
+   "candidate_id": 20,
+   "takeaway": "Using LLMs to extract firm–commodity links from Chinese firms' disclosures, the paper shows that institutional and retail investors react differently to global commodity shocks that pass through input–output supply chain links.",
+   "connection": "It is a ready template for studying how equity markets price exposure to the DRC cobalt export suspension among battery- and EV-linked firms.",
+   "title": "EXPRESS: The Rise of Cross-Asset Supply Chain Linkages: Do Stock Investors Care about Global Commodity Risk?",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261515527"
+  }
+ ],
+ "thread_to_pull": "Three of today's stories turn on a predictable delay between a policy signal and its enforcement: the Section 301 comment and hearing window, ERCOT's interconnection studies that the Texas JV works around with an islanded plant, and the open-ended ARECOMS authorization for Congolese cobalt. In each case firms respond to the delay itself, by frontloading, building their own generation, or rerouting ore through informal channels. Comparing how the length and uncertainty of these delays shape firms' operational responses across trade, energy and minerals could be a fruitful line of research.",
+ "also": [
+  {
+   "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+   "url": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
+   "source": "Supply Chain Dive",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "EFRAG Reconsiders Lighter CSRD Sustainability Reporting Rules for Non-EU Companies",
+   "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
+   "source": "ESG Today",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "U.S. Food Waste Pact 2026 Data Report",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JeDA2YllGTURHLVpCS2o4SEtjQmlwVk5fNmVxaFZSQ19ZRWEyczZLa21rZUlwVjJHLVlaYUdKc2lCNDJDaEVGWTdodnIxckZ2bGpKTURsbVFtS0RWbmlNMDlkVERmZGN4RXk1OGVaejJaUkE?oc=5",
+   "source": "ReFED",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Oregon wildfire costs hit $2.2B, study warns of rising bills",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXd5TzdNZzJLNVJBSDUyNWcyeGdiZjdfaUp1V0ZFcWhhM0xUa1k5aWZ4VVNHamtlZjJsVDFmR0F2S1VQS3R3cnJfMEJfcEFlME1NZzc4Z0pZcUVNYk14U1Rqd1A0dEp3RkdGdWFjYUZnQTNxQU5GQjJnZEhwUG84aEtaZjFxVWQ0TmlhT1c5Mm1Jb3lUZDVlc2lFV19IUzV5TkN6ZWVVYTFFb3FBbVZOM3RKR3dmLVdzMWVXWlBnSGFHTmRsamlfdDJsSUdvNUk?oc=5",
+   "source": "KDRV",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Oregon data center task force wants strict rules on power, water, and NDAs — and much smaller tax breaks",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVHpDN2FrMFRRTlVkOTg3TVlZRVJLTVV0SlBfR0VMVUV3a1FTN2ZXaGVGVUphTWpjWlpjTFJ5SmJfT0tFZi0zNUdoWVJkbmUydlNiZ2VweWJvMXlzQU9nb0ZxVzQ5WEF6M1RhUWtuNzlKdWc4UmdrbzFDd1M5Tk4zT1VGWFplWXk4Z1U2cGhhUERzLXlFMnhldUFjNmM5SXQ5Rkg4Nk1vSzhXVW5MNTl2alZ3NlI4TE9kZ1FxUXoyQmNjejN5RjczVDY5OXh2VDFTWl9yWmNKNThYQXZZUE1Qa3NXOXBrSnRjeGc4?oc=5",
+   "source": "OregonLive.com",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "2026-11-24#1",
+ "created": "2026-12-03",
+ "updates": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    "2026-11-24#1",
+    "2026-12-03#3"
+   ],
+   "note": "New thread. It opened with ARECOMS's 23 Nov 2026 announcement of a second cobalt export ban, with Benchmark's deficit and price-impact estimates, and with reports from the ban's start on 30 Nov that artisanal miners selling to EGC face unpaid deliveries."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "DRC's Second Cobalt Export Suspension (Nov 2026)",
+  "summary": "On 30 November 2026 the DRC, which supplies more than 70% of the world's mined cobalt, again suspended all cobalt exports. The suspension has no fixed end date, and ARECOMS will review it around the end of March 2027. Chinese spot prices jumped, and analysts now project deeper 2026–27 supply deficits, while artisanal miners selling through the state buyer EGC report going unpaid.",
+  "origin": "ARECOMS, the DRC's strategic minerals regulator, first banned cobalt exports on 22 Feb 2025, when cobalt was at a nine-year low of about $10/lb. The ban was extended (date unconfirmed) and replaced on 15–16 Oct 2025 by a quota regime announced on 22 Sep 2025. That regime capped exports at 96,600 t a year for 2026 and 2027. Of this, 87,000 t is allocated pro rata by each firm's 2022–24 exports, and 9,600 t is held as a discretionary ARECOMS reserve. CMOC and Glencore received the largest shares. Alongside the February 2025 ban, EGC was made the sole exporter of artisanal cobalt. Prices rose to about $24/lb by Dec 2025, but shipments were slow (Glencore reportedly made no DRC cobalt sales until Q1 2026). Prices fell from mid-2026 as shipments rose and downstream buying weakened. ARECOMS adopted Decision No. 002/ARECOMS/2026 on 9 Nov 2026 and announced it on 23 Nov. Firms had to finish November exports by 29 Nov, and the ban took effect on 30 Nov.",
+  "causes": "ARECOMS cites a 'significant and sustained decline in cobalt prices' since mid-2026, slowing global consumption, rising inventories and speculative practices. Underlying drivers include the DRC's market power (more than 70% of mined supply), its aim to capture more value and processing at home (reportedly the main goal, per an unverified secondary source), and the state's wish to control volumes through quotas and the EGC artisanal monopoly. The market had expected a tighter quota rather than an outright ban.",
+  "actors": [
+   {
+    "name": "ARECOMS / DRC government",
+    "role": "Regulator that imposed the suspension and will redesign the quota allocation during the pause",
+    "stake": "Higher prices, control over volumes, more local processing. It can disqualify violators from future quotas."
+   },
+   {
+    "name": "CMOC and Glencore",
+    "role": "Largest quota holders; their exports are halted",
+    "stake": "Lost sales and stranded inventory. Unexported quota is not carried over. CMOC reportedly sold only 12,661 t of the 99,694 t it produced in 9M 2026 (unverified)."
+   },
+   {
+    "name": "Entreprise Générale du Cobalt (EGC)",
+    "role": "State monopoly buyer and exporter of artisanal cobalt from designated zones",
+    "stake": "Says it will keep buying. Its credibility is at risk from payment delays."
+   },
+   {
+    "name": "Artisanal miners",
+    "role": "Small-scale producers selling through EGC",
+    "stake": "Report receiving only receipts and going unpaid 30+ days after delivery. Fewer legal sales channels, and they threaten protests."
+   },
+   {
+    "name": "Chinese refiners and battery makers (e.g., CATL suppliers to Tesla, BYD)",
+    "role": "Hold about 70–75% of global refining capacity and depend on DRC feedstock",
+    "stake": "Feedstock security and input costs. They are drawing down inventories."
+   },
+   {
+    "name": "Benchmark Mineral Intelligence and market analysts",
+    "role": "Estimate the supply/deficit impact",
+    "stake": "Shape market expectations of the price and deficit path."
+   }
+  ],
+  "status": "The ban has been in force since 30 Nov 2026 and covers industrial, semi-industrial, small-scale and artisanal output. It lasts until ARECOMS expressly lifts it. A review around the end of March 2027 will not by itself restart exports. Volumes allocated but not exported before 30 Nov will not be reinstated, deferred or reallocated, and ARECOMS will revise the quota allocation mechanism during the pause. Benchmark puts the effective 2027 exports at 65,250 t, removing about 29,000 t. That figure appears to be Benchmark's estimate rather than an official cap, and it is internally inconsistent: 96,600 − 65,250 = 31,350 t. Benchmark projects the deficit widening to −54 kt in 2026 and −40 kt in 2027, or −127 kt counting only exportable material (unverified). Chinese spot refined cobalt rose from about 260,000 to above 300,000 yuan/t (unverified). Still open: the new quota formula, company responses, and whether artisanal protests occur.",
+  "watch": [
+   "ARECOMS review about four months after 30 Nov 2026 (around end of March 2027): lift, extend, or revised quotas",
+   "Publication of a revised quota allocation mechanism and any official 2027 export figure",
+   "CMOC and Glencore production/sales reports and stockpile disclosures (Q4 2026 results)",
+   "Artisanal miner protests and EGC payment performance"
+  ],
+  "research": [
+   {
+    "question": "How do downstream refiners and cathode makers adjust inventory, sourcing (e.g., Indonesian MHP, recycled cobalt) and chemistry choices when a dominant supplier imposes a sudden open-ended export ban? How does the response differ between a ban and a quota?",
+    "shock": "Export ban announced 23 Nov and effective 30 Nov 2026; compare with the Feb 2025 ban and the Oct 2025 quota switch",
+    "data": "China cobalt customs imports by origin, SMM/Benchmark spot prices, refiner and battery-maker inventory disclosures in quarterly filings"
+   },
+   {
+    "question": "How do quota allocation rules (pro rata on historical exports, use-it-or-lose-it, a discretionary reserve) shape producers' shipment timing and stockpiling? Can a stylized model explain the mid-2026 export surge that preceded the ban?",
+    "shock": "Sep–Oct 2025 quota launch; 29 Nov 2026 export deadline with no carry-over",
+    "data": "DRC export statistics, CMOC/Glencore production versus sales gaps, ARECOMS notices"
+   },
+   {
+    "question": "What are the operational and welfare effects of a state monopoly buyer (EGC) in an artisanal supply chain during an export halt, including payment delays and the risk of leakage to informal channels?",
+    "shock": "EGC artisanal export monopoly (Feb 2025) combined with the Nov 2026 export suspension",
+    "data": "Field surveys, Reuters reporting, NGO artisanal mining monitoring, trade-flow discrepancies via neighboring countries"
+   }
+  ]
+ },
+ "updated": "2026-12-03",
+ "items": [
+  "2026-11-24#1",
+  "2026-12-03#3"
+ ],
+ "sources": [
+  "https://ctol.digital/news/dr-congo-cobalt-halt-96600-tonne-quota/",
+  "https://news.metal.com/newscontent/DB3YVMTKX7ZOHJXNC2OAMVV6N2O57BWM2AMHH4Y-smm-analysis-the-drc-is-halting-cobalt-exports-again-how-long-can-the-rally-last",
+  "https://geopoliticaleconomist.com/articles/congo-cobalt-export-ban-quota-sovereignty",
+  "https://miningwrap.co.za/articles/drc-sets-96-600-tonne-cobalt-export-ceiling-for-2026-and-2027",
+  "https://in.marketscreener.com/news/congo-miners-urge-urgent-talks-to-clear-cobalt-export-backlog-ce7d51ddde8ff225",
+  "https://raw-science.org/congo-cobalt-export-ban-hydroxide-stockpile/",
+  "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/drc-slams-door-on-cobalt-exports-again-and-2027-supply-45572",
+  "https://www.skillings.net/congos-cobalt-export-halt-starts-monday/",
+  "https://exportfocusafrica.com/2026/11/25/drc-reimposes-cobalt-export-suspension-from-30-november-as-prices-fall-and-global-stocks-rise/",
+  "https://voltgridnews.com/story/congo-cobalt-export-suspension-starts-nov-30-ap-cites-75-of-supply",
+  "https://www.industrialinfo.com/news/article/congo-disrupts-global-market-for-critical-mineral-cobalt--365124",
+  "https://news.metal.com/newscontent/MURYNEJW44VQ25NCURQOJBKM633VG323DUSAYYI-drc-announces-suspension-of-cobalt-exports-again-from-november-30-to-reassess-the-ban-after-four-months"
+ ]
+}

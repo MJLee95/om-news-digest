@@ -1,0 +1,96 @@
+{
+ "id": "2026-11-26#1",
+ "created": "2026-12-03",
+ "updates": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    "2026-11-26#1",
+    "2026-12-03#2"
+   ],
+   "note": "New thread, opened by USTR's Nov 25, 2026 findings and proposed Section 301 tariffs on 14 economies over structural excess capacity. FreightWaves adds that the proposal largely restores the struck-down IEEPA rate levels, and that Freightos expects the roughly two-month wait to drive frontloading before Lunar New Year."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "USTR Section 301 'excess capacity' tariffs replacing struck-down IEEPA duties",
+  "summary": "On Nov 25, 2026, USTR found that 14 of 16 investigated economies create 'structural excess capacity' in manufacturing and proposed Section 301 tariffs of roughly 15–40% by country. The tariffs would largely rebuild the country-by-country IEEPA tariffs the Supreme Court struck down in February 2026. Nothing is in effect yet: comments are due Jan 5, 2027, hearings start Jan 25, and no tariff can take effect before 2027.",
+  "origin": "In Feb and Apr 2025, Trump imposed tariffs under IEEPA, first on Canada, Mexico and China and then the 'Liberation Day' reciprocal tariffs. On Feb 20, 2026, the Supreme Court ruled in Learning Resources v. Trump (consolidated with V.O.S. Selections) that IEEPA does not authorize tariffs. The ruling did not address refunds, which Thomson Reuters estimated at about $175B. From Feb 24, 2026, a temporary 10% Section 122 tariff applied to all imports. The Court of International Trade held it unlawful, but the ruling was stayed on appeal (State of Oregon v. US), and the tariff expired on Jul 24, 2026. On Mar 11, 2026, USTR self-initiated two sets of Section 301 investigations. One covered excess capacity in 16 economies: China, EU, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Korea, Vietnam, Taiwan, Bangladesh, Mexico, Japan and India. The other covered failure to ban forced-labor imports in about 60 economies. In spring 2026, USTR received more than 1,070 comments and held hearings May 5–8 with about 140 witnesses. It consulted 12 economies May 12–27 without resolution; China and Bangladesh declined to consult. Forced-labor Section 301 tariffs of 10–12.5% took effect Jul 24, 2026.",
+  "causes": "USTR's stated rationale is that foreign policies creating or sustaining excess manufacturing capacity are 'unreasonable' and burden US commerce. In practice, Section 301 gives the administration a durable legal basis for country-specific tariffs after the IEEPA ruling. The Supreme Court dissent had noted that other statutes 'might justify most (if not all)' of the tariffs. Unlike Section 122, Section 301 has no expiry. Tiered 'alternative' rates also give USTR leverage: they reward existing trade deals and pressure India, Vietnam and Singapore to conclude deals.",
+  "actors": [
+   {
+    "name": "President Trump / USTR",
+    "role": "Made the excess-capacity findings and proposed country rates with higher fallback rates.",
+    "stake": "Restore tariff leverage on a legally durable statute and push partners into trade deals."
+   },
+   {
+    "name": "Partners with deals (EU, Japan, Korea, Taiwan, Switzerland, Malaysia, Cambodia, others)",
+    "role": "Face main rates that reflect their existing commitments, with higher rates if USTR judges compliance unsatisfactory.",
+    "stake": "Keeping the lower 15–18% rates rather than fallbacks of up to 20–25%."
+   },
+   {
+    "name": "India, Vietnam, Singapore",
+    "role": "Have no finished deal, so they start at higher rates (25%, 35%, 20%).",
+    "stake": "Rates fall to 17%, 20% and 10% respectively if they sign deals."
+   },
+   {
+    "name": "China",
+    "role": "Refused to consult; proposed at up to 20% (10% on a separate product list), with up to 40% if non-compliant.",
+    "stake": "Exposure on top of existing 2018 Section 301 duties; its official response is unconfirmed."
+   },
+   {
+    "name": "US importers and states (Learning Resources, V.O.S., State of Oregon plaintiffs)",
+    "role": "Challenged the IEEPA and Section 122 tariffs and are seeking refunds.",
+    "stake": "Refunds of IEEPA and Section 122 duties, and possible challenges to the new Section 301 actions."
+   },
+   {
+    "name": "Shippers, carriers and forwarders (e.g., Freightos)",
+    "role": "Expect frontloading of trans-Pacific imports before tariffs and Lunar New Year.",
+    "stake": "Spot rates and capacity; West Coast about $7,100/FEU and East Coast about $9,000/FEU, currently cooling."
+   }
+  ],
+  "status": "These are proposals only. Current duties in effect are the forced-labor Section 301 tariffs (10–12.5%), the 2018 China Section 301 tariffs and the Section 232 tariffs. Goods covered by Section 232 are excluded from the new proposal: steel, aluminum, copper, vehicles and parts, wood products, patented drugs and semiconductors. Proposed rates are calculated 'net of' existing Section 301 duties. For the EU, Japan, Korea, Switzerland and Taiwan, they are also net of MFN rates. USTR has not explained how the netting will work. USTR made no findings on Mexico or Norway and gave no reason. It also proposed modifying its existing Section 301 action on Brazil. Still open: final rates and timing, treatment of Mexico and Norway, netting mechanics, IEEPA and Section 122 refund status, foreign retaliation and possible litigation.",
+  "watch": [
+   "Dec 30, 2026: comment deadline on the proposed modification of the Brazil Section 301 action",
+   "Jan 5, 2027: written comments due on the excess-capacity tariff proposal",
+   "Jan 25, 2027: public hearings begin; final determination and effective date to follow (not before 2027)",
+   "Pre-Lunar New Year trans-Pacific bookings and spot rates as a frontloading signal; trade deals by India, Vietnam or Singapore that would trigger lower rates"
+  ],
+  "research": [
+   {
+    "question": "How do importers adjust inventory and shipment timing (frontloading) when there is a known announcement-to-effective lag before tariffs, and how does that shift freight rates and port volumes?",
+    "shock": "Nov 25, 2026 proposal, with comments due Jan 5, hearings Jan 25 and no tariffs before 2027; also the earlier Section 122 expiry on Jul 24, 2026",
+    "data": "US Census import data by HS code and country; bill-of-lading data (e.g., customs manifests); Freightos/FBX spot rates; port TEU statistics"
+   },
+   {
+    "question": "Do conditional 'deal vs. no-deal' tariff tiers change sourcing allocation across Asian supplier countries, for example Vietnam (35% vs. 20%) versus Malaysia and Thailand (18%)?",
+    "shock": "Country-differentiated proposed rates and any subsequent trade-deal announcements by India, Vietnam or Singapore",
+    "data": "Country-by-product US import shares; firm supplier disclosures (e.g., 10-K supplier lists, Panjiva/ImportGenius)"
+   },
+   {
+    "question": "How did the sequence of legal regimes (IEEPA, then Section 122, then Section 301) and the resulting tariff uncertainty affect firms' inventory buffers and reshoring decisions? Are Section 232-covered goods a natural control group?",
+    "shock": "Feb 20, 2026 Supreme Court ruling; Feb 24 Section 122 start; Jul 24 forced-labor tariffs; Nov 25 Section 301 proposal",
+    "data": "Compustat quarterly inventories; earnings-call mentions of tariffs; HTS-level tariff schedules distinguishing Section 232-excluded products"
+   }
+  ]
+ },
+ "updated": "2026-12-03",
+ "items": [
+  "2026-11-26#1",
+  "2026-12-03#2"
+ ],
+ "sources": [
+  "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+  "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
+  "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump",
+  "https://www.congress.gov/crs-product/LSB11398",
+  "https://www.swlaw.com/publication/supreme-court-strikes-down-ieepa-tariffs-the-refund-process-will-be-messy/",
+  "https://tax.thomsonreuters.com/blog/supreme-court-tariff-ruling-in-learning-resources-inc-",
+  "https://www.tradelawcounsel.com/insights-news/2026/7/4/section-122-surcharge-sunsets-july-24-what-importers-should-do-beforeand-afterthe-150-day-clock-runs-out",
+  "https://ustr.gov/sites/default/files/files/Press/Releases/2026/USTR%20301%20FRN%20Industrial%20Excess%20Capacity%20Final.pdf",
+  "https://www.hklaw.com/en/insights/publications/2026/03/ustr-launches-awaited-section-301-investigations",
+  "https://taxnews.ey.com/news/2026-0623-us-trade-representative-initiates-section-301-investigations-into-structural-excess-capacity-comment-period-and-hearings-announced",
+  "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
+  "https://www.steptoe.com/en/news-publications/global-trade-and-investment-law-blog/ustr-releases-its-preliminary-determination-in-its-section-301-structural-excess-capacity-and-production-investigation.html"
+ ]
+}
