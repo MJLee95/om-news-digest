@@ -2020,5 +2020,69 @@
    "2026-12-03#3"
   ],
   "last_seen": "2026-12-03"
+ },
+ "svenska kraftnät connection application statistics": {
+  "name": "Svenska kraftnät connection application statistics",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#1"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "nord pool day-ahead zonal price data": {
+  "name": "Nord Pool day-ahead zonal price data",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#1"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "ercot data center audit survey report (forthcoming)": {
+  "name": "ERCOT data center audit survey report (forthcoming)",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#2"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "lbnl utility-scale solar data": {
+  "name": "LBNL Utility-Scale Solar data",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#3"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "anza solar module price index": {
+  "name": "Anza solar module price index",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#3"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "ftc enforcement case database": {
+  "name": "FTC enforcement case database",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#4"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "cbp uflpa enforcement statistics": {
+  "name": "CBP UFLPA enforcement statistics",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#4"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "michigan egle report of solid waste landfilled in michigan": {
+  "name": "Michigan EGLE Report of Solid Waste Landfilled in Michigan",
+  "first_seen": "2026-12-04",
+  "items": [
+   "2026-12-04#5"
+  ],
+  "last_seen": "2026-12-04"
  }
 }

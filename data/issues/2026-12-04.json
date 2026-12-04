@@ -1,0 +1,396 @@
+{
+ "intro": "Today's issue covers two grid-side responses to data center demand: Sweden halts large-load connection decisions, and ERCOT tries to publish project-level data center details. It also covers three trade and enforcement shocks: worldwide Section 232 solar tariffs, a $100M FTC settlement over Shein's sourcing claims, and 50% US tariffs on Canadian municipal waste.",
+ "items": [
+  {
+   "candidate_id": 35,
+   "headline": "Sweden's transmission operator pauses all new 50 MW+ grid connection decisions until June 2027 as data center requests surge",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+   "summary": "Svenska kraftnät, Sweden's state-owned transmission operator, has paused nationwide connection decisions for single users needing 50 MW or more until June 30, 2027. The pause covers preliminary approvals, final connection decisions and major changes to agreements already offered, and was announced around Dec. 3, 2026. Users that help add new generation matching their demand in the same geographic area can be exempted.",
+   "background": "Data centers reportedly account for about 8 GW of a 26 GW connection queue in Sweden, according to DCD citing unnamed reports. Data Center Map lists 127 operational facilities run by 75 operators. Neighbouring Denmark's Energinet paused new large-load connection agreements in March and lifted the pause in June, so this is the second Nordic pause within a year. During the pause, Svenska kraftnät will study whether large users should pay for new generation and whether Sweden needs a national capacity check on top of today's local studies.",
+   "problem": "Demand is arriving faster than generation and grid capacity can be built. The operator cites risks to security of supply and higher electricity prices. The pause protects the system but holds up investments the government says it wants under electrification, and the rules that will apply after June 2027 are unknown.",
+   "where_why": "The bottleneck sits at the interconnection stage of the transmission system. Data centers can be set up quickly but need very large amounts of power, while generation and transmission take years to build: a timing mismatch. The current first-come queue with only local studies lets developers lodge speculative requests without paying for the system-wide capacity they consume. Regulatory uncertainty about the post-2027 regime, including possible 'bring your own generation' requirements, now hangs over siting and capacity decisions.",
+   "stakeholders": [
+    {
+     "name": "Svenska kraftnät",
+     "stake": "Wants to keep supply secure and prices competitive while still supporting electrification and investment."
+    },
+    {
+     "name": "Data center developers and operators",
+     "stake": "Face delays of up to 18+ months and possible obligations to fund new generation; may redirect projects to other countries."
+    },
+    {
+     "name": "Existing Swedish electricity consumers and industry",
+     "stake": "Exposed to price increases and reliability risk if large loads connect faster than generation is added."
+    },
+    {
+     "name": "Generation developers",
+     "stake": "Could gain bundled demand partners through the co-located generation exemption."
+    }
+   ],
+   "hints": [
+    "Treat the Danish pause (March–June) and the Swedish pause (Dec 2026–June 2027) as staggered shocks, and check for cross-border displacement of data center announcements to Norway, Finland or elsewhere.",
+    "The exemption for co-located new generation is effectively a 'bring your own capacity' rule. Look at capacity-investment models where the load must co-invest in supply, and ask who ends up bearing the risk.",
+    "Puzzle: does a hard size threshold such as 50 MW lead developers to split projects into smaller requests? Think about bunching at regulatory thresholds."
+   ],
+   "data_leads": "Svenska kraftnät connection queue statistics and press releases; Energinet announcements for the Danish comparison; Data Center Map facility listings; Nord Pool zonal prices; US analogue: LBNL Queued Up and ERCOT large-load reports.",
+   "keywords": [
+    "interconnection queues",
+    "siting moratorium",
+    "data center electricity demand",
+    "regulatory thresholds",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "Svenska kraftnät connection application statistics",
+    "Nord Pool day-ahead zonal price data"
+   ],
+   "datasets": [
+    "lbnl_queues"
+   ],
+   "related": [
+    {
+     "title": "Recent Developments in Security-Constrained AC Optimal Power Flow: Overview of Challenge 1 in the ARPA-E Grid Optimization Competition",
+     "journal": "Operations Research",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/opre.2022.0315",
+     "cites": 60,
+     "why": "Reviews security-constrained optimal power flow methods, the kind of system-wide capacity check Svenska kraftnät is weighing on top of local studies."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 04"
+  },
+  {
+   "candidate_id": 143,
+   "headline": "ERCOT seeks permission to publish water, power and noise data for 400+ Texas data center projects; only six developers agree",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
+   "summary": "ERCOT surveyed developers of more than 400 data center projects and asked their permission to publish project-level annual water use, requested power, expected maximum noise and GPS coordinates. As of Dec. 3, 2026, developers of only six projects had agreed. ERCOT plans to drop the location request, extend the deadline and publish by January, when the Legislature convenes.",
+   "background": "The survey, which had more than 250 questions, is part of an audit Gov. Greg Abbott ordered earlier this year. ERCOT originally promised to publish only an aggregated report and keep individual answers confidential. The Texas Tribune has counted at least 248 planned Texas data centers. Gov.-elect Gina Hinojosa has promised to pause data center approvals until lawmakers pass new protections.",
+   "problem": "Regulators and lawmakers want project-level data to plan the grid and judge local impacts, but developers submitted their answers expecting confidentiality. The Data Center Coalition says some details are competitive or covered by agreements, and that projects years away may change. The result is a classic standoff between voluntary disclosure and information asymmetry, playing out under looming political pressure.",
+   "where_why": "The friction sits at the large-load forecasting and interconnection stage. The grid operator relies on self-reported, often speculative demand figures. Developers have strategic reasons to withhold or inflate information: site competition, landowner negotiations, and queue positioning. The public bears externalities such as water, noise and power prices without visibility into them. Retroactively switching from confidential to public disclosure tests what incentives get firms to opt in.",
+   "stakeholders": [
+    {
+     "name": "ERCOT",
+     "stake": "Needs credible project-level data for load forecasting and to deliver a report to the Legislature by January."
+    },
+    {
+     "name": "Data center developers / Data Center Coalition",
+     "stake": "Want to protect competitive information and avoid disclosing figures that may change; also face reputational risk going into the session."
+    },
+    {
+     "name": "PUC of Texas and Legislature",
+     "stake": "Want the data to design new protections; commissioners frame disclosure as a way for developers to show they are good neighbours."
+    },
+    {
+     "name": "Local communities and advocates (e.g., Public Citizen)",
+     "stake": "Want to know about water, noise and power impacts near them."
+    }
+   ],
+   "hints": [
+    "Look at voluntary disclosure theory, which predicts unraveling. Here only 6 of 400+ opted in, so which project characteristics predict who discloses?",
+    "Compare what developers self-reported as requested power with ERCOT's later large-load interconnection records to measure how inflated or speculative the forecasts were.",
+    "The incoming governor's promised moratorium may change disclosure incentives. Check timing effects around the January session."
+   ],
+   "data_leads": "ERCOT large-load interconnection reports and the forthcoming audit report; PUC of Texas dockets; Texas Water Development Board water-use data; EIA-930 hourly ERCOT load.",
+   "keywords": [
+    "voluntary disclosure",
+    "load forecasting",
+    "data center electricity demand",
+    "demand signaling",
+    "interconnection queues"
+   ],
+   "dataset_candidates": [
+    "ERCOT data center audit survey report (forthcoming)"
+   ],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [
+    {
+     "title": "Market Reaction to Mandatory Nonfinancial Disclosure",
+     "journal": "Management Science",
+     "year": 2018,
+     "url": "https://doi.org/10.1287/mnsc.2018.3099",
+     "cites": 826,
+     "why": "Estimates how markets react to mandated nonfinancial disclosure, offering a lens on why firms resist moving from confidential to public project-level reporting."
+    },
+    {
+     "title": "How do suppliers respond to institutional complexity? Examining voluntary public environmental disclosure in a global manufacturing supply network",
+     "journal": "Journal of Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1002/joom.1293",
+     "cites": 76,
+     "why": "Examines what drives suppliers' voluntary public environmental disclosure, relevant to predicting which data center developers opt in."
+    }
+   ],
+   "url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
+   "follows": [],
+   "source": "The Texas Tribune",
+   "date": "Dec 03"
+  },
+  {
+   "candidate_id": 28,
+   "headline": "Worldwide Section 232 solar tariffs with price floors and a 15% duty take effect Dec. 4; panel prices already up 35%",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+   "summary": "Section 232 tariffs on imported solar panels and polysilicon and its derivatives took effect Dec. 4, 2026, setting price floors plus an additional 15% tariff in most cases. The White House finalized them in August after a Commerce Department investigation. According to Anza, the median panel price rose 35% from July to October to 38.5¢/W, up from imported module prices of 22–26¢/W before the announcement. Intertek CEA expects near-term prices above 40¢/W.",
+   "background": "Earlier US solar tariffs were country-specific and often evaded by shifting production to other countries. These apply worldwide. Domestic manufacturers such as Qcells support them. Rooftop installers had already been hit by higher interest rates and the loss of the homeowner solar tax credit. In a 2025 filing, SEIA and American Clean Power argued the tariffs would raise costs and reduce grid resilience.",
+   "problem": "The trade-off is between protecting and reshoring domestic module and polysilicon manufacturing and the higher cost of solar deployment. Utility-scale developers, for whom equipment is a larger share of project cost, have the most to lose. It is unclear how much the cost will pass through to power-purchase agreements and consumers, and whether jobs will actually be protected.",
+   "where_why": "The shock hits the upstream import stage: polysilicon, wafers and modules. A global scope removes the trade-diversion escape route, so the adjustment has to come through prices, domestic capacity or reduced demand. The gap between the announcement in August and the Dec. 4 effective date created incentives to frontload imports and build inventory. A price floor, unlike an ad valorem tariff alone, truncates the low end of the price distribution.",
+   "stakeholders": [
+    {
+     "name": "Domestic solar manufacturers (e.g., Qcells)",
+     "stake": "Gain price protection and a case for expanding US capacity and jobs."
+    },
+    {
+     "name": "Utility-scale solar developers",
+     "stake": "Face higher equipment costs that squeeze project economics and PPA pricing; are staying publicly quiet."
+    },
+    {
+     "name": "Rooftop installers",
+     "stake": "Less exposed to equipment costs relative to their other headwinds (interest rates, lost tax credit)."
+    },
+    {
+     "name": "Electricity buyers / PPA offtakers",
+     "stake": "May pay higher prices for solar power."
+    }
+   ],
+   "hints": [
+    "The 4-month gap between the August finalization and the Dec. 4 effective date is a clean window to look for pre-buying and inventory build-up in import data.",
+    "Compare this global, price-floor design with earlier country-specific solar duties that were circumvented: does removing trade diversion change the pass-through rate?",
+    "Pass-through from module prices to PPA prices is likely to differ between utility-scale and residential solar because equipment's share of project cost differs."
+   ],
+   "data_leads": "USITC DataWeb and Census trade data by HTS line for modules and polysilicon; Panjiva bill-of-lading data (public alternative: Census); LBNL utility-scale solar reports; EIA-860 planned solar capacity; Federal Register proclamations.",
+   "keywords": [
+    "price floors",
+    "pre-buy behavior",
+    "cost pass-through",
+    "industrial policy",
+    "tariff circumvention"
+   ],
+   "dataset_candidates": [
+    "LBNL Utility-Scale Solar data",
+    "Anza solar module price index"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "eia860"
+   ],
+   "related": [
+    {
+     "title": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12350",
+     "cites": 32,
+     "why": "Offers a theoretical framework and data sources for studying 2025-era US tariff shocks on supply chains, directly applicable to the Section 232 solar action."
+    },
+    {
+     "title": "Return to the United States: Impact of Reshoring Announcements and Reshoring Risks on Market Valuation",
+     "journal": "Management Science",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/mnsc.2022.00599",
+     "cites": 37,
+     "why": "Studies market valuation of reshoring announcements, relevant to judging whether the tariffs actually trigger domestic solar manufacturing."
+    }
+   ],
+   "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+   "follows": [],
+   "source": "Canary Media",
+   "date": "Dec 03"
+  },
+  {
+   "candidate_id": 0,
+   "headline": "Shein agrees to $100M FTC settlement that includes allegedly deceptive supplier-audit and cotton-origin claims",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+   "summary": "Shein will pay $100 million under a proposed stipulated order with the FTC, filed Nov. 24 in federal court in California; the money goes to consumer redress. Beyond shipping, cancellation and review-suppression claims, the FTC alleges Shein misrepresented its evoluSHEIN supplier audit ratings and its cotton traceability. Some samples labeled U.S.-grown came from other countries, including China, and more than 7% of samples couldn't be traced to any origin.",
+   "background": "Shein marketed evoluSHEIN products as made by suppliers with above-average third-party social-compliance audit ratings. The FTC says Shein never produced the individual audits and instead relied on limited assurance statements from its accounting firm, without giving the firm the almost 4,000 audits Shein says it ran in 2023. Shein claimed a 'robust cotton traceability program', but the only other approved region in its contracts was Eastern China. Reuters notes past allegations of Xinjiang cotton use, and the FTC says Shein makes roughly half of US fast-fashion sales.",
+   "problem": "Sustainability and provenance claims were made to consumers while the verification behind them was thin. Limited assurance by an accounting firm did not amount to access to the underlying audits. The case tests whether consumer-protection law, rather than ESG-specific rules, becomes the enforcement channel for supply chain claims. Shein disputes the claims and admits no liability, and the court must still approve the order.",
+   "where_why": "The failure sits in the verification layer between the brand and upstream tiers: fiber origin and supplier social compliance. There is an information asymmetry between consumers and the brand, and between the assurance provider and the audit evidence. Fragmented multi-tier sourcing makes origin hard to trace, and a business model built on speed and cost works against costly traceability.",
+   "stakeholders": [
+    {
+     "name": "Shein",
+     "stake": "$100M payment and reputational damage; must change how it substantiates sourcing claims."
+    },
+    {
+     "name": "FTC",
+     "stake": "Sets a precedent for policing supply chain and greenwashing claims under consumer-protection authority."
+    },
+    {
+     "name": "Consumers",
+     "stake": "Redress for deceptive claims; how the money will be distributed is unclear."
+    },
+    {
+     "name": "Assurance providers and audit firms",
+     "stake": "Credibility of limited-assurance statements on social compliance is called into question."
+    },
+    {
+     "name": "Competing fast-fashion and apparel brands",
+     "stake": "Face higher scrutiny of their own provenance and audit-based marketing."
+    }
+   ],
+   "hints": [
+    "Gap between limited and reasonable assurance: model the assurer–brand–auditor chain as a verification game with hidden audit evidence.",
+    "Event-study whether peers that make similar cotton-origin or audit claims adjust their disclosures or marketing after this enforcement.",
+    "Isotope or DNA testing of cotton origin (the source of the sample findings) is a verification technology worth looking at as a substitute for document-based traceability."
+   ],
+   "data_leads": "FTC case filings and press releases; RepRisk or GDELT for incident coverage; Panjiva bill-of-lading data for Shein-linked cotton imports (public alternative: CBP UFLPA detention statistics); peer brands' sustainability reports.",
+   "keywords": [
+    "greenwashing",
+    "multi-tier traceability",
+    "regulatory enforcement",
+    "sustainability assurance",
+    "forced labour"
+   ],
+   "dataset_candidates": [
+    "FTC enforcement case database",
+    "CBP UFLPA enforcement statistics"
+   ],
+   "datasets": [
+    "reprisk",
+    "gdelt"
+   ],
+   "related": [
+    {
+     "title": "Research Opportunities in Supply Chain Transparency",
+     "journal": "Production and Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1111/poms.13115",
+     "cites": 651,
+     "why": "Lays out research opportunities in supply chain transparency and provenance disclosure, the exact claims the FTC challenged."
+    },
+    {
+     "title": "Chain liability in multitier supply chains? Responsibility attributions for unsustainable supplier behavior",
+     "journal": "Journal of Operations Management",
+     "year": 2014,
+     "url": "https://doi.org/10.1016/j.jom.2014.01.005",
+     "cites": 569,
+     "why": "Shows consumers hold brands liable for upstream suppliers' behaviour, framing the reputational stakes of Shein's cotton-origin claims."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 03"
+  },
+  {
+   "candidate_id": 10,
+   "headline": "50% US tariffs on Canadian municipal solid waste push Ontario to rethink reliance on Michigan landfills",
+   "theme": "Circular Economy",
+   "original_url": "https://www.wastedive.com/news/canadian-and-american-waste-operators-weigh-options-amid-msw-tariffs/876284/",
+   "summary": "50% Section 338 tariffs on Canadian municipal solid waste, clinical waste and sewage sludge took effect Oct. 30 and apply even to goods that qualify under USMCA. Ontario exports about 3.5 million metric tons a year, mainly to Michigan, Ohio and New York, and in 2024 sent 27% of its landfill-bound waste to US landfills. Republic Services told a British Columbia regional district it won't pass on the duties 'at this time'.",
+   "background": "Waste To Resource Ontario says the province's permitted landfill capacity runs out in about 10 years: by 2034 instead of 2037 if the border closed. New landfills take 8–10 years to open, and only one large one has been approved in 20 years. A proposed Ford government bill would allow more landfills and waste-to-energy plants and stop municipalities from vetoing landfills. Canada supplies about 14% of the waste in Michigan landfills, almost 3.2 million tons in 2024.",
+   "problem": "A trade shock has hit a reverse-logistics flow that depends on cross-border landfill capacity. Ontario faces a choice between paying more, accelerating domestic disposal capacity, or diverting waste. US landfills risk losing volume. It is unclear how customs will value waste, which sets the tariff base, and a lawsuit at the Court of International Trade may overturn the tariffs.",
+   "where_why": "The friction sits at the disposal end of the waste chain. Ontario's domestic landfill capacity is constrained by siting and permitting (municipal vetoes, 8–10 year lead times), so it relies on exports. A 50% tariff on a low-value good with an unclear customs value creates pricing uncertainty. Hauler contracts, such as Cowichan Valley Regional District's contract with Republic, which expires February 2028, determine who absorbs the cost.",
+   "stakeholders": [
+    {
+     "name": "Ontario municipalities and government",
+     "stake": "Face higher disposal costs and earlier capacity exhaustion; pushing landfill and waste-to-energy siting reform."
+    },
+    {
+     "name": "US landfill operators (e.g., Republic Services)",
+     "stake": "Risk losing Canadian volume; deciding whether to absorb or pass on duties."
+    },
+    {
+     "name": "Michigan regulators and communities",
+     "stake": "Canadian waste is about 14% of landfill inflows; effects on volumes and tipping-fee revenue."
+    },
+    {
+     "name": "BC households (Cowichan Valley)",
+     "stake": "About $17 per household curbside fee increase if the full 50% is passed on from Jan. 2027."
+    }
+   ],
+   "hints": [
+    "Waste has negative value, so think about how a tariff works when the 'good' is a disposal service and the customs value is ambiguous. What is the incidence on hauler versus municipality?",
+    "Look at network redesign models: rerouting to in-province landfills, waste-to-energy plants or diversion as capacity-expansion decisions with long lead times.",
+    "Compare tariff-exposed jurisdictions (Ontario, BC) with ones that don't export, and look at Michigan landfill inflows before and after Oct. 30."
+   ],
+   "data_leads": "Michigan EGLE annual solid waste landfill reports (waste by origin); Census USA Trade Online and USITC DataWeb for waste HTS codes; BTS TransBorder truck freight; Ontario Resource Productivity and Recovery Authority data.",
+   "keywords": [
+    "reverse logistics",
+    "cost pass-through",
+    "trade diversion",
+    "permitting reform",
+    "network consolidation"
+   ],
+   "dataset_candidates": [
+    "Michigan EGLE Report of Solid Waste Landfilled in Michigan"
+   ],
+   "datasets": [
+    "census_trade",
+    "bts_transborder"
+   ],
+   "related": [
+    {
+     "title": "Treat, Dump, or Export? How Domestic and International Waste Management Policies Shape Waste Chain Outcomes",
+     "journal": "Management Science",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/mnsc.2021.02061",
+     "cites": 16,
+     "why": "Models how domestic and international waste policies shape treat/dump/export choices in decentralized waste chains, directly relevant to how Ontario's flows respond to the tariff."
+    }
+   ],
+   "url": "https://www.wastedive.com/news/canadian-and-american-waste-operators-weigh-options-amid-msw-tariffs/876284/",
+   "follows": [],
+   "source": "Waste Dive",
+   "date": "Dec 03"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 16,
+   "takeaway": "The paper asks how relief organizations' operational updates on social media, such as event magnitude and the scale of deployed resources like crew size, shape public emotions and compliance with directives such as evacuations, using a multi-method approach.",
+   "connection": "Like ERCOT's push to publish project data, it treats operational information disclosure as a lever that shapes how the public responds.",
+   "title": "EXPRESS: How Operational Updates Shape Emotional and Behavioral Responses during Disasters",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261516195"
+  },
+  {
+   "candidate_id": 18,
+   "takeaway": "A review of Operations Management models of economic and technological interventions that support government and organizational efforts to reduce farmer poverty, framed around synergies between key UN Sustainable Development Goals and farmer welfare.",
+   "connection": "Useful background on sustainable operations and policy design for readers following upstream social impacts, including fiber sourcing like the cotton behind the Shein case.",
+   "title": "EXPRESS: Operations Management Models for Alleviating Farmer Poverty: Economic and Technological Interventions",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261516203"
+  }
+ ],
+ "thread_to_pull": "Three of today's stories turn on how hard capacity constraints interact with policy shocks: Swedish grid capacity, Ontario landfill capacity, and US solar manufacturing capacity. In each, permitting or build lead times make the short-run supply curve nearly vertical. Meanwhile, the ERCOT and Shein stories both turn on whether self-reported information (demand forecasts, audit ratings) can be verified. Pairing these two threads suggests a question: when capacity is scarce, do allocation rules like Sweden's generation-matching exemption or ERCOT disclosure requests create new incentives to misreport?",
+ "also": [
+  {
+   "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+   "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+   "source": "Inside Climate News",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Spent Batteries Surpass 10 Million Cars' Weight, 43% Untracked",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1lFZlZuaTF6c18zazJYU195QWxYQmJrVTJPOTNaREZaSTYxZU1LWHFxVmxIUWRQRGx2djk2QUNXQnBNZmRXZEQxS2dURnJHOWJ3VXNFM3lyQlIwbGVQOUM0M1diem1wbnczaDdreG5mYjh1NFlfb1lxLWdzejFyTENNRzBTT2FP?oc=5",
+   "source": "조선일보",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Brussels Rules Out EUDR ‘No-Risk’ Green Lane the US and Germany Craved",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fWGRROWZUbTdiZ1J1ZTI3d29RSkdDM2RQbGI0cU9oVHRLMnNvZUVtSUxYVElfSmVnb3Q0dFctU1J3VlAwZ1ctSXR5YWRKaE1UVnFWeGgySmhrX3NkTk5qdUVQREc5NmpmVzVYRWFB?oc=5",
+   "source": "Wood Central",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+   "url": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+   "source": "Supply Chain Dive",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
+   "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  }
+ ]
+}
