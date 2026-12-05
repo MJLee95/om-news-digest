@@ -345,9 +345,10 @@
   "name": "Eurostat packaging waste statistics (env_waspac)",
   "first_seen": "2026-10-23",
   "items": [
-   "2026-10-23#3"
+   "2026-10-23#3",
+   "2026-12-05#3"
   ],
-  "last_seen": "2026-10-23"
+  "last_seen": "2026-12-05"
  },
  "eia weekly retail on-highway diesel prices": {
   "name": "EIA weekly retail on-highway diesel prices",
@@ -2084,5 +2085,37 @@
    "2026-12-04#5"
   ],
   "last_seen": "2026-12-04"
+ },
+ "dfars 225.7018 specialty metals/magnet waiver determinations": {
+  "name": "DFARS 225.7018 specialty metals/magnet waiver determinations",
+  "first_seen": "2026-12-05",
+  "items": [
+   "2026-12-05#2"
+  ],
+  "last_seen": "2026-12-05"
+ },
+ "fmcsa licensing & insurance (l&i) operating authority data": {
+  "name": "FMCSA Licensing & Insurance (L&I) operating authority data",
+  "first_seen": "2026-12-05",
+  "items": [
+   "2026-12-05#4"
+  ],
+  "last_seen": "2026-12-05"
+ },
+ "verisk cargonet cargo theft statistics": {
+  "name": "Verisk CargoNet cargo theft statistics",
+  "first_seen": "2026-12-05",
+  "items": [
+   "2026-12-05#4"
+  ],
+  "last_seen": "2026-12-05"
+ },
+ "sri trang agro-industry quarterly md&a (stock exchange of thailand)": {
+  "name": "Sri Trang Agro-Industry quarterly MD&A (Stock Exchange of Thailand)",
+  "first_seen": "2026-12-05",
+  "items": [
+   "2026-12-05#5"
+  ],
+  "last_seen": "2026-12-05"
  }
 }
