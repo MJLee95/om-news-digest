@@ -1,0 +1,227 @@
+{
+ "overview": "The week's main thread was how grids and regulators are absorbing gigawatt-scale AI loads. Texas approved islanded gas plants for single customers, Sweden froze 50 MW+ connections, Washington and Illinois fought over data center rules, Congress passed a permitting bill that bars shifting data centers' incremental grid costs onto other ratepayers, and ERCOT's disclosure request met near-total refusal. A second thread was policy timing: announced-but-not-yet-effective rules are reshaping inventory and investment decisions. Examples include IMO's repeated Net-Zero Framework delays, Section 232 solar and proposed Section 301 tariffs, CBAM's 2028 downstream expansion and the EUDR start on Dec. 30. Upstream chokepoints in cobalt, rare earth reagents and defense minerals tightened alongside the first battery price rise since 2022.",
+ "patterns": [
+  {
+   "title": "Large loads are bringing their own power, and cost allocation is being written into law",
+   "explanation": "Several mechanisms appeared in one week across jurisdictions: islanded 'bridge-to-grid' gas plants paid for by a single customer (Vistra/Diamondback, El Paso Electric/Meta), repurposed stranded gas assets (Gazprom), Sweden's connection pause with an exemption for projects that add their own generation, a federal ban on passing incremental data center costs to other ratepayers, and state large-load tariffs that remain in limbo. For OM this is a capacity-investment and contract-design problem under interconnection uncertainty. Because the rules are staggered across jurisdictions, the setting offers both natural experiments and new facility-level data (Epoch AI, ERCOT).",
+   "item_ids": [
+    "2026-11-30#4",
+    "2026-12-01#2",
+    "2026-12-02#1",
+    "2026-12-03#1",
+    "2026-12-04#1",
+    "2026-12-04#2",
+    "2026-12-05#1",
+    "2026-12-06#1",
+    "2026-12-06#2"
+   ]
+  },
+  {
+   "title": "Announcement-to-effective windows and repeated delays drive pre-buying and waiting",
+   "explanation": "Firms are reacting to when a policy takes effect as much as to what it says. Examples: solar imports during the four months before the Dec. 4 Section 232 start, expected trans-Pacific frontloading ahead of Section 301 hearings, EUDR buyers pausing and then rebuying (Sri Trang), carriers holding off on alternative-fuel fleets while the IMO framework slips into 2027, and CBAM's 2028 start for downstream goods. These dated windows let researchers separate anticipatory inventory and capacity responses from the policy's direct effect, and they fit real-options and inventory models with an anticipated cost jump.",
+   "item_ids": [
+    "2026-11-30#1",
+    "2026-12-02#4",
+    "2026-12-03#2",
+    "2026-12-04#3",
+    "2026-12-01#1",
+    "2026-12-05#5",
+    "2026-11-30#2",
+    "2026-12-05#2"
+   ]
+  },
+  {
+   "title": "Upstream chokepoints and the credibility of sourcing restrictions",
+   "explanation": "Restrictions hit the deep tiers of mineral supply chains:\n- Thailand restricted reagents for Myanmar rare earth mining.\n- The DRC suspended cobalt exports, pushing payment delays onto artisanal miners.\n- The Pentagon signaled 'urgent' waivers to its ban on Chinese critical minerals, and domestic producers' shares fell.\n\nTight LFP cell supply also reversed the battery cost curve. Together these raise questions about leakage, time inconsistency and traceability when an intervention lands at an informal or concentrated tier.",
+   "item_ids": [
+    "2026-11-30#3",
+    "2026-12-03#3",
+    "2026-12-05#2",
+    "2026-12-02#2"
+   ]
+  },
+  {
+   "title": "Verification gaps in sustainability and supply chain claims",
+   "explanation": "Enforcement and rating actions this week all turned on what can be verified:\n- Shein's FTC settlement covered audit and cotton-origin claims.\n- CDP's first for-profit A list saw heavy churn.\n- UNFI quantified its own operational gains but not its scope 3 shortfall.\n- Only 6 of 400+ data center developers agreed to ERCOT's disclosure request.\n- Switzerland is shrinking its reporting perimeter.\n- Freight fraud is prompting proposals to redefine brokers and an FMCSA broker-transparency rule.\n\nThis connects disclosure theory (voluntary disclosure should unravel, but here it did not) with multi-tier verification and screening models.",
+   "item_ids": [
+    "2026-12-04#4",
+    "2026-12-03#5",
+    "2026-12-02#5",
+    "2026-12-04#2",
+    "2026-12-01#4",
+    "2026-12-05#4",
+    "2026-12-06#5",
+    "2026-12-01#1"
+   ]
+  }
+ ],
+ "developing": [
+  {
+   "title": "State and federal data center rules",
+   "update": "The House passed the permitting bill (BAAJA) with its large-load cost rule, and a headline reports it has been signed. Illinois's POWER Act stalled again, Washington's package goes to the session starting Jan. 11, and ERCOT plans to publish its project data in January. Watch how utilities and state commissions define 'incremental cost', and whether Texas acts on the incoming governor's promised moratorium.",
+   "item_ids": [
+    "2026-12-02#1",
+    "2026-12-01#2",
+    "2026-12-06#1",
+    "2026-12-04#2",
+    "2026-12-05#1"
+   ]
+  },
+  {
+   "title": "IMO Net-Zero Framework",
+   "update": "Adoption has slipped to well into 2027, and Panama has reportedly joined the US–Saudi opposition. Watch the amendment text and whether carriers' alternative-fuel newbuild orders keep slowing.",
+   "item_ids": [
+    "2026-11-30#1",
+    "2026-12-02#4"
+   ]
+  },
+  {
+   "title": "US tariff reset (Section 301 and 232)",
+   "update": "Section 232 solar tariffs are in force with module prices up about 35%. Section 301 comments are due Jan. 5, the China truce expires Jan. 10 and hearings begin Jan. 25. Watch container volumes before Lunar New Year.",
+   "item_ids": [
+    "2026-12-03#2",
+    "2026-12-04#3"
+   ]
+  },
+  {
+   "title": "EUDR go-live",
+   "update": "Application starts Dec. 30. Argentine soymeal is gaining ground on Brazilian supply, Sri Trang's compliant rubber volumes have rebounded, and a separate headline reports Brussels has rejected a 'no-risk' green lane. Watch origin price spreads and how monthly trade flows shift in January.",
+   "item_ids": [
+    "2026-11-30#2",
+    "2026-12-05#5"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Bridge-to-grid: when do large loads build islanded generation?",
+   "question": "Does expected interconnection delay, measured by queue time or collateral requirements, raise the probability that a data center relies on islanded or behind-the-meter generation? And how is the risk of a slipped grid connection split between the load, the generator and other ratepayers?",
+   "why_now": "This week brought two Texas islanded gas deals with explicit grid-connection dates (Vistra JV for 2029, El Paso Electric for up to five years) and a regulatory hold-harmless order. It also brought Sweden's dated pause with an exemption for projects that add their own generation, a federal cost-causation rule, and Epoch AI's site-level capacity panel. Together these provide observable deal terms and dated shocks to interconnection access.",
+   "data": "ERCOT large-load interconnection reports and Batch Zero filings; EIA-860 planned generators (on-site gas and battery units); LBNL Queued Up; Epoch AI data center hub (101 sites, 16.3 GW); Texas PUC dockets (McCloud CCN case); Svenska kraftnät queue statistics and Energinet announcements for Nordic displacement.",
+   "identification": "Use cross-sectional and temporal variation in queue duration and collateral rules across ERCOT zones and other operators (PJM, MISO) to explain the share of new capacity that is islanded. Treat the Danish (March–June) and Swedish (Dec 2026–June 2027) pauses as staggered shocks for cross-border displacement of project announcements. An analytical companion: a real-options model of islanded capacity given a distribution of interconnection delay, with the date of grid connection as the renegotiation point of an incomplete hold-harmless contract. Main threat: siting is endogenous. Islanded deals cluster where gas, land and water are already controlled (Permian), so queue delay may proxy for resource access. Mitigate with within-region comparisons and controls for pipeline proximity.",
+   "literature": "Extends Net-Metered Distributed Renewable Energy: A Peril for Utilities? from small distributed generation to gigawatt self-supply. The utility side maps to Adaptive Two-Stage Stochastic Programming with an Analysis on Capacity Expansion Planning Problem. Transmission Capacity Allocation in Zonal Electricity Markets frames the interconnection constraint.",
+   "item_ids": [
+    "2026-12-03#1",
+    "2026-12-05#1",
+    "2026-12-04#1",
+    "2026-12-06#2",
+    "2026-12-02#1",
+    "2026-11-30#4"
+   ]
+  },
+  {
+   "title": "Frontloading in tariff announcement windows: global versus country-specific designs",
+   "question": "How much do US importers pull imports forward between a tariff's announcement and its effective date? Is that response, and the price pass-through that follows, different when a tariff is global with a price floor (Section 232 solar) rather than country-differentiated (proposed Section 301)?",
+   "why_now": "Section 232 solar had a clean four-month window (August to Dec. 4) and global scope, which removes trade diversion as an escape route. Section 301 now opens a fresh window (comments due Jan. 5, hearings Jan. 25) with cross-country ceilings, and Freightos already forecasts frontloading. Module price data (up 35%) and lane-level freight rates are available in near real time.",
+   "data": "USITC DataWeb and Census USA Trade Online monthly imports by HTS line and origin (modules, polysilicon, Section 301 product lines); Panjiva bills of lading for firm-level timing; Drewry WCI (public) for lane rates; EIA-860 planned solar capacity and LBNL utility-scale solar reports for downstream pass-through; Federal Register notices for event dates.",
+   "identification": "Use a difference-in-differences or event-study design comparing affected HTS lines with unaffected lines during the window, then compare the solar (global) episode with the Section 301 (country-varying) episode. Model the response as an inventory decision with an anticipated cost jump of uncertain timing and size, net of freight and holding costs. Main threat: concurrent shocks. Tax-credit changes, storage demand and Lunar New Year seasonality all shift import timing independently of the tariff. Mitigate with prior-year seasonal controls and placebo product lines.",
+   "literature": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains supplies the framework and data. Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty informs the sourcing response. Carrier Portfolio Management for Shipping Seasonal Products bears on how frontloading interacts with carrier capacity.",
+   "item_ids": [
+    "2026-12-04#3",
+    "2026-12-03#2",
+    "2026-12-01#1"
+   ]
+  },
+  {
+   "title": "Pricing verifiability: EUDR origin premia and trade diversion",
+   "question": "When the EUDR's importer-liability due diligence takes effect on Dec. 30, does it create origin-level price premia and bilateral trade diversion that track the cost of traceability rather than actual deforestation risk? Who along the chain captures the premium: crusher or processor, trader, or importer?",
+   "why_now": "The regulation has a firm start date after repeated delays. FEFAC estimates up to 4 million tons of Brazilian soymeal could be shut out, Argentine crushers say they can fill the gap, and Sri Trang reports quarterly compliant volumes that reveal buyers pausing and then rebuying. A reported rejection of a 'no-risk' green lane removes one source of uncertainty.",
+   "data": "Eurostat Comext and UN Comtrade monthly bilateral flows (HS 2304 soymeal, HS 4001 rubber) to the EU and to Asian destinations; Argentine and Brazilian export price series from national agriculture ministries; FEFAC country risk assessments; Sri Trang quarterly MD&A on SET; SICOM TSR20 prices.",
+   "identification": "Use a triple difference: origin (Brazil vs. Argentina, and within Brazil by state where available) × destination (EU vs. non-EU) × period (before vs. after Dec. 30). Diversion shows up as Brazilian volumes moving to Asia while Argentine volumes move to the EU. A multi-tier agency model can predict where the cost of traceability falls. Main threats: harvest shocks (Argentine drought, Brazilian crop size) and Chinese demand shift origin spreads independently, and anticipation after earlier delays blurs the treatment date. Use non-EUDR commodities from the same origins as placebos.",
+   "literature": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier frames who bears the traceability cost. Toward “Omniscient” supply chains: Enabling and incentivizing sustainable operations and “I Am Because We Are”: The Role of Sub‐Saharan Africa's Collectivist Culture in Achieving Traceability and Global Supply Chain Resilience inform how traceability is built at the smallholder tier.",
+   "item_ids": [
+    "2026-11-30#2",
+    "2026-12-05#5"
+   ]
+  }
+ ],
+ "watch": [
+  "Dec. 15: European Commission's Circular Economy Act proposal. Check whether eco-modulated EPR fees and restrictions on scrap and critical-raw-material exports are in the final text.",
+  "Dec. 30: EUDR application begins. Watch the first monthly Comext flows and the soymeal price spread between Argentina and Brazil.",
+  "Jan. 1: tightened White House rules barring Chinese critical minerals in defense supply take effect. Watch for any written DFARS waiver guidance.",
+  "Jan. 5 / Jan. 10 / Jan. 25: Section 301 comment deadline, China truce expiry and start of hearings. Also watch for the FMCSA broker-transparency proposal in the Federal Register."
+ ],
+ "items": {
+  "2026-11-30#1": "Panama reportedly joins Saudi Arabia and US in opposing IMO global shipping carbon price",
+  "2026-11-30#2": "Argentina positions soymeal for EU market as deforestation rules threaten Brazilian exports",
+  "2026-11-30#3": "Thailand bans exports and transit of chemicals used in Myanmar rare earth mining after river arsenic alarm",
+  "2026-11-30#4": "Gazprom identifies 400 MW of pilots to convert idle gas compressor stations into power plants for data centers",
+  "2026-11-30#5": "Murcia growers destroy up to 30% of lettuce crop as prices fall below production costs",
+  "2026-12-01#1": "EU provisional deal adds 417 downstream products to CBAM, more than doubling covered imports to about €265bn from 2028",
+  "2026-12-01#2": "Washington governor proposes data center package with higher power rates, grid-flex duties, water rules and end of last tax break",
+  "2026-12-01#3": "RETN white paper: AI demand stretches optical network equipment lead times from 3 to 12–18 months, prices up about 50%",
+  "2026-12-01#4": "Swiss Federal Council proposes NUFG, cutting sustainability-reporting coverage from about 200 to 110 firms to align with EU Omnibus",
+  "2026-12-01#5": "First building performance standard results: about 95% of NYC Local Law 97 filers meet emissions caps; D.C. reports 13% average energy cut",
+  "2026-12-02#1": "House passes bipartisan permitting overhaul 249-176, sending it to Trump; bill bars passing large data centers' incremental grid costs to other ratepayers",
+  "2026-12-02#2": "BNEF: battery pack prices rose 5% to $117/kWh in 2026, only the second annual increase since 2010",
+  "2026-12-02#3": "Williams-Sonoma pays for expedited shipping as US port and rail congestion and a 60% rise in diesel push up logistics costs",
+  "2026-12-02#4": "IMO delays adoption of its shipping Net-Zero Framework again, pushing formal adoption well into 2027",
+  "2026-12-02#5": "UNFI cuts electricity use 4.7% through distribution-center efficiency but is behind on its 2030 scope 3 target",
+  "2026-12-03#1": "Vistra, Diamondback and Helix form JV for 486 MW islanded gas-plus-battery plant to power AI data center near Midland, Texas",
+  "2026-12-03#2": "USTR proposes Section 301 tariffs restoring struck-down IEEPA rates; Freightos expects trans-Pacific frontloading",
+  "2026-12-03#3": "DRC cobalt export suspension takes effect; artisanal miners face unpaid deliveries and fewer legal sales channels",
+  "2026-12-03#4": "Target settles NY bag-law violations for $13.25M and must cut 4,000 metric tons of store-brand plastic packaging by FY2031",
+  "2026-12-03#5": "CDP's first A list as a for-profit company: ~300 firms join, ~200 drop off; Siemens and AstraZeneca lose A status",
+  "2026-12-04#1": "Sweden's transmission operator pauses all new 50 MW+ grid connection decisions until June 2027 as data center requests surge",
+  "2026-12-04#2": "ERCOT seeks permission to publish water, power and noise data for 400+ Texas data center projects; only six developers agree",
+  "2026-12-04#3": "Worldwide Section 232 solar tariffs with price floors and a 15% duty take effect Dec. 4; panel prices already up 35%",
+  "2026-12-04#4": "Shein agrees to $100M FTC settlement that includes allegedly deceptive supplier-audit and cotton-origin claims",
+  "2026-12-04#5": "50% US tariffs on Canadian municipal solid waste push Ontario to rethink reliance on Michigan landfills",
+  "2026-12-05#1": "Texas PUC approves El Paso Electric's $500M, 366-MW gas plant to run islanded for Meta's data center, with other ratepayers held harmless",
+  "2026-12-05#2": "Pentagon reportedly tells defense contractors it will grant 'urgent' waivers to the Chinese critical-minerals ban taking effect Jan. 1",
+  "2026-12-05#3": "Unverified leak: EU Circular Economy Act draft said to include eco-modulated EPR fees; Commission proposal expected Dec. 15",
+  "2026-12-05#4": "USDOT report to Congress proposes redefining freight brokers as cargo theft losses reach an estimated $725M",
+  "2026-12-05#5": "Sri Trang's EUDR-compliant rubber sales rise 2.75x quarter-on-quarter to 47,348 t in Q3 2026",
+  "2026-12-06#1": "Illinois veto session ends without a deal on POWER Act data center rules",
+  "2026-12-06#2": "Epoch AI estimates two operating AI data centers now exceed 1 GW of IT power",
+  "2026-12-06#3": "FAO: global agricultural productivity growth has slowed to its weakest pace in decades",
+  "2026-12-06#4": "Senate unanimously passes bill directing Commerce to advise exporters on forced-labor risk in China",
+  "2026-12-06#5": "FMCSA's revised freight broker transparency proposal clears OMB review"
+ },
+ "dataset_candidates": [
+  {
+   "name": "Trase supply chain data",
+   "mentions": 4
+  },
+  {
+   "name": "Global Forest Watch tree cover loss data",
+   "mentions": 3
+  },
+  {
+   "name": "Eurostat Comext trade database",
+   "mentions": 3
+  },
+  {
+   "name": "CISA ICS security advisories",
+   "mentions": 2
+  },
+  {
+   "name": "NESO Transmission Entry Capacity (TEC) Register",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat packaging waste statistics (env_waspac)",
+   "mentions": 2
+  },
+  {
+   "name": "EIA weekly retail on-highway diesel prices",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat Comext monthly trade data",
+   "mentions": 2
+  },
+  {
+   "name": "IMO Data Collection System (DCS) fuel consumption reports",
+   "mentions": 2
+  },
+  {
+   "name": "Drewry World Container Index",
+   "mentions": 2
+  },
+  {
+   "name": "Shanghai Containerized Freight Index (SCFI)",
+   "mentions": 2
+  }
+ ]
+}
