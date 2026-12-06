@@ -2117,5 +2117,61 @@
    "2026-12-05#5"
   ],
   "last_seen": "2026-12-05"
+ },
+ "ncsl state data center legislation tracker": {
+  "name": "NCSL state data center legislation tracker",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#1"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "epoch ai frontier data centers hub": {
+  "name": "Epoch AI Frontier Data Centers hub",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#2"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "usda ers international agricultural productivity dataset": {
+  "name": "USDA ERS International Agricultural Productivity dataset",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#3"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "faostat": {
+  "name": "FAOSTAT",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#3"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "dhs uflpa entity list": {
+  "name": "DHS UFLPA Entity List",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#4"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "cbp uflpa enforcement statistics dashboard": {
+  "name": "CBP UFLPA enforcement statistics dashboard",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#4"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "regulations.gov fmcsa broker transparency docket comments": {
+  "name": "Regulations.gov FMCSA broker transparency docket comments",
+  "first_seen": "2026-12-06",
+  "items": [
+   "2026-12-06#5"
+  ],
+  "last_seen": "2026-12-06"
  }
 }

@@ -1,0 +1,376 @@
+{
+ "intro": "Today's issue covers a stalled Illinois bill on hyperscale data centers and a new facility-level ranking showing two AI campuses above 1 GW of IT power. It also covers an FAO report on slowing global farm productivity, a Senate-passed bill on forced labor in China, and a revised federal freight-broker transparency proposal that has cleared OMB review.",
+ "items": [
+  {
+   "candidate_id": 11,
+   "headline": "Illinois veto session ends without a deal on POWER Act data center rules",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+   "summary": "Illinois lawmakers ended the veto session on Thursday, Dec. 3, without passing the POWER Act (Protecting Our Water, Energy, and Ratepayers; SB 4016, 638 pages). Environmental, labor and industry groups could not agree on the details. The bill also failed in the spring session, and advocates call the January lame-duck session their last chance before starting over in spring.",
+   "background": "The bill would require new hyperscale data centers to bring their own clean energy so that other customers' electricity rates do not rise. It would limit diesel backup generators to grid emergencies and address water overuse and contamination. It would also require community engagement, public notice and transparency, and would bar government officials from signing data-center-related NDAs (per WCIA). In July, New York became the first state to pass a temporary moratorium on hyperscale data centers, and NCSL says 15 other states have considered similar bans. NRDC calls the Illinois bill potentially 'nation-leading.'",
+   "problem": "The core trade-off is protection versus investment. In Prairie Rivers Network's words, the tension is whether the POWER Act's protections will 'push data center development away from Illinois.' Capitol News Illinois reports that environmental advocates also pushed for a moratorium on new development, which labor and industry fear would send investment to other states. Until a deal is reached, a large data center market has no rule on cost allocation, backup generation or water use.",
+   "where_why": "The conflict sits at two points: the siting decision and retail rate design. Because states compete for mobile capital, each one has an incentive to under-regulate, which is a coordination failure across states. An aggregator also reports a central dispute over how to count and account for electricity on a multistate transmission grid: a 'bring your own clean energy' requirement is hard to verify when power flows across a regional market. Regulatory uncertainty, with possible action in January, in spring or never, adds to this and may itself change when developers commit.",
+   "stakeholders": [
+    {
+     "name": "Environmental groups (Illinois Environmental Council, NRDC, Prairie Rivers Network)",
+     "stake": "Want ratepayer, water and air protections, and some want a moratorium; they fear higher bills and grid strain."
+    },
+    {
+     "name": "Organized labor",
+     "stake": "Wants construction jobs and fears that strict rules or a moratorium would drive projects to other states."
+    },
+    {
+     "name": "Data center developers and hyperscalers",
+     "stake": "Want predictable, low-cost siting and oppose clean-energy procurement mandates and limits on backup generation."
+    },
+    {
+     "name": "Illinois ratepayers and utilities",
+     "stake": "Face possible rate increases from large-load grid upgrades if costs are not assigned to data centers."
+    },
+    {
+     "name": "Local communities",
+     "stake": "Want notice and a say on water use, diesel emissions and land use, and an end to official NDAs."
+    }
+   ],
+   "hints": [
+    "Think of state data center rules as tax-competition or 'race to the bottom' games: when does unilateral regulation shift siting, and when does it leave siting unchanged?",
+    "Comparison: Illinois (no rule) vs. New York (moratorium) vs. states adopting large-load tariffs, as variation in announced project locations over time.",
+    "Puzzle: how can 'bring your own clean energy' be verified on a shared multistate grid? Hourly matching and annual matching give different answers."
+   ],
+   "data_leads": "Illinois General Assembly bill history for SB 4016; Illinois Commerce Commission dockets on large-load tariffs; PJM and MISO large-load and interconnection data; EIA-861 retail rates by utility.",
+   "keywords": [
+    "data center electricity demand",
+    "state environmental policy",
+    "facility siting",
+    "large-load tariffs",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "NCSL state data center legislation tracker"
+   ],
+   "datasets": [
+    "state_puc",
+    "pjm_data"
+   ],
+   "related": [
+    {
+     "title": "Influence Activities, Coalitions, and Uniform Policies: Implications for the Regulation of Financial Institutions",
+     "journal": "Management Science",
+     "year": 2019,
+     "url": "https://doi.org/10.1287/mnsc.2019.3335",
+     "cites": 15,
+     "why": "Models how agents form lobbying coalitions to shape the strength of a uniform policy, a useful lens on the environment–labor–industry bargaining that stalled the POWER Act."
+    }
+   ],
+   "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+   "follows": [],
+   "source": "Inside Climate News",
+   "date": "Dec 05"
+  },
+  {
+   "candidate_id": 42,
+   "headline": "Epoch AI estimates two operating AI data centers now exceed 1 GW of IT power",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://mlq.ai/news/epoch-ai-rankings-show-two-operational-ai-data-centers-now-exceed-1-gigawatt-of-it-power/",
+   "summary": "Epoch AI's ranking, last updated Dec. 5, 2026, estimates current IT power at about 1,246 MW for Colossus 2 and 1,037 MW for Anthropic-Amazon New Carlisle. Next come OpenAI Stargate Abilene (~824 MW), Meta Prometheus (676 MW) and Microsoft Fairwater Atlanta (636 MW), so the top five total about 4.4 GW. Across all tracked sites, Epoch counts 101 sites with 16.3 GW of combined IT power.",
+   "background": "Epoch measures operational IT capacity, meaning power the facilities can already draw, not planned end-state capacity. The total excludes cooling and other facility load. Its estimates combine high-resolution satellite imagery, permits, company disclosures and public documents. Colossus 2 was at about 946 MW in Epoch's Sept. 22–23 update, an increase of roughly 300 MW in about ten weeks. The largest projected sites are Microsoft Fairwater Wisconsin (2,263 MW by 2028), Meta Hyperion (2,064 MW by 2029) and New Carlisle (1,925 MW by 2028). Coverage varies on who owns Colossus 2 (xAI or SpaceX), and a few days earlier another outlet called New Carlisle the first site past 1 GW.",
+   "problem": "Utilities, grid operators and regulators must plan generation and transmission for single loads now passing 1 GW. Yet companies disclose little about actual draw, so planners rely on modeled third-party estimates. The gap between current capacity and 2028–2029 projections is large and uncertain, which complicates decisions on capacity investment, procurement contracts and cost allocation.",
+   "where_why": "The difficulty lies where a large load interconnects with the grid and procures power. Companies hold private information about their ramp schedules and treat it as proprietary, while utilities must commit to long-lived assets under demand uncertainty. Because IT power excludes cooling, grid-level draw is understated, and the gap varies by site and climate. Rapid phased build-outs mean rankings can change between updates.",
+   "stakeholders": [
+    {
+     "name": "Hyperscalers and AI labs (xAI, Anthropic/Amazon, OpenAI, Meta, Microsoft)",
+     "stake": "Want power delivered quickly at scale; capacity ramps determine when they can bring compute online."
+    },
+    {
+     "name": "Utilities and grid operators",
+     "stake": "Must build generation and transmission sized to uncertain gigawatt loads without stranding assets."
+    },
+    {
+     "name": "Other ratepayers",
+     "stake": "Bear costs if grid upgrades for large loads are socialized."
+    },
+    {
+     "name": "Researchers and policymakers",
+     "stake": "Gain a rare facility-level public dataset, but it consists of estimates rather than reported figures."
+    }
+   ],
+   "hints": [
+    "Treat the Epoch time series as a panel of capacity build-outs and estimate ramp rates by owner, site type or power source, as a learning-curve or phased-expansion question.",
+    "Two-stage and adaptive stochastic capacity expansion models fit the utility's problem: commit to infrastructure now, then observe the load ramp.",
+    "Check measurement error: compare satellite-based estimates with utility filings or EIA data on co-located generation where both exist."
+   ],
+   "data_leads": "Epoch AI data center hub (site-level IT power, timelines); EIA-860 for on-site and nearby generators; LBNL interconnection queue data; state PUC large-load tariff dockets.",
+   "keywords": [
+    "data center electricity demand",
+    "capacity investment under uncertainty",
+    "facility siting",
+    "load forecasting",
+    "power purchase agreements"
+   ],
+   "dataset_candidates": [
+    "Epoch AI Frontier Data Centers hub"
+   ],
+   "datasets": [
+    "eia860",
+    "lbnl_queues"
+   ],
+   "related": [
+    {
+     "title": "Adaptive Two-Stage Stochastic Programming with an Analysis on Capacity Expansion Planning Problem",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/msom.2023.0157",
+     "cites": 34,
+     "why": "Develops adaptive two-stage stochastic programming for capacity expansion planning, which fits utilities sizing infrastructure for gigawatt loads that ramp up on uncertain schedules."
+    },
+    {
+     "title": "Meeting Corporate Renewable Power Targets",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4354",
+     "cites": 35,
+     "why": "Models how corporations meet renewable targets with portfolios of virtual PPAs, relevant to how these sites might procure clean power."
+    }
+   ],
+   "url": "https://mlq.ai/news/epoch-ai-rankings-show-two-operational-ai-data-centers-now-exceed-1-gigawatt-of-it-power/",
+   "follows": [],
+   "source": "MLQ.ai",
+   "date": "Dec 05"
+  },
+  {
+   "candidate_id": 21,
+   "headline": "FAO: global agricultural productivity growth has slowed to its weakest pace in decades",
+   "theme": "Food & Agriculture",
+   "original_url": "https://www.agrolatam.com/usa/news/global-farm-productivity-growth-hits-50-year-low-as-supply-risks-mount/",
+   "summary": "FAO's State of Food and Agriculture 2026, released Dec. 2, reports that global agricultural total factor productivity grew less than 0.5% a year in 2021–2023. AgroLatam describes this as the slowest pace since 1971; other coverage says the lowest in six decades, so check the wording against the report. FAO cites climate extremes, emerging pests and diseases, and weaker research investment.",
+   "background": "From 2000 to 2024, global farm output rose 62% while farmland fell 2%, so output gains have come from productivity. Inflation-adjusted food prices in 2025 were still above their pre-2007 average. Inputs are concentrated: Canada, Russia, Belarus and Israel produced 79% of the world's potash in 2024, and four companies hold about 64% of crop protection sales and about half of seed sales. In the U.S., farm output nearly tripled from 1948 to 2023 with TFP growth of 1.40% a year (USDA ERS). Virginia Tech's GAP Report (Sept. 2026) also found a 50-year low.",
+   "problem": "Slower TFP growth means future output must come from more land or inputs, or prices will rise. This happens while climate shocks raise yield volatility and key inputs come from a few countries and firms. Supply chain planners and policymakers face a choice: invest in R&D and adaptation that pays off over long horizons, or manage the near-term supply risk.",
+   "where_why": "The friction is upstream, at the farm production stage and in input markets. Public agricultural R&D is a public good and is underfunded, climate extremes make yields more random, and concentrated supply of fertilizer, seed and crop protection creates exposure to chokepoints and market power. Long lags between research spending and productivity gains also weaken incentives to invest.",
+   "stakeholders": [
+    {
+     "name": "Farmers, especially in climate-exposed regions",
+     "stake": "Face lower yield growth, more volatile yields and dependence on concentrated input suppliers."
+    },
+    {
+     "name": "Food processors and retailers",
+     "stake": "Need stable volumes and prices for sourcing contracts and inventory planning."
+    },
+    {
+     "name": "Input suppliers (potash producers, seed and crop-protection firms)",
+     "stake": "Hold concentrated market positions that can increase their pricing power or expose them to policy scrutiny."
+    },
+    {
+     "name": "Governments and FAO",
+     "stake": "Decide public R&D budgets and food-security policy as food prices stay above pre-2007 levels."
+    }
+   ],
+   "hints": [
+    "Random-yield models in agricultural operations can test how much rising yield variance, not just slower mean growth, changes optimal planting, sourcing or inventory policy.",
+    "Compare the U.S. (output +41%, cropland −19% from 1987 to 2022) with Brazil (output +437%) to see which operational and investment levers drove such different paths.",
+    "Input concentration (potash, seeds) suggests a chokepoint lens: how would a supply shock to one producer country pass through to farm productivity?"
+   ],
+   "data_leads": "USDA ERS International Agricultural Productivity dataset (country-level TFP); FAOSTAT production and input data; USDA NASS Quick Stats for U.S. yields; USGS Mineral Commodity Summaries for potash.",
+   "keywords": [
+    "random yield",
+    "supplier concentration",
+    "climate adaptation",
+    "raw material security"
+   ],
+   "dataset_candidates": [
+    "USDA ERS International Agricultural Productivity dataset",
+    "FAOSTAT"
+   ],
+   "datasets": [
+    "usda_nass",
+    "usgs_minerals"
+   ],
+   "related": [
+    {
+     "title": "Improved Crop Productivity Through Optimized Planting Schedules",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1287/msom.2020.0941",
+     "cites": 40,
+     "why": "Optimizes planting schedules under rainfall uncertainty, an operational lever against the climate-driven yield volatility FAO cites."
+    },
+    {
+     "title": "From Power to Sustainability? Unpacking the Role of Justice in Agricultural Commodity Supply Networks",
+     "journal": "Journal of Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1002/joom.1372",
+     "cites": 31,
+     "why": "Studies power asymmetries in agricultural commodity supply networks, relevant to concentrated input markets for seeds, crop protection and potash."
+    }
+   ],
+   "url": "https://www.agrolatam.com/usa/news/global-farm-productivity-growth-hits-50-year-low-as-supply-risks-mount/",
+   "follows": [],
+   "source": "AgroLatam",
+   "date": "Dec 05"
+  },
+  {
+   "candidate_id": 51,
+   "headline": "Senate unanimously passes bill directing Commerce to advise exporters on forced-labor risk in China",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://wisevoter.com/world/us/2026/12/04/senate-passes-combating-ccp-labor-abuses-act",
+   "summary": "On Dec. 4, 2026, the Senate unanimously passed the Combating CCP Labor Abuses Act of 2026, sponsored by Sens. Gary Peters (D-MI), Cynthia Lummis (R-WY) and John Curtis (R-UT). The bill directs the Commerce Department, through the U.S. Commercial Service's existing export counseling, to educate U.S. exporters selling to jurisdictions with forced labor and significant human rights abuses, such as China. It would also keep Commerce staff informed of new abuse trends.",
+   "background": "Coverage is based on Sen. Peters's press release. The Uyghur Human Rights Project and the AFL-CIO support the bill. Wisevoter says that, as far as its source reports, the bill adds no new compliance duties for businesses. It operates on the export side and through guidance, which is separate from the import-side Uyghur Forced Labor Prevention Act (UFLPA). No House vote or implementation timeline has been reported.",
+   "problem": "The bill relies on information and advice rather than mandates. It is unclear whether guidance alone changes exporter behavior, such as which customers, partners or markets firms choose, or whether it mainly signals concern. How it fits with the UFLPA's import enforcement is also unresolved.",
+   "where_why": "The friction is information asymmetry at the export and market-entry decision. Exporters, especially smaller ones, may not know whether their counterparties or local operations are linked to forced labor, and monitoring deep supply tiers is costly. A voluntary guidance channel lowers the cost of information, but without enforcement firms may have weak incentives to act on it.",
+   "stakeholders": [
+    {
+     "name": "U.S. exporters to China",
+     "stake": "Gain risk information but may face pressure to change counterparties or markets; no new legal duties so far."
+    },
+    {
+     "name": "Commerce Department / U.S. Commercial Service",
+     "stake": "Takes on a new advisory role within existing export counseling resources."
+    },
+    {
+     "name": "Human rights groups and labor (UHRP, AFL-CIO)",
+     "stake": "Want stronger U.S. leverage against forced labor and fair competition for U.S. workers."
+    },
+    {
+     "name": "House of Representatives",
+     "stake": "Must decide whether and when to take up the bill."
+    }
+   ],
+   "hints": [
+    "Information-provision versus mandate: compare this guidance-based approach with UFLPA's rebuttable presumption at the border, looking at which one changes firm sourcing or selling.",
+    "Consider a supply chain transparency lens: does government-provided risk information substitute for or complement firms' own audits and disclosures?",
+    "Watch for a House vote; passage, or passage after delay, would create a dated event, though a guidance-only law may produce weak effects."
+   ],
+   "data_leads": "Census USA Trade Online export data to China by product; DHS UFLPA Entity List and CBP UFLPA enforcement statistics for the import-side comparison; congress.gov bill tracking.",
+   "keywords": [
+    "forced labour",
+    "multi-tier traceability",
+    "regulatory enforcement",
+    "sourcing restrictions"
+   ],
+   "dataset_candidates": [
+    "DHS UFLPA Entity List",
+    "CBP UFLPA enforcement statistics dashboard"
+   ],
+   "datasets": [
+    "census_trade"
+   ],
+   "related": [
+    {
+     "title": "Beyond Compliance-Based Governance: The Role of Social Intermediaries in Mitigating Forced Labour in Global Supply Chains",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478231224922",
+     "cites": 45,
+     "why": "Argues compliance-based auditing is ineffective against forced labor and examines social intermediaries, a useful foil for a guidance-only policy."
+    },
+    {
+     "title": "Research Opportunities in Supply Chain Transparency",
+     "journal": "Production and Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1111/poms.13115",
+     "cites": 653,
+     "why": "Lays out research opportunities on supply chain transparency and the costs and benefits of disclosing provenance and labor compliance."
+    }
+   ],
+   "url": "https://wisevoter.com/world/us/2026/12/04/senate-passes-combating-ccp-labor-abuses-act",
+   "follows": [],
+   "source": "Wisevoter",
+   "date": "Dec 04"
+  },
+  {
+   "candidate_id": 15,
+   "headline": "FMCSA's revised freight broker transparency proposal clears OMB review",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "summary": "OIRA finished its review of FMCSA's 'Transparency in Property Broker Transactions' rulemaking (RIN 2126-AC63) on Dec. 2, per Overdrive. FMCSA had sent it to OMB on Aug. 27, 2026. Despite FreightWaves' 'final rule' headline, this is a revised proposed rule: publication in the Federal Register, possibly within days, would likely open another comment period.",
+   "background": "OOIDA and the Small Business in Transportation Coalition requested the original proposal. It would have required brokers to keep electronic records, list all charges and payments for each shipment, and provide records within 48 hours on request. Its comment period ran from Nov. 20, 2024 to Jan. 21, 2025, reopened for a month on Feb. 18, 2025, and drew more than 6,900 comments. Law firm Metier notes the records could matter in crash lawsuits after the Montgomery v. Caribe Transport II decision widened potential broker liability.",
+   "problem": "Carriers want to see what shippers pay brokers so they can judge the broker's margin. Brokers argue that disclosure exposes commercial information and that contract waivers should be allowed. Whether the revised proposal keeps the 48-hour rule and the limits on waivers is unknown. Those details will decide whether transparency actually shifts bargaining power and margins in truckload brokerage.",
+   "where_why": "The friction is information asymmetry at the broker intermediation link between shipper and carrier. The broker sees both sides of the transaction, while small carriers see only their own rate. Contract waivers allow parties to opt out of disclosure, which weakens it, and the liability case raises brokers' costs of keeping detailed records.",
+   "stakeholders": [
+    {
+     "name": "Small carriers and owner-operators (OOIDA, SBTC)",
+     "stake": "Want to see shipper rates and broker margins to negotiate better pay."
+    },
+    {
+     "name": "Freight brokers",
+     "stake": "Want to protect margin confidentiality, keep contract waivers and limit record burdens and litigation exposure."
+    },
+    {
+     "name": "Shippers",
+     "stake": "May see changes in brokerage pricing and service as information shifts."
+    },
+    {
+     "name": "FMCSA / OMB",
+     "stake": "Must balance carrier demands against regulatory burden after receiving more than 6,900 comments."
+    }
+   ],
+   "hints": [
+    "Price transparency in intermediated markets: theory predicts disclosure can either compress margins or encourage tacit coordination. Which applies to fragmented trucking?",
+    "Text-mine the 6,900+ docket comments to map which stakeholder types pushed for which provisions, and compare them with what survives in the revised proposal.",
+    "The proposal, revision and eventual final rule form a staged sequence of events; watch brokerage margins and spot-contract spreads around each stage."
+   ],
+   "data_leads": "Regulations.gov docket comments for RIN 2126-AC63; Federal Register publication; truckload spot and contract rates (DAT, SONAR), with public BLS producer price indexes for truck transportation as an alternative; public financial filings of listed brokers for gross margins.",
+   "keywords": [
+    "freight rates",
+    "price transparency",
+    "freight brokerage",
+    "litigation risk",
+    "carrier vetting"
+   ],
+   "dataset_candidates": [
+    "Regulations.gov FMCSA broker transparency docket comments"
+   ],
+   "datasets": [
+    "federal_register",
+    "freight_rates"
+   ],
+   "related": [
+    {
+     "title": "Great Expectations: The Moderating Effects of Supplier Service Model and Market Dynamics on Relational Contract Performance",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241277463",
+     "cites": 2,
+     "why": "Studies how market dynamics and supplier service models moderate relational contract performance, relevant to how forced transparency could change broker–carrier relationships."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 05"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Three of today's stories turn on mandated or third-party information: Illinois's proposed ban on data center NDAs, Epoch's satellite-based estimates filling a gap in company disclosure, and FMCSA's broker-margin transparency. Each asks whether making a counterparty's private information public, such as a load ramp or a broker margin, shifts bargaining power and investment decisions. A common disclosure-and-intermediation lens could compare when firms resist transparency and when outside parties supply it anyway.",
+ "also": [
+  {
+   "title": "Oman now recycles 46% of its waste as circular economy expands",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlB5UTZtcGVUMUxkMUVuTXp5ZG5XWmpHYm16XzlWb1RnMjhsNVFSWTFQdWhJcjdFZUtQZzdxejg3bzlGZkpCMms2SUM5cHZmWmtNMzFoQ0ppR0FvZ3R1eXdrSmxKWjVCNjh3XzAzV1RWMTVNNURVVWZ1Z0lORENucWFtZjd3X3g0UmdjZ3Fwb0drVVVSbTdvZ3dyd1hYc2lJRHFj?oc=5",
+   "source": "Muscat Daily",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "DHL establishes India-wide EV and battery logistics network",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejUyRzlFWXpHZHp5NTQ0TWVXd2pwbDZPNE9EYXE3SFFrSDZTY285SXNmbTBOM2tMSl9VakxVRDNZd24wWURhZklZT2w4RDBBdUwzYjZtZGtnT0JyQk9LaWRzenJsVzFFcFZZNUZCMGZZOVpPanlHQjBVMTk3ZTJNZDExa0lsRC1ieFVZU3prdHpicW5rWWRHQ1I5VjVUUQ?oc=5",
+   "source": "electrive.com",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Spot and rejection rate separation suggests shipper strategy shift",
+   "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "FSC-Certified Timber Alone Won’t Get a Free Pass When the EUDR Rolls Out",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XVDJvcGFiQzhEUzVPV1lNNkZZcEVHYWtpb0ttQXU1U3Rqa1QzYXhEOXNweE9TUkgzNVNKLWNfYWFnREtWaURtblZUdDduamF1MEpLUHF5dmY4Z3U5Z3diWk5YT20?oc=5",
+   "source": "Wood Central",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWU4Wk91LW1LRmR5N3Q5NEMyeUlLa1pzR3hGTkxtUUdxQUlvNl9EOEhfRXZ6QTZBaFFSbWs0M3JSakhmTWs0dmRyQVh0dkEzM0ZMNEw2Uk92Y3VSd0VIRU1xcDFobHQtaWhYUXpVU3I3T1BnUnJkWUgxT1N0RW10UzNZcVdFX1dqWGFudVl0cVZldnNaYWowZkw4X2kzcEVoT1EtaTllVGVPT2ttdzN0aVFLMnd2cjAzNWxhb18yMV9PVE1uWEtla0g3ejVacm5GU2x5MlVXX08?oc=5",
+   "source": "SupplyChainBrain",
+   "theme": "Food & Agriculture"
+  }
+ ]
+}
