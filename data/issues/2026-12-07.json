@@ -1,0 +1,301 @@
+{
+ "intro": "Today's issue covers four stories. Two concern AI-driven electricity demand: OpenAI's pledge to curtail data-center load when grids are strained, and consumer advocates trying to pull speculative data-center demand out of PJM's next capacity auction. The other two are EABL's emissions rebound against its net-zero target, and a malware incident that idled South Africa's container terminals. A fifth candidate, a 36Kr exposé on fraud in China's EV-battery traceability system, is held back because the original article could not be found or verified.",
+ "items": [
+  {
+   "candidate_id": 58,
+   "headline": "OpenAI launches 'Grid Protectors' program pledging to curtail future data-center load during grid stress, with a 1,000 MW Georgia pilot",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://openai.com/index/grid-protectors-program/",
+   "summary": "On November 2, 2026, OpenAI announced a national program under which its future compute campuses will cut electricity demand when the grid is strained. Each site will have its own terms for how much demand is cut, how fast and for how long, agreed with utilities and regulators. The pilot is a planned campus in Effingham County, Georgia, where a 25-year agreement with Georgia Power allows up to 1,000 MW of flexible demand response. That is about 31% of the campus's projected ~3,200 MW load; OpenAI says 1,000 MW equals the average demand of about 700,000 households.",
+   "background": "OpenAI cites a BloombergNEF projection that US data-center capacity will exceed 100 GW by 2030. According to TechTarget, the Georgia deal was announced in July 2026 and approved through the Georgia Public Service Commission process in August, with power delivered in phases between 2028 and 2032. OpenAI says it will pay the full infrastructure and electric-service costs for the campus, and that households and small businesses should not subsidize compute campuses. Depending on the site, other measures include on-site generation or storage, and batteries and power controls to smooth swings in load. DCD describes the program as non-binding and ties it to local pushback against data centers.",
+   "problem": "Flexibility is being offered as a way for very large loads to connect faster and to defuse local opposition over costs. Yet the operating terms are undisclosed. Georgia Power would not say when it can call on the 1,000 MW, or how reductions will be measured and verified, and no other sites have been named. The open question is whether curtailable AI load is a real resource that reduces the need for new capacity, or a non-binding promise whose value regulators and other ratepayers cannot assess.",
+   "where_why": "The problem sits at the interconnection and tariff interface between a large-load customer and a regulated utility. The friction is information asymmetry: only the firm knows its true cost of interrupting compute, whether training or inference jobs can shift in time, and whether backup generation will simply replace grid power. Incentives are also misaligned. The firm gains speed to power and public legitimacy from pledging flexibility, while the utility and the PUC bear the reliability risk if the pledge goes unused or cannot be verified.",
+   "stakeholders": [
+    {
+     "name": "OpenAI",
+     "stake": "Faster grid access and local acceptance for multi-GW campuses, in exchange for accepting curtailment that could interrupt compute"
+    },
+    {
+     "name": "Georgia Power",
+     "stake": "Serving about 3,200 MW of new load while avoiding stranded infrastructure and preserving reliability"
+    },
+    {
+     "name": "Georgia Public Service Commission",
+     "stake": "Shielding other ratepayers from cost shifts while approving terms that are largely undisclosed"
+    },
+    {
+     "name": "Households and small businesses",
+     "stake": "Exposure to higher rates or reliability risk if large-load costs or curtailment shortfalls are passed through"
+    },
+    {
+     "name": "Communities near data centers",
+     "stake": "Local opposition that flexibility pledges are partly designed to address"
+    }
+   ],
+   "hints": [
+    "Treat curtailable compute as an interruptible-load contract with hidden type: what call frequency, duration and verification terms would separate genuinely flexible loads from cheap talk?",
+    "Compare the 31% flexible share with what is technically feasible for training versus inference workloads; job-scheduling models with deadlines are a natural lens.",
+    "As other campuses sign deals, look for variation across utilities and states in flexibility terms, and ask whether flexibility commitments shorten time-to-interconnection."
+   ],
+   "data_leads": "Georgia PSC docket filings on the Effingham County large-load agreement, EIA-930 hourly balancing-authority demand to identify grid-stress hours, and EIA-861 utility sales.",
+   "keywords": [
+    "demand response",
+    "interruptible load",
+    "large-load tariffs",
+    "data center electricity demand",
+    "grid reliability standards"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "eia930"
+   ],
+   "related": [
+    {
+     "title": "A Deep Demand Response Program for Local Electricity Systems",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251363654",
+     "cites": 5,
+     "why": "Designs a demand-response program for a utility that buys power on the wholesale market, offering a welfare framework for valuing flexible load such as curtailable compute."
+    },
+    {
+     "title": "Electricity Time‐of‐Use Tariff with Stochastic Demand",
+     "journal": "Production and Operations Management",
+     "year": 2017,
+     "url": "https://doi.org/10.1111/poms.12610",
+     "cites": 67,
+     "why": "Models time-of-use tariff design under stochastic demand, a starting point for pricing peak-period flexibility from large customers."
+    }
+   ],
+   "url": "https://openai.com/index/grid-protectors-program/",
+   "follows": [],
+   "source": "Digg",
+   "date": "Dec 06"
+  },
+  {
+   "candidate_id": 63,
+   "headline": "Consumer advocates from seven PJM states, including New Jersey, ask PJM to delay its December capacity auction over speculative data-center demand",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://thebarenews.substack.com/p/eight-states-asked-pjm-to-pause-its",
+   "summary": "On November 18, 2026, eight consumer-advocate offices in seven PJM states wrote to PJM's Board of Managers asking it to seek FERC approval to postpone the 2029/2030 base residual auction, scheduled for December 9–15, 2026. The signers include New Jersey's Division of Rate Counsel. They want forecast data-center demand removed from the auction and a separate 'Reliability Backstop Auction' held for data centers that have not secured their own supply. A follow-up headline reports the advocates filed a FERC complaint to delay the auction, but its details and outcome, and PJM's reply to the letter, are unconfirmed.",
+   "background": "The signers are the Ohio Consumers' Counsel, the Delaware Public Advocate, the West Virginia Consumer Advocate, the Maryland Office of People's Counsel, the Pennsylvania Office of Consumer Advocate, the New Jersey Division of Rate Counsel, the Illinois Attorney General and the Illinois Citizens Utility Board. They are consumer advocates, not governors or utility commissions. Their case rests on PJM's Independent Market Monitor. In its Q3 State of the Market report of November 12, the monitor said PJM's 2026 load forecast includes canceled or unlikely data centers, and that running the auction on that forecast could add $5–10 billion in capacity costs for PJM's 67 million consumers. The monitor puts data-center demand's contribution to costs in earlier auctions at about $29.4 billion. The letter asked PJM to reply in writing by November 23.",
+   "problem": "A capacity auction procures resources against a demand forecast. If that forecast is inflated by speculative data-center requests, all consumers pay for capacity that may never be needed. Delaying the auction, however, creates its own risk: PJM says the auction already has a price cap and that a last-minute postponement could destabilize the market and raise the risk of power interruptions. The trade-off is between protecting consumers from forecast error and keeping procurement timelines credible for reliability.",
+   "where_why": "The problem originates in load forecasting upstream of the capacity market. Large-load developers face little cost for submitting speculative or duplicate requests, which creates a phantom-demand problem. Cost allocation then socializes the forecast risk across all ratepayers instead of assigning it to the data centers that create it. The question of whether to delay is constrained by jurisdiction, since FERC must approve any change to the auction schedule.",
+   "stakeholders": [
+    {
+     "name": "State consumer advocates (including NJ Rate Counsel)",
+     "stake": "Avoiding $5–10B in capacity costs they attribute to an inflated forecast"
+    },
+    {
+     "name": "PJM Interconnection",
+     "stake": "Market stability, schedule credibility and reliability; opposes a late delay"
+    },
+    {
+     "name": "FERC",
+     "stake": "Must rule on any postponement or complaint, setting precedent for how large-load uncertainty is treated in capacity markets"
+    },
+    {
+     "name": "Data-center developers",
+     "stake": "Could face a separate backstop auction and directly assigned costs if they lack bilateral supply"
+    },
+    {
+     "name": "Generators and capacity suppliers",
+     "stake": "Revenues and investment signals tied to the auction's timing and clearing prices"
+    }
+   ],
+   "hints": [
+    "Compare the load forecasts PJM used across successive auctions with realized or canceled data-center projects: how much forecast error comes from large loads?",
+    "A mechanism-design lens fits: would a separate backstop auction, or financial commitments for large-load requests, screen out speculative demand?",
+    "Whatever FERC decides, the auction's timing and clearing outcome form an event worth tracking across PJM utility zones."
+   ],
+   "data_leads": "PJM capacity auction results and load-forecast reports, Monitoring Analytics State of the Market reports, FERC eLibrary filings for the advocates' complaint and PJM's response.",
+   "keywords": [
+    "capacity markets",
+    "load forecasting",
+    "data center electricity demand",
+    "cost pass-through",
+    "federal-state jurisdiction"
+   ],
+   "dataset_candidates": [
+    "Monitoring Analytics (PJM IMM) State of the Market reports"
+   ],
+   "datasets": [
+    "pjm_data",
+    "ferc_elibrary"
+   ],
+   "related": [],
+   "url": "https://thebarenews.substack.com/p/eight-states-asked-pjm-to-pause-its",
+   "follows": [],
+   "source": "Cape May County Herald",
+   "date": "Dec 07"
+  },
+  {
+   "candidate_id": 38,
+   "headline": "EABL's operational emissions rise 9% in FY2026 as biomass fuel use falls; net-zero target for direct operations now set for 2040",
+   "theme": "Sustainable Operations",
+   "original_url": "https://www.eabl.com/~/media/Files/E/eabl/documents/investor/agm/2026/eabl-2026-integrated-annual-report-web-version.pdf",
+   "summary": "East African Breweries' 2026 integrated report covers July 2025 to June 2026. It shows greenhouse gas emissions rising from 19.6 kt to 21.4 kt (about +9%), while biomass fuel use fell from 34,427 t to 31,594 t (about −8%). Scope 1 and 2 emissions remain 62% below 2020 levels. EABL now targets a 50% cut in direct-operations emissions by 2030 and net zero in direct operations by 2040.",
+   "background": "A 2022 EABL press release targeted net zero in direct operations by 2030, and an October 2025 Khusoko article still quoted 2030. EABL's 2025 integrated report, however, already showed 2040, so the target may have moved before this year's report. The 2026 Sustainability Report was launched around December 2, 2026. The available sources do not confirm that biomass supply constraints caused the emissions increase, and EABL's own explanation for the target change has not been verified.",
+   "problem": "A decarbonization path that depends on substituting biomass for fossil fuels is exposed to biomass availability. When less biomass is burned, emissions can rebound even after large cumulative cuts. Meanwhile the headline net-zero date moved by a decade, apparently without a clear public announcement, so stakeholders may not be able to tell whether a target was missed, revised or quietly backtracked.",
+   "where_why": "The problem arises at the energy-input sourcing stage of manufacturing: boiler fuel for brewing. Biomass supply chains in the region are often fragmented and have limited capacity, which creates input-supply uncertainty. On the disclosure side, voluntary targets carry weak revision rules, so firms can reset target years without a clear signal to investors.",
+   "stakeholders": [
+    {
+     "name": "EABL",
+     "stake": "Keeping its decarbonization credibility while securing reliable, affordable boiler fuel"
+    },
+    {
+     "name": "Biomass suppliers",
+     "stake": "Volume and price of fuel contracts, and their capacity to scale supply"
+    },
+    {
+     "name": "Investors and ESG raters",
+     "stake": "Need to tell genuine progress from target backtracking"
+    },
+    {
+     "name": "Kenyan and regional regulators",
+     "stake": "Industrial emissions trajectories and the sustainability of biomass sourcing"
+    }
+   ],
+   "hints": [
+    "Fuel-switching under random yield: how should a firm size fossil backup and biomass contracts when renewable fuel supply is uncertain?",
+    "Treat this as a case of target backtracking. How often do firms delay net-zero dates, how is the delay disclosed, and does the market notice?",
+    "Compare the 62% reduction since 2020 with the year-on-year rebound: are target-setters' trajectories typically non-monotonic?"
+   ],
+   "data_leads": "EABL integrated and sustainability reports for FY2022–FY2026, CDP climate responses, and the SBTi target dashboard for tracking changes in target years across firms.",
+   "keywords": [
+    "target backtracking",
+    "random yield",
+    "voluntary disclosure",
+    "raw material security"
+   ],
+   "dataset_candidates": [
+    "Net Zero Tracker company target database"
+   ],
+   "datasets": [
+    "cdp",
+    "sbti"
+   ],
+   "related": [
+    {
+     "title": "Meeting Corporate Renewable Power Targets",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4354",
+     "cites": 35,
+     "why": "Models how corporations meet renewable-energy targets when supply availability is uncertain, which is analogous to hitting a decarbonization target with uncertain biomass supply."
+    }
+   ],
+   "url": "https://www.eabl.com/~/media/Files/E/eabl/documents/investor/agm/2026/eabl-2026-integrated-annual-report-web-version.pdf",
+   "follows": [],
+   "source": "Africa Sustainability Matters",
+   "date": "Dec 07"
+  },
+  {
+   "candidate_id": 31,
+   "headline": "Malware in Transnet's NAVIS terminal system idles South Africa's container terminals and triggers force majeure",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8",
+   "summary": "Around December 4, 2026, Transnet Port Terminals (TPT) detected malicious software in NAVIS, one of its container terminal operating systems. TPT isolated the system as a precaution, causing extended downtime, and declared force majeure (reported for December 6) across all five of its container terminals. The Durban Gateway Terminal, which runs on its own systems, was unaffected. The Transport Minister says NAVIS recovery is complete and a phased reopening is under way, but there is no timeline for full restoration and no figures on the backlog.",
+   "background": "Media reports list the affected terminals as Durban Container Terminal Pier 1, Cape Town, Ngqura and Port Elizabeth (Gqeberha); Transnet itself did not name them. Transnet says the threat was contained and early checks found no compromised data. It has not identified the source of the malware or said whether it was ransomware. Refrigerated containers are being prioritized under business-continuity plans. Transnet also declared force majeure after a cyberattack in July 2021. Stellenbosch University's Noëlle Van der Waag-Cowling warned of knock-on effects on Christmas retail stock, fuel and medicine imports, and fruit exports, noting a recent medicine shortage caused by the Durban port backlog.",
+   "problem": "A single shared software platform turned a cyber incident into a near-national port outage, landing at a peak season and on top of existing congestion. Shippers must decide whether to reroute, expedite or wait, and to choose which cargo to triage. The port operator faces a trade-off between centralized, standardized systems and redundancy. Under force majeure, the costs fall on cargo owners rather than the operator.",
+   "where_why": "The problem originates in the terminal operating system that coordinates yard and berth operations. Because the same IT platform runs across terminals, a single compromise becomes a common-mode failure. The one terminal on independent systems, Durban Gateway, stayed open. The impact is amplified by a state monopoly with limited spare capacity and pre-existing backlogs, and by force majeure clauses that shift the risk downstream to shippers.",
+   "stakeholders": [
+    {
+     "name": "Transnet Port Terminals",
+     "stake": "Restoring throughput and its reputation while limiting liability through force majeure"
+    },
+    {
+     "name": "Importers (retail, fuel, pharmaceuticals)",
+     "stake": "Stockouts during the Christmas season and supply of critical medicines"
+    },
+    {
+     "name": "Fruit and agricultural exporters",
+     "stake": "Losses of perishable cargo during peak export season; reefer prioritization helps only partly"
+    },
+    {
+     "name": "Shipping lines",
+     "stake": "Vessel delays, schedule disruption and diversion costs"
+    },
+    {
+     "name": "South African government",
+     "stake": "Economic damage and pressure to improve the cyber resilience of state logistics infrastructure"
+    }
+   ],
+   "hints": [
+    "Natural comparison: Durban Gateway, on independent systems, versus the NAVIS terminals. What does IT-system diversity buy in resilience, and what does it cost?",
+    "Model the backlog with queueing or fluid models: how long does congestion take to clear after a multi-day capacity shock at peak season, and how does it propagate to partner ports?",
+    "Compare recovery against the July 2021 Transnet cyberattack: did learning or investment shorten the outage?"
+   ],
+   "data_leads": "Transnet National Ports Authority monthly port statistics for throughput and dwell before and after the incident, global AIS vessel-tracking data for anchorage waits and diversions to Walvis Bay or Maputo, and South African fruit export volumes.",
+   "keywords": [
+    "cyber-physical risk",
+    "common-mode failure",
+    "port congestion",
+    "cascading disruptions",
+    "cold chain"
+   ],
+   "dataset_candidates": [
+    "Transnet National Ports Authority port statistics",
+    "UNCTAD port call and liner shipping connectivity data"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Whiplash: Congestion Dissipation in a Disrupted Circulatory Shipping System",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2024.05427",
+     "cites": 0,
+     "why": "Builds a fluid model of how congestion forms and dissipates after a port disruption in a circulatory shipping system, directly applicable to the Transnet backlog."
+    },
+    {
+     "title": "Patterns in firms’ inventories and flexibility levels after a low‐probability, high‐impact disruption event: Empirical evidence from the Great East Japan Earthquake",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13935",
+     "cites": 25,
+     "why": "Shows how firms adjust inventories and flexibility after a low-probability, high-impact disruption, relevant to how South African shippers may respond after repeated Transnet outages."
+    }
+   ],
+   "url": "https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8",
+   "follows": [],
+   "source": "ITWeb",
+   "date": "Dec 07"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Both energy stories turn on whether stated data-center demand is real and firm. PJM's market monitor says speculative data centers inflate the forecast, while OpenAI's flexibility pledge is non-binding and its call and verification terms are undisclosed. A common thread is how to make large-load customers reveal their true demand and their true flexibility, through commitments, verification or separate procurement, so that forecast and curtailment risk is not socialized onto other ratepayers. Transnet offers a counterpart on the supply side: centralizing on one system creates the same kind of hidden correlated risk.",
+ "also": [
+  {
+   "title": "GB set to introduce deforestation regulation in 2027",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHdVd1hmNko2YW1lN0hwbVB5UDhJSGxfZFpldl9WMlVZMzcyNG5leGRIMFgtOHMtRDdwYlBiSTVhcktfRHMwR3VhYm9IR1VVQ0VUN01rQzJTOXEybTB6Tjk3a19NcnpLeXZ0TnA3TE5udnRrV0JoUjR0cWZaYlpvcWo2bm9MWVVDOXNRRUlBeUN3TnF6?oc=5",
+   "source": "Pig World",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Hormuz disruption increases pressure on global synthetic fiber supply chains",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXpKM29FSE0wcThWNlpRbDdZWnFhY2pwSkNkRTVfX3NtWFBQajBGWGwzd0RjbTExQmpXbXJreThhSDFSWGtVOTVkWmduX0RKNFU0dFhTdVVxZXloZko5dWxJeE5hRk93RzQyVVNjZ1FpcVgzZUJZbkxtTC1GMy02MmsycFVEZ1lrdVFfeFFuYjlOMnlhZzZKRnJDN0pPcEQ5VEt1MUdFMmxMbE9C?oc=5",
+   "source": "Textile Today",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Texas Makes It Harder to Track Where New Data Centers Are Being Built",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1VrZmZuMFNIbEsySlBVcFRKU2R4dFl6TnNISWN4UmZUa2NoLUQ2LUNCSjVwd2VtbWZqVGYzdEpFR2FwNW0wckNUNHNTc0EtWkhVUHJuQ0RzWVppc0M1cWF2dHpwTnMwMzJXQnhHOUNrWGoxRVg4UHBqNWRfUGRLY2E4MkRnOEtiWDJuMHRJOEV2UjZt?oc=5",
+   "source": "Newsweek",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "Global supply chain resilience efforts involve trade-offs: IMF study",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlZNUGJqZ2ZKQ25QX0F6TVBBaVJRS0ZqUkVvcFZNcmNKb05mZE4zcFI5X013b24zYWVSZWE1aTRaZ0lLZGs3RGlZVi1aWE8yaHJwTDF0NWtHSHpZUE5PbzBXd0czRFRZd1p4WDJQbV8yT2RpVVBWTGZIeU4xZ3N6NXdxSDd1UE5PeWN0amcwS1lkMEZHQzhOSVg4QWNNcGVPdjV4SC1WM3k2UGg2cVJtbmt4a2trTmpERGUtalpjTEtYb1UzSGhpNnFHU0VKcTNHMUxkNQ?oc=5",
+   "source": "Fibre2Fashion",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Recycling clothes: Ireland faces ‘significant challenge’ meeting 2028 EU directive deadline",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYbGRJSV9OWENTMEkxRkdLbjhCV0ZYLWs5d052YmJIMDU2TDFUX3lvWkFYdHIzSkhhZ0RNcG12bGFDaFVfRzdfMmE3cUpEaklsUlhJbEp0Q2pDSFNlLUxDV1VpTQ?oc=5",
+   "source": "Irish Examiner",
+   "theme": "Circular Economy"
+  }
+ ]
+}

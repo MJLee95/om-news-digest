@@ -959,9 +959,10 @@
   "name": "Net Zero Tracker company target database",
   "first_seen": "2026-11-07",
   "items": [
-   "2026-11-07#3"
+   "2026-11-07#3",
+   "2026-12-07#3"
   ],
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-07"
  },
  "clarksons shipping intelligence network tanker rates": {
   "name": "Clarksons Shipping Intelligence Network tanker rates",
@@ -2173,5 +2174,29 @@
    "2026-12-06#5"
   ],
   "last_seen": "2026-12-06"
+ },
+ "monitoring analytics (pjm imm) state of the market reports": {
+  "name": "Monitoring Analytics (PJM IMM) State of the Market reports",
+  "first_seen": "2026-12-07",
+  "items": [
+   "2026-12-07#2"
+  ],
+  "last_seen": "2026-12-07"
+ },
+ "transnet national ports authority port statistics": {
+  "name": "Transnet National Ports Authority port statistics",
+  "first_seen": "2026-12-07",
+  "items": [
+   "2026-12-07#4"
+  ],
+  "last_seen": "2026-12-07"
+ },
+ "unctad port call and liner shipping connectivity data": {
+  "name": "UNCTAD port call and liner shipping connectivity data",
+  "first_seen": "2026-12-07",
+  "items": [
+   "2026-12-07#4"
+  ],
+  "last_seen": "2026-12-07"
  }
 }
