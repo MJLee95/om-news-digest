@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-05#2",
+ "created": "2026-12-08",
+ "updates": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    "2026-12-05#2",
+    "2026-12-08#4"
+   ],
+   "note": "This is a new thread. Bloomberg reported on Dec. 4, 2026 (and Business Times relayed on Dec. 8) that the Pentagon will keep granting urgent-case waivers after the Jan. 1 tightening, which hit shares of US rare-earth producers."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "Pentagon waivers to the Jan. 2027 Chinese critical-minerals ban",
+  "summary": "A long-scheduled DFARS restriction on Chinese, Russian, Iranian and North Korean magnets, tungsten and tantalum, extended to materials mined, refined or separated in those countries, takes effect Jan. 1, 2027. Bloomberg reports, citing unnamed sources, that the Pentagon has privately told contractors it will still grant waivers in urgent cases. This would soften a White House order that limits waivers.",
+  "origin": "The restriction rests on a 2018 statute, 10 U.S.C. §4872, applied through DFARS clause 252.225-7052. That clause covers SmCo and NdFeB magnets, tantalum, tungsten metal powder and tungsten heavy alloy from China, Russia, Iran and North Korea. The FY2021 NDAA extended coverage upstream to materials mined, refined or separated in a covered country but delayed implementation. DoD proposed the DFARS rule on Apr. 27, 2023. The FY2024 NDAA set the Jan. 1, 2027 deadline; notes cite Sec. 854 of P.L. 118-31, while the Federal Register text cites 'section 844', so this is unverified. DoD issued the final rule (DFARS Case 2021-D015) on May 30, 2024, keeping current restrictions through Dec. 31, 2026 and the new ones from Jan. 1, 2027. An unverified FT-cited report says that in mid-May 2026 major contractors lobbied to postpone enforcement. In June 2026, class deviation 2026-O0041 created clause 252.225-7961, which applies the mined/refined/separated test to contracts awarded on or after Jan. 1, 2027, a partial softening. On July 20, 2026, a Trump executive order (reported as EO 14415, number unconfirmed) limited §4872 waivers from Jan. 1, 2027. Waivers remain possible only with a mitigation plan the Pentagon accepts. The Pentagon asked for more lenient waiver language, and the White House declined.",
+  "causes": "The administration wants to end defense reliance on adversary supply chains. Industry has struggled to ramp up non-Chinese capacity, especially in permanent magnets and tungsten; one secondary estimate puts China at about 85% of global NdFeB magnet output. Suppliers say they cannot deliver missiles, ammunition and engines using only US and allied inputs, partly because of demand from the Iran conflict. China's leverage adds pressure: it tightened rare-earth magnet export controls and then suspended some under a bilateral agreement. Sources disagree on when that suspension expires (Nov. 10, 2026 or Jan. 10, 2027).",
+  "actors": [
+   {
+    "name": "White House / Trump administration",
+    "role": "Issued the July 2026 EO restricting waivers and rejected the Pentagon's request for softer language; reportedly expected to have considerable say over waivers.",
+    "stake": "Credibility of a hard decoupling from Chinese inputs and pressure on contractors it says under-prioritized domestic sourcing."
+   },
+   {
+    "name": "Pentagon (Department of War)",
+    "role": "Issued the June 2026 deviation and is privately promising case-by-case urgent waivers 'limited to the narrowest scope applicable'.",
+    "stake": "Keeping munitions and engine deliveries on schedule during wartime demand while appearing committed to reducing reliance on adversary supply chains."
+   },
+   {
+    "name": "Defense prime contractors and their suppliers",
+    "role": "Warned they cannot comply at the volumes needed and reportedly lobbied for a delay or a 'second DFARS delay'.",
+    "stake": "Delivery performance, compliance risk across existing contracts that carry clause 7052, and sourcing costs."
+   },
+   {
+    "name": "US critical-minerals producers (MP Materials, USA Rare Earth, others)",
+    "role": "Domestic magnet and rare-earth suppliers positioned to benefit from strict enforcement; MP's shares fell up to 7% and USA Rare Earth's up to 9% on the report.",
+    "stake": "Assured demand for non-Chinese supply; MP's 10-Q reportedly says the Department of War must buy all its 10X magnets or approve commercial syndication."
+   },
+   {
+    "name": "China (MOFCOM)",
+    "role": "Dominant supplier that uses export controls on rare-earth magnets as leverage; its partial suspension of those controls expires around the deadline.",
+    "stake": "Market share and bargaining power in the trade war."
+   }
+  ],
+  "status": "The mine-to-magnet restriction and the EO's waiver limits take effect Jan. 1, 2027 for contracts awarded on or after that date. Older contracts carrying clause 7052 may face the stricter test on deliveries after that date. The Pentagon says on record that the order allows case-by-case waivers under due-diligence procedures. It has published no waiver directive, and no count of waivers or approval criteria has been reported. It is still unclear how many waivers will be granted, how much say the White House will have over them, and whether contractors will win any further delay.",
+  "watch": [
+   "Jan. 1, 2027: the DFARS mined/refined/separated restriction and the EO's waiver limits take effect",
+   "Any formal Pentagon waiver guidance, new class deviation, or disclosure of waiver counts",
+   "On or around Jan. 10, 2027 (date unconfirmed): expiry of China's suspension of its rare-earth export controls",
+   "Dec. 18, 2027: gallium and germanium reportedly become covered materials"
+  ],
+  "research": [
+   {
+    "question": "How do defense suppliers adjust sourcing, inventory and pricing for magnets and tungsten when a mandated domestic-content cutoff is softened by discretionary waivers? Do waivers crowd out investment in compliant capacity?",
+    "shock": "July 20, 2026 EO limiting waivers; Dec. 4, 2026 report of urgent-case waivers; Jan. 1, 2027 effective date",
+    "data": "Federal procurement data (FPDS/USAspending) on contracts carrying clauses 252.225-7052 and 7961; DoD waiver disclosures if released; customs import data on NdFeB magnets and tungsten products"
+   },
+   {
+    "question": "How do capital markets price policy credibility for domestic critical-minerals suppliers? What do abnormal returns around regulatory announcements reveal about expected demand assurance?",
+    "shock": "Dec. 4, 2026 Bloomberg report (MP Materials down up to 7%, USA Rare Earth down up to 9%), plus earlier dates: the May 2024 final rule, the June 2026 deviation and the July 2026 EO",
+    "data": "Daily stock returns (CRSP) for MP, USA Rare Earth and peers; event-study design; 10-Q disclosures on offtake commitments"
+   },
+   {
+    "question": "How does having two clauses in force at once (7052 for legacy contracts, 7961 for new awards) affect supplier compliance cost and delivery lead times? This could be modeled analytically as a dual-sourcing problem under a regulatory constraint.",
+    "shock": "June 2026 class deviation 2026-O0041 splitting treatment by contract award date",
+    "data": "Contract award dates and delivery schedules from FPDS; supplier lead-time data; China export-control timing from MOFCOM"
+   }
+  ]
+ },
+ "updated": "2026-12-08",
+ "items": [
+  "2026-12-05#2",
+  "2026-12-08#4"
+ ],
+ "sources": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
+  "https://uk.finance.yahoo.com/news/us-allow-chinese-critical-minerals-152821260.html",
+  "https://public-inspection.federalregister.gov/2024-11513.pdf",
+  "https://downloads.regulations.gov/DARS-2023-0018-0001/content.htm",
+  "https://www.hklaw.com/en/insights/publications/2026/07/president-trump-signs-executive-order-on-defense-supply-chains",
+  "https://www.environmentenergyleader.com/articles/45295-rare-earth-magnet-rules-tighten-for-defense-contractors",
+  "https://www.cartograph.ai/blog/dfars-252-225-7052",
+  "https://meridianintermediaries.com/insights/dfars-rare-earth-magnets-mined-in-china-1-january-2027",
+  "https://www.manufacturingmag.com/article/is-your-motor-supplier-ready-for-the-january-dfars-magnet-rule",
+  "https://www.tipranks.com/news/the-fly/pentagon-to-offer-waivers-for-use-of-chinese-critical-minerals-bloomberg-says-thefly-news"
+ ]
+}
