@@ -1,0 +1,405 @@
+{
+ "intro": "Today's issue covers who pays when data centers drive up PJM capacity costs, mandated carbon labels at the flight booking page, Dollar General's 1,600-SKU cut, the European Parliament committee's reshaping of the post-2030 EU ETS, and South Korea's first national circular economy plan. Several stories show the same pattern: a policy or operational change moves costs or information to a different point in the system.",
+ "items": [
+  {
+   "candidate_id": 62,
+   "headline": "Maryland consumer advocate estimates data-center demand in PJM's capacity auction will add $10–20 a month to residential bills from June 2029",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
+   "summary": "Maryland's Office of People's Counsel estimates that residential customers could pay an extra $10–20 a month from June 2029 because of actual and forecasted data center demand. The estimate uses figures from PJM Interconnection's capacity auction for the delivery year starting June 1, 2029, which was scheduled to open Dec. 9, 2026. FERC did not postpone the auction despite a November complaint from consumer advocates in five states, and it set Dec. 17 as the deadline for responses to the complaint, two days after the auction is scheduled to end.",
+   "background": "PJM runs the grid for 67 million people across 13 states and Washington, D.C. Its capacity auction pays power suppliers to be available at peak demand or for future needs. These capacity costs appear as a separate charge on bills and are spread across all customers. People's Counsel David Lapp says data centers already pushed up capacity costs in the previous four auctions. An earlier complaint argued that PJM customers have paid data-center-driven capacity costs since June 2025 and that past auctions lock those costs in through May 31, 2029. The $10–20 figure is an advocate's estimate made before the auction result was known. It is separate from the capacity charges customers already pay.",
+   "problem": "Large new loads raise the procured capacity requirement and the clearing price. Because the resulting cost is socialized across all customers, households subsidize the reliability needs of data centers. Consumer advocates from Maryland, Ohio, Delaware, Illinois and Pennsylvania call PJM's tariff rules 'unjust, unreasonable and unduly discriminatory or preferential.' PJM opposes them. Maryland may challenge the auction results.",
+   "where_why": "The problem sits at the link between load forecasting, the capacity market and retail rate design. Forecasted data-center demand enters the auction's demand side before the load actually materializes, and that forecast is uncertain. Cost allocation is volumetric or uniform rather than tied to the customer who causes the cost. Regulatory timing adds a further friction: FERC's process runs after the auction clears, which creates lock-in through multi-year delivery commitments.",
+   "stakeholders": [
+    {
+     "name": "Residential ratepayers (represented by Maryland OPC and other state advocates)",
+     "stake": "Want lower capacity charges and cost allocation that assigns data-center-driven costs to data centers"
+    },
+    {
+     "name": "PJM Interconnection",
+     "stake": "Wants to procure enough capacity for reliability under its existing tariff and opposed delaying the auction"
+    },
+    {
+     "name": "Data center developers",
+     "stake": "Benefit from socialized capacity costs; cost-causation rules could raise their effective power price"
+    },
+    {
+     "name": "Power suppliers",
+     "stake": "Earn higher capacity payments when demand forecasts rise"
+    },
+    {
+     "name": "FERC",
+     "stake": "Must rule on whether the tariff rules are just and reasonable, balancing reliability against affordability"
+    }
+   ],
+   "hints": [
+    "Lens: cost-causation versus socialized allocation. Think of the large-load tariff as a cooperative cost-sharing problem: who should bear the capacity cost of lumpy, uncertain new loads?",
+    "Puzzle: the auction clears on forecasted rather than realized load. Consider what happens to costs and incentives when forecasts overshoot, and who absorbs that error.",
+    "Natural comparison: successive PJM auction clearing prices and zonal results before and after data-center load entered the forecast, relative to other RTOs."
+   ],
+   "data_leads": "PJM capacity auction results and load forecasts; the FERC eLibrary complaint docket; Maryland PSC tariff filings; EIA-861 residential bills by utility.",
+   "keywords": [
+    "capacity markets",
+    "data center electricity demand",
+    "large-load tariffs",
+    "cost pass-through",
+    "load forecasting"
+   ],
+   "dataset_candidates": [
+    "PJM annual Load Forecast Report"
+   ],
+   "datasets": [
+    "pjm_data",
+    "ferc_elibrary"
+   ],
+   "related": [
+    {
+     "title": "Price-Directed Cost Sharing and Demand Allocation Among Service Providers with Multiple Demand Sources and Multiple Facilities",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0931",
+     "cites": 24,
+     "why": "Models how a coalition sharing capacity should split total costs across demand sources, a useful formal lens for allocating capacity costs between data centers and households."
+    },
+    {
+     "title": "Pricing Optimal Outcomes in Coupled and Non-Convex Markets: Theory and Applications to Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/opre.2023.0401",
+     "cites": 29,
+     "why": "Studies pricing and side payments in nonconvex electricity market clearing, relevant to how auction prices and cost transfers are set in markets like PJM's."
+    }
+   ],
+   "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
+   "follows": [
+    {
+     "id": "2026-12-07#2",
+     "label": "Dec 7 · Consumer advocates from seven PJM states, including New Jersey, ask PJM to delay"
+    }
+   ],
+   "source": "Inside Climate News",
+   "date": "Dec 09"
+  },
+  {
+   "candidate_id": 26,
+   "headline": "Switzerland mandates and the UK expects flight emissions estimates on airline booking pages",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://trellis.net/article/uk-switzerland-aviation-emissions-disclosure/",
+   "summary": "From January 2027, the Swiss federal government will require emissions estimates on booking pages for flights departing Switzerland. The UK Civil Aviation Authority, which published a voluntary disclosure framework in February 2026, expects booking providers to adopt it by April 2027 and will report on progress. The EU's voluntary Flight Emissions Label gives airlines until February 2027 to signal they plan to use it, a deadline that has been delayed twice.",
+   "background": "France has had a transport emissions disclosure law for more than a decade. KLM, Air France and Google Flights already show estimates at booking. Emissions vary widely within a route: on a nonstop New York–London return, Google Flights shows 0.31 tCO2e for American Airlines versus 0.59 tCO2e for JetBlue, and studies find the highest-emitting flight on a route can emit 2.7 times the lowest. A draft Resources for the Future study (Lohawala and Teng) using 2018–2022 US domestic data finds passengers are willing to pay $33 per ton of avoided emissions. IATA research from April 2026 reports that 48% of travelers regularly check flight emissions when booking.",
+   "problem": "Regulators are moving point-of-sale carbon disclosure from voluntary to mandatory, but it is unclear whether it changes choices. Calculators can differ by several multiples, for example depending on whether they count contrails. Airlines such as KLM have struggled to sell sustainable aviation fuel add-ons. The details of the Swiss rule (legal instrument, exact date, penalties) were not independently confirmed.",
+   "where_why": "The friction sits at the consumer choice stage. Emissions are a credence attribute, so passengers cannot verify them. Methodological discretion lets a carrier influence the number it shows, and the mix of mandatory regimes (Switzerland), expectation-based regimes (UK) and voluntary regimes (EU) creates uneven pressure across jurisdictions. Airlines' operational levers sit upstream of the label: fleet age, aircraft type and load factors.",
+   "stakeholders": [
+    {
+     "name": "Airlines (e.g., American, JetBlue, KLM/Air France)",
+     "stake": "Face reputational and demand exposure if their flights look dirtier, and may push for favorable calculation methods"
+    },
+    {
+     "name": "Booking providers and metasearch (e.g., Google Flights)",
+     "stake": "Bear compliance costs and decide how prominently to display the label"
+    },
+    {
+     "name": "Regulators (Swiss government, UK CAA, EU)",
+     "stake": "Want informed consumer choice without imposing a price on carbon"
+    },
+    {
+     "name": "Travelers, especially business travelers",
+     "stake": "Gain information, but may face confusion from inconsistent numbers"
+    }
+   ],
+   "hints": [
+    "Natural experiment: flights departing Switzerland (mandatory from January 2027) versus comparable routes from countries where disclosure is voluntary. Look at both bookings and airline fleet or schedule responses.",
+    "Lens: disclosure of a vertically differentiated attribute. Do carriers compete on displayed emissions by changing aircraft assignment on disclosed routes?",
+    "Puzzle: a stated $33/ton willingness to pay coexists with weak sales of SAF add-ons. What separates choosing a cleaner flight from paying an explicit green premium?"
+   ],
+   "data_leads": "BTS DB1B fares and T-100 segment data for US routes; Google's Travel Impact Model emissions estimates; UK CAA progress reports on framework adoption.",
+   "keywords": [
+    "voluntary disclosure",
+    "product carbon footprint",
+    "eco-labeling",
+    "consumer choice"
+   ],
+   "dataset_candidates": [
+    "BTS Airline Origin and Destination Survey (DB1B)",
+    "Google Travel Impact Model emissions estimates"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "The Impact of Green Labels on Time Slot Choice and Operational Sustainability",
+     "journal": "Production and Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1111/poms.13368",
+     "cites": 103,
+     "why": "Shows green labels can shift customer choices among delivery time slots without price incentives, a direct analogue for booking-page emissions labels."
+    },
+    {
+     "title": "Willful Ignorance and Moral Behavior",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2025.01176",
+     "cites": 19,
+     "why": "Finds consumers avoid costless information about the harms of their choices, which bears on whether disclosure placed at the booking page actually reaches choosers."
+    }
+   ],
+   "url": "https://trellis.net/article/uk-switzerland-aviation-emissions-disclosure/",
+   "follows": [],
+   "source": "Trellis",
+   "date": "Dec 09"
+  },
+  {
+   "candidate_id": 0,
+   "headline": "Dollar General has cut 1,600 SKUs and is starting store-specific assortment reductions across 21,000 stores",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
+   "summary": "COO Emily Taylor said on the Dec. 3, 2026 Q3 earnings call that Dollar General has cut 1,600 SKUs over the last couple of years, up from 1,500 in March 2026. She said new store-specific initiatives will allow further cuts across its 21,000 stores. Merchandise inventories were $6.7 billion at the end of the quarter (ended Oct. 30), down 0.9% per store, and same-store sales rose 3.1% on traffic and basket gains.",
+   "background": "CEO Todd Vasos has called the SKU cuts a cornerstone of the company's retail stabilization. According to the Shelby Report, the cuts reduced inventory, shrink and damages and let more products go directly from truck to shelf. Dollar General plans 450 new US stores in 2027. Other retailers are doing the same: BJ's Wholesale Club is working toward a 20% SKU reduction, and Sportsman's Warehouse cut inventory by 10%.",
+   "problem": "The retailer is trading assortment breadth for operational efficiency (lower inventory, less shrink, simpler store replenishment). The open question is how far cuts can go before lost sales or reduced basket size outweigh the gains. Moving from chain-wide to store-specific cuts raises the complexity of planograms and distribution. No target or timeline for further cuts has been given.",
+   "where_why": "The problem arises at the assortment-planning and store-replenishment stage of a high-density, small-box network. Labor-constrained stores, shrink and handling costs make each SKU expensive to carry. Demand substitution is uncertain, and store-level heterogeneity means one chain-wide assortment fits poorly.",
+   "stakeholders": [
+    {
+     "name": "Dollar General management",
+     "stake": "Wants lower inventory, shrink and labor cost while sustaining comparable sales growth"
+    },
+    {
+     "name": "Suppliers and brands",
+     "stake": "Risk losing shelf space or entire store listings, which shifts their bargaining power"
+    },
+    {
+     "name": "Store staff",
+     "stake": "Fewer SKUs and truck-to-shelf flow can simplify replenishment work"
+    },
+    {
+     "name": "Low-income and rural shoppers",
+     "stake": "May lose product choice in stores that are often their nearest retail option"
+    }
+   ],
+   "hints": [
+    "Model family: store-level assortment optimization with substitution under a cap on the number of distinct assortments, applied to rationalization rather than expansion.",
+    "Puzzle: same-store sales rose while SKUs fell. Look at how traffic, basket size and shrink decompose around the timing of the cuts.",
+    "Comparison: Dollar General, BJ's and Sportsman's Warehouse as a cross-retailer panel of SKU rationalization announcements against inventory turns and margins."
+   ],
+   "data_leads": "Earnings call transcripts and 10-Q/10-K filings (SEC EDGAR) for inventory per store and shrink commentary; Compustat for inventory turns across peer retailers; NielsenIQ scanner data via Kilts for assortment changes.",
+   "keywords": [
+    "inventory management",
+    "assortment rationalization",
+    "product variety",
+    "shrink"
+   ],
+   "dataset_candidates": [
+    "NielsenIQ Retail Scanner Data (Kilts Center)"
+   ],
+   "datasets": [
+    "call_transcripts",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "A Demand Estimation Procedure for Retail Assortment Optimization with Results from Implementations",
+     "journal": "Management Science",
+     "year": 2014,
+     "url": "https://doi.org/10.1287/mnsc.2014.1904",
+     "cites": 109,
+     "why": "Estimates substitution-aware demand to choose store-specific assortments subject to a limit on the number of distinct assortments, which closely mirrors Dollar General's store-specific cuts."
+    },
+    {
+     "title": "Estimating Hierarchical Demand in Retail Operations",
+     "journal": "Journal of Operations Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1002/joom.70058",
+     "cites": 0,
+     "why": "Recovers product substitution hierarchies from SKU–store–week scanner data, an input needed to judge which SKUs can be dropped without losing sales."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 08"
+  },
+  {
+   "candidate_id": 23,
+   "headline": "European Parliament environment committee votes 54–31 for a post-2030 ETS position that slows cap cuts less than the Commission proposed",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/",
+   "summary": "On Dec. 7, 2026 the Parliament's ENVI committee adopted its draft position on the EU ETS review by 54–31 with 2 abstentions, per Parliament's press release; ESG Today reported 45–31. The vote responds to the Commission's July proposal, which slowed the annual cap reduction to 3.7% from 2031 and 1.7% from 2036. ENVI instead sets 3.8% from 2031, 3.7% from 2034, 2.7% from 2036 and 1.7% from 2039, and earmarks at least 75% of revenues for decarbonizing ETS sectors, up from the Commission's 50%.",
+   "background": "The current annual cap reduction is 4.3%, rising to a planned 4.4% for 2028–2030. The ETS has generated more than €270 billion since 2005. Under ENVI's position, firms receiving free allowances from 2031 need a board-approved decarbonization plan with binding financial commitments. The share of free allowances granted on the basis of a plan alone falls from 95% in 2031 to 0% by 2040, and top performers get 10% more. Free allowances for CBAM sectors would be phased out by 2038. Other elements: carbon removals enter in 2029 rather than 2031; 400 million allowances go to an Industrial Decarbonisation Bank and Investment Booster for 2028–2030; the cap on international credits for 2036–2040 falls from 260 million to 140 million; waste incineration phases in from 2030 to 100% by 2035; landfills are reviewed in 2029; and the Commission must assess by Jan. 1, 2030 whether to include data centres.",
+   "problem": "EU institutions are deciding how fast to tighten the carbon cap while protecting industrial competitiveness. Loosening eases costs and leakage risk but weakens the abatement signal. ENVI attaches free allocation to binding firm decarbonization plans, which turns allowances into a conditional subsidy. The final terms are not settled: a plenary vote is expected in December, possibly after more negotiation, followed by talks with member states.",
+   "where_why": "The problem sits in the allowance supply schedule and the free-allocation rule that feed firms' abatement and capacity investment decisions. The underlying frictions are long-horizon regulatory uncertainty over the post-2030 path, the asymmetric carbon price exposure that motivates leakage and CBAM, and information asymmetry about firms' true abatement potential, which board-approved plans attempt to address.",
+   "stakeholders": [
+    {
+     "name": "Energy-intensive industry in ETS and CBAM sectors",
+     "stake": "Wants a slower cap decline and continued free allocation, and now faces conditions tied to its decarbonization plans"
+    },
+    {
+     "name": "European Commission",
+     "stake": "Proposed the looser trajectory to ease pressure on industry and must reconcile it with Parliament's position"
+    },
+    {
+     "name": "Member states",
+     "stake": "Negotiate the final text and care about how revenue is earmarked versus their own budget use"
+    },
+    {
+     "name": "Waste incinerator operators and possibly data centres",
+     "stake": "Face new or potential inclusion in the carbon market"
+    },
+    {
+     "name": "Carbon removal providers",
+     "stake": "Gain market access two years earlier under ENVI's version"
+    }
+   ],
+   "hints": [
+    "Model family: capacity investment under carbon price uncertainty with an offshoring option (the carbon leakage literature), now with free allocation conditional on a committed plan.",
+    "Lens: conditional free allocation as a principal–agent contract. What do board-approved plans with binding financial commitments reveal or commit, and could firms game the 'top performer' bonus?",
+    "Event study: legislative milestones (the July proposal, the ENVI vote, plenary, trilogue) as shocks to EUA prices and to the equity returns of covered firms."
+   ],
+   "data_leads": "EU Transaction Log / Union Registry compliance data (verified emissions and free allocation by installation); EUA futures prices; CDP responses for firm abatement plans; Orbis or Compustat Global for firm financials.",
+   "keywords": [
+    "cap and trade",
+    "free allocation",
+    "carbon leakage",
+    "regulatory uncertainty",
+    "industrial policy"
+   ],
+   "dataset_candidates": [
+    "EU Transaction Log (EUTL) installation-level compliance data"
+   ],
+   "datasets": [
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Carbon Leakage: The Impact of Asymmetric Regulation on Carbon‐Emitting Production",
+     "journal": "Production and Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1111/poms.13181",
+     "cites": 106,
+     "why": "Models a producer's choice between clean-technology investment and relocating capacity under asymmetric, uncertain carbon prices, the leakage trade-off behind easing pressure on industry."
+    },
+    {
+     "title": "Compliance Strategies under Permits for Emissions",
+     "journal": "Production and Operations Management",
+     "year": 2007,
+     "url": "https://doi.org/10.1111/j.1937-5956.2007.tb00294.x",
+     "cites": 156,
+     "why": "Characterizes firms' trade-offs among abatement investment, permit purchases and output in a permit market, useful for thinking about how cap trajectories and allocation rules shift compliance strategies."
+    }
+   ],
+   "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 08"
+  },
+  {
+   "candidate_id": 121,
+   "headline": "South Korea's first Circular Economy Basic Plan targets cutting the landfill rate from 5.1% to 2.6% by 2036",
+   "theme": "Circular Economy",
+   "original_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003656",
+   "summary": "On Dec. 9, 2026, Climate, Energy and Environment Minister Kim Seong-hwan announced the 1st Basic Plan for a Circular Economy (2027–2036). Its targets, which exclude construction and designated waste, are to lower the landfill rate from 5.1% (2020) to 2.6% and to raise the recycling ('circular utilization') rate from 71.0% to 82.1% by 2036. Asia Today reports total spending of 18.5 trillion won, while Kyunghyang reports 10.6 trillion won in state funds over 10 years, including 456.2 billion won next year; the 18.5 trillion likely includes non-state funding, but the breakdown is unconfirmed.",
+   "background": "According to Financial News, the plan was reported to the 5th plenary meeting of the national climate crisis committee. It also aims to cut per-person household waste by 10% from 2020 levels and business waste per unit of GDP by 30%. Reported measures include pushing hard-to-recycle products out of the market and expanding recycled-content requirements for PET bottles.",
+   "problem": "The plan sets quantified diversion and recycling targets, but environmental groups and experts quoted by Kyunghyang say it has no plastic-reduction targets after 2030 and lacks concrete measures to cut single-use items. That raises the question of whether the targets will be met through recycling capacity rather than through reducing waste at source.",
+   "where_why": "The friction is at the end-of-life stage and in upstream product design. Meeting landfill and recycling targets requires investment in treatment and recycling capacity under uncertain waste volumes and uncertain secondary-material demand. Without a clear reduction mandate, producers have weak incentives to redesign products. Recycled-content mandates create demand for recycled PET, but supply depends on collection and sorting quality.",
+   "stakeholders": [
+    {
+     "name": "Korean Ministry of Climate, Energy and Environment",
+     "stake": "Must deliver the 2036 targets with the committed public funds"
+    },
+    {
+     "name": "Producers and packaging users (e.g., PET bottlers)",
+     "stake": "Face recycled-content requirements and possible market exclusion of hard-to-recycle products"
+    },
+    {
+     "name": "Recycling and waste-treatment operators",
+     "stake": "Stand to gain from public investment and from mandated demand for recycled material"
+    },
+    {
+     "name": "Environmental groups",
+     "stake": "Want binding plastic and single-use reduction targets beyond 2030"
+    }
+   ],
+   "hints": [
+    "Model family: capacity planning for recycling and treatment under uncertain waste volumes and secondary-material prices, with a policy-set diversion target.",
+    "Puzzle: recycling targets versus reduction targets. When a plan funds treatment capacity but not source reduction, which margin do firms and municipalities adjust?",
+    "Comparison: recycled-content mandates for PET in Korea versus the EU, and their effect on recycled resin prices and supply."
+   ],
+   "data_leads": "Korea national waste generation and treatment statistics from the Ministry of Environment / Korea Environment Corporation; OECD municipal waste statistics for cross-country comparison; EPA waste facts and figures as a US benchmark.",
+   "keywords": [
+    "recycled content",
+    "secondary materials",
+    "landfill diversion",
+    "packaging regulation"
+   ],
+   "dataset_candidates": [
+    "Korea Environment Corporation national waste generation and treatment statistics",
+    "OECD Municipal Waste statistics"
+   ],
+   "datasets": [
+    "epa_msw"
+   ],
+   "related": [
+    {
+     "title": "Do E‐Waste Laws Create Behavioral Spillovers? Quasi‐Experimental Evidence from California",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13182",
+     "cites": 49,
+     "why": "Uses quasi-experimental evidence from California's e-waste law to show that waste legislation can produce behavioral spillovers, a template for evaluating national waste-policy shocks like Korea's plan."
+    }
+   ],
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003656",
+   "follows": [],
+   "source": "BigGo Finance",
+   "date": "Dec 09"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 11,
+   "takeaway": "Using granular post-consumer waste data, the paper examines whether and how food product variety increases food waste at the consumer level, where most food waste occurs in economic terms, and how that effect can be mitigated.",
+   "connection": "It offers a waste-side angle on Dollar General's SKU cuts: rationalizing variety may reduce not only inventory and shrink but also downstream waste.",
+   "title": "Mitigating the Effect of Product Variety on Consumer-Level Food Waste",
+   "journal": "M&SOM",
+   "url": "https://doi.org/10.1287/msom.2025.0585"
+  },
+  {
+   "candidate_id": 7,
+   "takeaway": "Banks respond to stricter domestic climate policy by lending relatively more across borders, especially to less stringent countries and to high-carbon-risk borrowers abroad, consistent with a race to the bottom.",
+   "connection": "It shows a financial channel for carbon leakage, relevant to the EU ETS debate over loosening cap cuts and phasing out free allocation for CBAM sectors.",
+   "title": "Domestic Climate Policy and Cross-Border Lending",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2025.03376"
+  }
+ ],
+ "thread_to_pull": "The ETS committee position asks the Commission to assess by 2030 whether data centres should enter the EU carbon market, while in PJM data-center load already shows up as socialized capacity costs on household bills. Both are fights over who pays for the externalities of large new loads: one through a carbon price, the other through a reliability charge. Comparing how each mechanism assigns cost and responsibility, and how siting might respond, could be a productive way to frame data-center cost allocation.",
+ "also": [
+  {
+   "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
+   "url": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
+   "source": "Utility Dive",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "'Super El Nino' Rattles Food Supply as Retailers Shift Sourcing",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX1ZhVHQ5andSMDVyU2M4Qm1yMWROMW8xdkxUZE56eTVDVDdiLTBPdXJVamFaZVdod3FqdE44cWNNbjBBUlVVRkI3OWhISHkyUmJIRkQ5RF80NWt4eHdhWGRKbjBmbXJlWXVOTVhnSF81QkVBSVl5SlNySU85dElMSGxoY3lLdXVWWGp2RENrQmcyVkZ0SFdEZ1QwZw?oc=5",
+   "source": "Seoul Economic Daily",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "India Promotes Critical Mineral Processing with an Outlay of Rs.2,814 Crore for Lithium and Nickel processing",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOa0Y5U0pQc0RKUlJIR3hEclR2MV93ekVodDFTcThZcy04NGZaSDBjRG1IZUhzSUdOMFJWeHk0YXdZLU1uU2M5VVNCMWJOOUtuX1piX0ROcUtEMnYzMUpYZmxRRVNXc21waVZ0MVFDMkR4ZnVJUGFGVGdsY0tYNThPeDBkdEtHQ3RSam5najBsN1o3UzlGZkVuUnFWM3FhLV9iMjJ1Y2VNYTJaZTd1dUJwMTVTREY5V3JMZ1hENDh3U0NGRXVKQ0I4UENhdlg1ekxvMVdXU2ROb1ZQUm1UUTVkUjRHUVJyZ3hZNFF5dk9NVFp3QVBiSlM3Q0VqYW5kalVsRnMzTDA5VXI1V0lsQmhJ?oc=5",
+   "source": "Shanghai Metals Market",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNallnYVFrcW41Z0tPYmp3VG8wOUU3Tm9MOGJHX2NoQU5TVnZXUVVIalZTMjJkSDlnbDdZcFE2UkFfNFVzNEx1bDZYQWFHUE5BWV9KTE13bmh2UV96SjdESzFaaGtUQllzZGJPLXdyRzE1NFUzRE1zeWhvWFJFclJIYW02MUlHa0E?oc=5",
+   "source": "gCaptain",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
+   "url": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
+   "source": "Inside Climate News",
+   "theme": "Climate Risk & Adaptation"
+  }
+ ]
+}

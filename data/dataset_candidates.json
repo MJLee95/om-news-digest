@@ -863,9 +863,10 @@
   "name": "PJM annual Load Forecast Report",
   "first_seen": "2026-11-04",
   "items": [
-   "2026-11-04#2"
+   "2026-11-04#2",
+   "2026-12-09#1"
   ],
-  "last_seen": "2026-11-04"
+  "last_seen": "2026-12-09"
  },
  "india ministry of mines critical minerals scheme notifications": {
   "name": "India Ministry of Mines critical minerals scheme notifications",
@@ -2214,5 +2215,53 @@
    "2026-12-08#5"
   ],
   "last_seen": "2026-12-08"
+ },
+ "bts airline origin and destination survey (db1b)": {
+  "name": "BTS Airline Origin and Destination Survey (DB1B)",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#2"
+  ],
+  "last_seen": "2026-12-09"
+ },
+ "google travel impact model emissions estimates": {
+  "name": "Google Travel Impact Model emissions estimates",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#2"
+  ],
+  "last_seen": "2026-12-09"
+ },
+ "nielseniq retail scanner data (kilts center)": {
+  "name": "NielsenIQ Retail Scanner Data (Kilts Center)",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#3"
+  ],
+  "last_seen": "2026-12-09"
+ },
+ "eu transaction log (eutl) installation-level compliance data": {
+  "name": "EU Transaction Log (EUTL) installation-level compliance data",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#4"
+  ],
+  "last_seen": "2026-12-09"
+ },
+ "korea environment corporation national waste generation and treatment statistics": {
+  "name": "Korea Environment Corporation national waste generation and treatment statistics",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#5"
+  ],
+  "last_seen": "2026-12-09"
+ },
+ "oecd municipal waste statistics": {
+  "name": "OECD Municipal Waste statistics",
+  "first_seen": "2026-12-09",
+  "items": [
+   "2026-12-09#5"
+  ],
+  "last_seen": "2026-12-09"
  }
 }
