@@ -223,9 +223,10 @@
   "first_seen": "2026-10-20",
   "items": [
    "2026-10-20#3",
-   "2026-11-02#1"
+   "2026-11-02#1",
+   "2026-12-10#1"
   ],
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-10"
  },
  "esma enforcement decisions database extracts": {
   "name": "ESMA enforcement decisions database extracts",
@@ -2263,5 +2264,61 @@
    "2026-12-09#5"
   ],
   "last_seen": "2026-12-09"
+ },
+ "ofgem connections queue analysis (december 2026)": {
+  "name": "Ofgem connections queue analysis (December 2026)",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#1"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "carb sb 253/sb 261 rulemaking docket and enforcement notices": {
+  "name": "CARB SB 253/SB 261 rulemaking docket and enforcement notices",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#2"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "the dwell daily container dwell data for la/long beach": {
+  "name": "The Dwell daily container dwell data for LA/Long Beach",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#3"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "surface transportation board railroad performance data": {
+  "name": "Surface Transportation Board railroad performance data",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#3"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "smart freight centre / zero-emission truck shipper-carrier alliance deployment disclosures": {
+  "name": "Smart Freight Centre / Zero-Emission Truck Shipper-Carrier Alliance deployment disclosures",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#4"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "eurostat comext trade in waste data": {
+  "name": "Eurostat Comext trade in waste data",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#5"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "eu waste shipment regulation notification statistics": {
+  "name": "EU Waste Shipment Regulation notification statistics",
+  "first_seen": "2026-12-10",
+  "items": [
+   "2026-12-10#5"
+  ],
+  "last_seen": "2026-12-10"
  }
 }

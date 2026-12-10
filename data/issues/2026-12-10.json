@@ -1,0 +1,378 @@
+{
+ "intro": "Today's issue covers a UK grid queue where announced data-center demand far outstrips what is being built, a likely further extension of California's climate-reporting reliefs, a rail-driven container backlog at the San Pedro Bay ports, hyperscalers paying for electric trucks they don't ship on, and an EU ban that keeps battery black mass inside the OECD. Several of these share one question: what happens when a scarce resource (grid capacity, rail slots, recycling feedstock, emissions claims) is allocated by rules rather than prices.",
+ "items": [
+  {
+   "candidate_id": 39,
+   "headline": "Ofgem data: 75.8 GW of UK data-center grid requests, but only 1.7 GW under construction",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+   "summary": "An Ofgem queue analysis, reported by DatacenterDynamics on December 10, 2026, counts 373 data-center projects requesting 75.8 GW of UK grid connections. Of that, 58.3 GW (77%) sits in the transmission queue and 17.5 GW in the distribution queue. Only 8 projects, totalling 1.7 GW, have started construction; 8.2 GW is scheduled to connect by 2030, and 65 GW has dates running out to 2042.",
+   "background": "Connection queues ration access to scarce network capacity. Applicants with very different readiness end up in the same queue. Transmission dates cluster in 2037, when 58 projects (34%) totalling 20.9 GW are due. 38 transmission requests of 500 MW or more make up about 29 GW, roughly half of transmission-queue data-center demand. Powered-land developers and independent landowners account for 51% of projects and about half of requested capacity. Colocation providers have the second-most projects (45) but only 9.6 GW. Demand is geographically concentrated: the East of England alone has almost 35 GW, and Scotland, the South East and Yorkshire and the Humber also hold large shares.",
+   "problem": "Requested capacity is about 45 times what is actually being built. That raises two questions: how much of the queue reflects real demand, and how much is optionality held by intermediaries who intend to resell 'powered land'. Network planners have to decide what to build for, and serious projects may be stuck behind speculative ones. The source does not say how many requests are duplicates or speculative, or what Ofgem plans to do about it.",
+   "where_why": "The friction sits at the grid-connection stage, between developers and the network operators. Holding a queue position is cheap relative to its option value. The intermediaries holding it (landowners and powered-land developers) are not the final users. Developers know far more about whether their own projects are real than the planners do. Long lead times, with dates out to 2042, increase the value of reserving early.",
+   "stakeholders": [
+    {
+     "name": "Ofgem and UK network operators",
+     "stake": "Avoid over- or under-building transmission and distribution capacity against an inflated demand signal"
+    },
+    {
+     "name": "Powered-land developers and landowners",
+     "stake": "Capture the value of grid-connected sites; risk losing queue positions under any reform"
+    },
+    {
+     "name": "Hyperscalers and colocation providers",
+     "stake": "Obtain firm connection dates for real projects without waiting behind speculative requests"
+    },
+    {
+     "name": "Other large loads and generators in the queue",
+     "stake": "Avoid being crowded out of the same constrained network capacity"
+    }
+   ],
+   "hints": [
+    "Treat a queue position as a real option. Who holds it (an intermediary landowner or the end user) should change how speculative the request is likely to be.",
+    "Compare the UK figures with US interconnection-queue attrition. What share of requested MW ever reaches construction, and does withdrawal vary with request size or applicant type?",
+    "The 2037 clustering of connection dates is a puzzle in itself. Ask what it says about how network build-out schedules shape the dates applicants are offered or accept."
+   ],
+   "data_leads": "Ofgem queue-analysis PDF (Dec 2026) and the NESO Transmission Entry Capacity register for UK project-level data; LBNL 'Queued Up' for US attrition benchmarks.",
+   "keywords": [
+    "interconnection queues",
+    "data center electricity demand",
+    "capacity investment under uncertainty",
+    "facility siting",
+    "interconnection policy"
+   ],
+   "dataset_candidates": [
+    "Ofgem connections queue analysis (December 2026)",
+    "NESO Transmission Entry Capacity (TEC) register"
+   ],
+   "datasets": [
+    "lbnl_queues"
+   ],
+   "related": [],
+   "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 17,
+   "headline": "California appears to extend climate-reporting reliefs into the 2027 SB 253 cycle",
+   "theme": "ESG & Disclosure",
+   "original_url": "",
+   "summary": "ESG Today reports that California has extended reliefs under its corporate climate reporting laws. We could not open that article. A December 2026 Ropes & Gray note says the California Air Resources Board (CARB) issued a new Enforcement Notice. In it, CARB says it will use enforcement discretion for the 2027 reporting cycle if companies make a good-faith effort to retain all data relevant to emissions reporting. We have not confirmed that these describe the same action, and the exact terms, date and scope are unverified.",
+   "background": "SB 253 requires large companies to disclose emissions; SB 261 covers climate-risk reports. CARB's first Enforcement Notice came on December 5, 2024, followed by September 1, 2026 guidance for the 2026 cycle. In June 2026, CARB proposed moving the first SB 253 deadline from August 10 to November 10, 2026. Scope 3 is not required for 2026, and CARB has proposed a limited, five-category Scope 3 requirement starting in 2027. One secondary source (a Watershed guide) says a November 9, 2026 Ninth Circuit ruling let Scope 1 and 2 enforcement proceed but blocked Scope 3 and SB 261 enforcement. This is unverified.",
+   "problem": "Firms must invest in emissions-measurement systems while deadlines, scope and enforcement keep shifting through agency notices and litigation. Repeated reliefs lower near-term compliance costs. They may also weaken incentives to build data infrastructure, and they leave investors and supply-chain partners unsure when comparable data will arrive.",
+   "where_why": "The friction lies between the regulator and reporting firms. Regulatory uncertainty from staged rulemaking and court challenges meets costly, partly irreversible investments in carbon accounting. The data-retention condition in the reported notice shifts the requirement from reporting to record-keeping. Scope 3 depends on supplier data that reporting firms do not control.",
+   "stakeholders": [
+    {
+     "name": "CARB",
+     "stake": "Implement SB 253/261 credibly while surviving litigation and avoiding unworkable deadlines"
+    },
+    {
+     "name": "Covered companies",
+     "stake": "Minimize compliance cost and legal exposure under shifting requirements"
+    },
+    {
+     "name": "Suppliers of covered firms",
+     "stake": "Face downstream data requests if Scope 3 categories are phased in"
+    },
+    {
+     "name": "Investors and assurance/software providers",
+     "stake": "Want timely, comparable emissions data; their demand depends on deadlines"
+    }
+   ],
+   "hints": [
+    "Repeated delays are a sequence of shocks. Look at whether firms' voluntary disclosure (e.g., CDP responses) speeds up or stalls around each relief announcement.",
+    "Model the firm's choice to invest in measurement now versus wait as an investment-under-uncertainty problem with a regulatory hazard rate.",
+    "Splitting Scope 1/2 from Scope 3 (in rules and possibly in courts) allows within-firm comparisons across emission scopes."
+   ],
+   "data_leads": "CARB SB 253/261 docket and enforcement notices; CDP climate responses and SEC EDGAR 10-K climate language for California-exposed firms.",
+   "keywords": [
+    "mandatory climate reporting",
+    "regulatory uncertainty",
+    "regulatory enforcement",
+    "scope 3 disclosure",
+    "voluntary disclosure"
+   ],
+   "dataset_candidates": [
+    "CARB SB 253/SB 261 rulemaking docket and enforcement notices"
+   ],
+   "datasets": [
+    "cdp",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Climate Regulation and Emissions Abatement: Theory and Evidence from Firms’ Disclosures",
+     "journal": "Management Science",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/mnsc.2021.00482",
+     "cites": 133,
+     "why": "Uses CDP responses to measure firms' beliefs about climate regulation and their abatement plans, a template for tracking how reporting reliefs change firm expectations."
+    },
+    {
+     "title": "Market Reaction to Mandatory Nonfinancial Disclosure",
+     "journal": "Management Science",
+     "year": 2018,
+     "url": "https://doi.org/10.1287/mnsc.2018.3099",
+     "cites": 834,
+     "why": "An event study of market reaction to a mandatory nonfinancial disclosure law, directly adaptable to California's sequence of relief announcements."
+    }
+   ],
+   "url": "https://www.esgtoday.com/california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 71,
+   "headline": "Port of Los Angeles: 29.7% of import containers have dwelled 9+ days as on-dock rail backlog grows",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+   "summary": "As of December 4, 2026, 13,294 of 44,686 import boxes at the Port of Los Angeles (29.7%) had been on terminal for 9+ days. That is the highest reading since the analyst 'The Dwell' began daily data on July 20, 2026 (range 9.0%–29.7%, median 16.2%). At LA on-dock rail, 42.3% of 18,199 rail-bound boxes had waited 9+ days, and 5,921 of those 7,695 were headed to BNSF. Long Beach's on-dock rail backlog rose 9.2% to 27,282 boxes by December 8.",
+   "background": "The metric counts the age of containers currently sitting on terminal. It is not average dwell time or vessel waiting time, and terminals sometimes hold boxes on purpose for planning. The pressure is landside, not at sea. US-wide ships waiting for a berth were 6 the prior week, 57% below the five-year median of 14, before rising to 12 in the week of December 7. At Long Beach, BNSF-bound 9+ day boxes fell 15.1% week over week (7,120 to 6,044). Union Pacific-bound ones rose 37.1% (1,851 to 2,537), and total UP-bound boxes rose 11.5% to 5,398.",
+   "problem": "Rail-bound imports are stalling on terminal even though ships are not queuing. Congestion has moved inland. Terminal yard space gets tied up, and inland shippers see longer and more variable lead times. The backlog also shifts between the two railroads week to week. FreightWaves reports no explanation from the railroads or the port.",
+   "where_why": "The bottleneck is the port-to-rail handoff, where on-dock rail capacity, railcar and train supply, and carrier-specific allocation interact. Coordination between terminals and two railroads is limited. The two carriers diverge sharply in the same week, which points to carrier-level capacity or scheduling frictions rather than a port-wide demand surge.",
+   "stakeholders": [
+    {
+     "name": "BNSF and Union Pacific",
+     "stake": "Allocate train capacity across ports and lanes; risk shipper defection to truck transload"
+    },
+    {
+     "name": "LA/Long Beach terminal operators",
+     "stake": "Yard density and productivity fall as aged boxes accumulate"
+    },
+    {
+     "name": "Importers and inland shippers",
+     "stake": "Longer, less predictable lead times force bigger safety stocks or a costlier mode"
+    },
+    {
+     "name": "Port authorities",
+     "stake": "Competitiveness against other gateways if landside delays persist"
+    }
+   ],
+   "hints": [
+    "Use queueing and tandem-network thinking: when the downstream server (rail) is slow, the upstream buffer (terminal yard) absorbs the shock. Ask what that implies for which performance metric to watch.",
+    "The BNSF vs. UP divergence at the same terminals is a within-port comparison worth exploiting.",
+    "Ask whether shippers shift to transload or truck, or reroute to other gateways, when the share of rail-bound boxes at 9+ days crosses some threshold."
+   ],
+   "data_leads": "The Dwell's daily terminal container-age data (from July 20, 2026); NOAA AIS for vessel arrivals; port monthly TEU and on-dock rail statistics; STB railroad service metrics.",
+   "keywords": [
+    "port congestion",
+    "dwell time",
+    "intermodal rail",
+    "inventory management",
+    "cascading disruptions"
+   ],
+   "dataset_candidates": [
+    "The Dwell daily container dwell data for LA/Long Beach",
+    "Surface Transportation Board railroad performance data"
+   ],
+   "datasets": [
+    "noaa_ais"
+   ],
+   "related": [
+    {
+     "title": "Estimating the Operational Impact of Container Inspections at International Ports",
+     "journal": "Management Science",
+     "year": 2010,
+     "url": "https://doi.org/10.1287/mnsc.1100.1252",
+     "cites": 64,
+     "why": "Simulates terminal congestion from container-handling policies using detailed container-movement data, a methodological guide for modeling how yard dwell builds up."
+    },
+    {
+     "title": "Introducing synchromodality: One missing link between transportation and supply chain management",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1111/jscm.12269",
+     "cites": 69,
+     "why": "Develops synchromodality, the flexible real-time switching across transport modes, which is the response shippers would need when on-dock rail backs up."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 09"
+  },
+  {
+   "candidate_id": 24,
+   "headline": "Google, Meta and Microsoft fund electric-truck routes they don't ship on via book-and-claim certificates",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://trellis.net/article/google-meta-microsoft-deploy-zero-emissions-trucks/",
+   "summary": "Trellis reports (December 10, 2026) that Google, Meta and Microsoft are buying a new type of environmental attribute certificate (EAC) that funds electric trucks hauling freight such as data-center hardware and building materials. The buyers claim part of the emissions cuts even when their own freight is not on those trucks. Deals include a Meta–Nevoya deal for 25 Class 8 battery-electric trucks between San Bernardino and Phoenix (4 million miles a year, from 2027). A Texas deployment of 63 trucks between Houston and Dallas, with Meta and Google taking part, is estimated at 11 million miles a year and about 92,000 tCO2e reduced. A Microsoft–PepsiCo deal through the Zero-Emission Truck Shipper-Carrier Alliance will put 2,500 Tesla-led electric trucks on the road.",
+   "background": "Heavy-truck electrification is held back by the capital cost of trucks and charging. Carriers struggle to finance either without secure revenue. The certificates follow a method from the Center for Green Market Activation. Meta's head of net-zero strategy, Devon Lake, sits on that group's board. Nevoya says the multiyear contracts helped it finance trucks and charging. Meta also has a six-year, 10-truck deployment with NFI in Chesapeake, Virginia. Trellis says the 2,500 trucks would nearly double the US electric-truck fleet.",
+   "problem": "Book-and-claim separates the physical freight flow from the emissions claim. That can finance assets that would not otherwise be bought. It also raises open questions: are the reductions additional, how are they split among buyers, and how do they fit with Scope 3 reporting. Prices, each buyer's share of the claimed reductions, and delivery schedules are undisclosed. Standard-setters connected to the buyers create potential governance concerns.",
+   "where_why": "The problem sits in the contracting layer between corporate buyers, carriers and certificate registries. Carriers face a financing gap, and offtake-style contracts solve it. Claimed abatement is hard for outsiders to verify, and the buyers help shape the accounting method, which creates incentives for generous crediting.",
+   "stakeholders": [
+    {
+     "name": "Hyperscalers (Google, Meta, Microsoft)",
+     "stake": "Credible Scope 3 reductions from hard-to-abate freight at manageable cost"
+    },
+    {
+     "name": "Electric-truck carriers (Nevoya, NFI)",
+     "stake": "Long-term revenue that unlocks financing for trucks and charging"
+    },
+    {
+     "name": "Certificate standard-setters (Center for Green Market Activation, Smart Freight Center)",
+     "stake": "Build a market and keep the methodology credible"
+    },
+    {
+     "name": "Truck OEMs such as Tesla",
+     "stake": "Volume commitments for Class 8 electric trucks"
+    },
+    {
+     "name": "Investors and regulators reviewing climate claims",
+     "stake": "Avoid double counting and greenwashing in Scope 3 reporting"
+    }
+   ],
+   "hints": [
+    "The structure parallels corporate virtual PPAs, where the buyer finances the asset and the attribute is decoupled from physical delivery. Think about where the analogy breaks for mobile assets.",
+    "Ask how additionality could be measured when the contract itself is what enables financing.",
+    "Splitting one route's reductions among several buyers is a cost- and claim-allocation problem."
+   ],
+   "data_leads": "CDP supply-chain and Scope 3 responses and SEC EDGAR sustainability disclosures for the buyers; FMCSA carrier registrations and state truck-registration data to track electric-truck fleet growth.",
+   "keywords": [
+    "market-based emissions accounting",
+    "scope 3 disclosure",
+    "fleet turnover",
+    "long-term supply contracts",
+    "greenwashing"
+   ],
+   "dataset_candidates": [
+    "Smart Freight Centre / Zero-Emission Truck Shipper-Carrier Alliance deployment disclosures"
+   ],
+   "datasets": [
+    "cdp",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Accelerating vehicle fleet turnover to achieve sustainable mobility goals",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1173",
+     "cites": 76,
+     "why": "Studies how to accelerate vehicle fleet turnover for climate goals, the mechanism these certificate contracts try to finance for heavy trucks."
+    }
+   ],
+   "url": "https://trellis.net/article/google-meta-microsoft-deploy-zero-emissions-trucks/",
+   "follows": [],
+   "source": "Trellis",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 192,
+   "headline": "EU bans exports of battery black mass to non-OECD countries from December 9, 2026",
+   "theme": "Circular Economy",
+   "original_url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
+   "summary": "From December 9, 2026, the EU bans exports of battery black mass (the powder from battery recycling that contains valuable materials) to non-OECD countries. The ban follows Commission Decision (EU) 2025/934 of March 5, 2025, which reclassified black mass and lithium-, nickel- and zinc-based waste batteries as hazardous. Exports to OECD countries still need prior written notice and consent.",
+   "background": "Under the Basel Convention and the EU Waste Shipment Regulation, hazardous waste cannot be exported to non-OECD countries. The Commission cites a Transport & Environment study finding that at least 60% of Europe's black mass leaves the EU, worth about €150 million a year. The stated goals are to keep critical raw materials in the EU, scale up European recycling, reduce external dependence and support the Battery Regulation.",
+   "problem": "The ban redirects a feedstock that was mostly exported. EU refiners now need enough capacity, and good enough economics, to absorb it. Otherwise material may pile up, move to OECD destinations under the consent procedure, or leave through informal channels. The sources describe no enforcement details and no industry or trading-partner reaction.",
+   "where_why": "The shock lands in reverse logistics, between collection and mechanical pre-processing (which produce black mass) and hydrometallurgical refining (which recovers metals). If EU refining capacity has been short compared with refiners abroad, the reclassification turns a trade-cost issue into a hard sourcing restriction. Classifying the material as hazardous also adds paperwork and handling costs.",
+   "stakeholders": [
+    {
+     "name": "European Commission",
+     "stake": "Retain critical raw materials and grow EU recycling capacity"
+    },
+    {
+     "name": "EU battery collectors and pre-processors",
+     "stake": "Lose export outlets; depend on domestic refining prices and capacity"
+    },
+    {
+     "name": "EU hydrometallurgical refiners",
+     "stake": "Gain secured feedstock; must scale capacity"
+    },
+    {
+     "name": "Non-OECD refiners and traders",
+     "stake": "Lose a European feedstock source of at least 60% of EU black mass"
+    }
+   ],
+   "hints": [
+    "Watch for trade diversion: whether black-mass flows shift toward OECD destinations right after the hazardous reclassification.",
+    "Model the effect of a sourcing restriction on a two-stage recycling chain where the downstream stage has limited capacity. Ask who captures the rent.",
+    "Compare with earlier waste-export restrictions, such as plastic waste, for how compliance and illegal shipments responded."
+   ],
+   "data_leads": "Eurostat Comext and UN Comtrade trade flows for waste batteries and black-mass-related HS codes; EU waste shipment notification statistics; Benchmark/BNEF recycling capacity (commercial) with USGS summaries as a public alternative.",
+   "keywords": [
+    "battery recycling",
+    "reverse logistics",
+    "sourcing restrictions",
+    "trade diversion",
+    "raw material security"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext trade in waste data",
+    "EU Waste Shipment Regulation notification statistics"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "usgs_minerals"
+   ],
+   "related": [
+    {
+     "title": "Treat, Dump, or Export? How Domestic and International Waste Management Policies Shape Waste Chain Outcomes",
+     "journal": "Management Science",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/mnsc.2021.02061",
+     "cites": 17,
+     "why": "Models how domestic and international waste policies shape whether waste is treated, dumped or exported in decentralized chains, which bears directly on the black-mass export ban."
+    },
+    {
+     "title": "LOOKING FORWARD, PUSHING BACK AND PEERING SIDEWAYS: ANALYZING THE SUSTAINABILITY OF INDUSTRIAL SYMBIOSIS",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2009,
+     "url": "https://doi.org/10.1111/j.1745-493x.2009.03174.x",
+     "cites": 192,
+     "why": "Compares industrial symbiosis with supply chains for recovering by-products, useful for thinking about building an intra-EU loop for black mass."
+    }
+   ],
+   "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
+   "follows": [],
+   "source": "EU Today",
+   "date": "Dec 10"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 8,
+   "takeaway": "The paper asks whether retailers should use 'Airbnb of Warehousing' platforms, which rent spare capacity in independent warehouses near customers, to enter on-demand fulfillment markets without heavy upfront investment. It proposes a hybrid inventory strategy that combines centralized inventory with this flexible, on-demand warehouse capacity.",
+   "connection": "Like the LA rail backlog, this is about buffering lead-time risk with flexible capacity. Shippers stuck behind on-dock rail delays face the same choice between owning buffers and renting nearby capacity on demand.",
+   "title": "Expanding into On-Demand Markets with “Airbnb of Warehousing”",
+   "journal": "M&SOM",
+   "url": "https://doi.org/10.1287/msom.2023.0613"
+  }
+ ],
+ "thread_to_pull": "The UK grid queue and the LA on-dock rail backlog are both cases where scarce capacity is rationed by queue position rather than by price, and where a headline queue figure can mislead (speculative MW in one, intentionally held boxes in the other). The EU black-mass ban and the hyperscaler truck certificates both attach rules to a flow, of material or of claims, to steer where value and investment end up. Comparing how 'reservation without commitment' is priced or policed across grids, rail and recycling feedstock could be a productive lens.",
+ "also": [
+  {
+   "title": "How China’s tightened robot restrictions impact US manufacturing",
+   "url": "https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/",
+   "source": "Manufacturing Dive",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "US Backs USD 700 Mn Copper And Cobalt Refinery In DRC As Washington Seeks To Challenge China’s Mineral",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGFrNVVsTDd4aEg1V05tZUREYUM2TVExUlBfT0NweGYzV3J3MzdRZ3ZYclFuU2ZkM2NBUVBCbmgzSXpZRGNIT014SnJmcmZlYzlXdU14bFVGSnFrcDIzbVQwZXJuWmRyNFJ5VWp5R2VuSExyYnhnMS1lam96RmxGc25RMXE5czR0dUNGU3N3VkNlVGxxQ2tiX3p1eXVaWWY3LTZyNGNmeWU1SzlEV294dEdJOFlDMklfYkd1T29KWXRNdnlVNnpkcXI4Z3FLb1JXenZwZtIB3AFBVV95cUxQU241d3ZfLVdORF9VbC1iWkVJWU55dFFlaER5cmdDMFF0RE5NWXpNclJMbXAtSzBHc1hzQ1dkbG1aa2dBbWJkb09hQzEyLUQ3SHNJX0VabUVHdHAwQm9oTGlvX293YnBwd3lBbFQzaC0xcTFmYlptSGI2WERpVlJja09KTm80SkdJRmo4QmhMc0hZOG1ibUdLam1LNDY1RjNHTHMxTjF3RmlCZF9SYTM2dkVoUmxiUXVSTE1sVUNuRHJRd2dPb2Jmd2t4Z01oU3M4QXFVSV9WYV9aTzYz?oc=5",
+   "source": "Trendsnafrica",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "French sugar beet crop collapse triggers emergency support and raises global sugar supply risks",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc29KemdUMzl4aEdfQkpKVzhsSHJzYlduLVRsSElUSE5GVkpKS1FuSUxhQ3FWd3hPdmJJUWFjVm5PVU9Vd2RrUGhmQXVBZkRMT1NvMTZnZWJlUnc0bW8xX1BWdjdTYlc4bXZob3B1SzhkU0pUa05oMjUxcThRLWFGSDlwVTZlYnk5VDFFSzV1VXloa1dPN1JmMHNUbmtwV0dTdHFEN2dvZDFKQzdSMHRzV2gyb2ZlYmwyajF3ZklyajhodDluZElTbUJxMFpUdw?oc=5",
+   "source": "CMB News",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
+   "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Data Center Coalition adds community conditions for membership",
+   "url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+   "source": "DatacenterDynamics",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}
