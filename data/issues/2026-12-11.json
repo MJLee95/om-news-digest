@@ -1,0 +1,362 @@
+{
+ "intro": "Today's issue opens with ERCOT screening 11 GW of data-center load out of its first large-load batch study, and OpenAI's first per-query energy and water disclosure (handle its figures carefully). It also covers the EEOC ending 60 years of mandatory workforce demographic reporting, Komatsu moving component remanufacturing from Indonesia to Kentucky, and Maersk reflagging ships to the US registry ahead of a port-fee deadline.",
+ "items": [
+  {
+   "candidate_id": 151,
+   "headline": "ERCOT disqualifies 18 large-load projects (11.2 GW) from its first batch interconnection study after a readiness audit",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/",
+   "summary": "On Dec. 10, 2026, ERCOT filed an audit report with the PUCT that disqualifies 18 data-center and similar projects, totaling 11,237 MW, from Batch Zero, its first batch study for connecting large loads. 344 loads totaling about 180 GW keep their place, roughly double Texas's record peak demand of about 91 GW; that figure includes 110 already-energized loads that were exempt from review. Disqualified loads can reapply in a future batch. The PUCT takes up the findings Dec. 17, and the study starts in January 2027.",
+   "background": "In June 2026 ERCOT was tracking about 474 GW of large-load requests, about 90% of them data centers and crypto miners. On Aug. 3, 2026, Gov. Abbott directed the PUCT and ERCOT to verify every data center in the connection process. The same day ERCOT paused Batch Zero and stopped energizing new data-center and crypto sites of 75 MW or more. On Sept. 3 it conditionally admitted 362 loads totaling 194.3 GW. In the audit, 12 of 69 base-load projects failed (7,589 MW) and 6 of 146 studied-load projects failed (3,648 MW); four more asked to cancel or withdraw.",
+   "problem": "The grid operator must ration scarce study and interconnection capacity among speculative and real load requests, and it is screening on proof of readiness rather than engineering criteria. The tests are: reliance on an affiliate or third party, site control, long-lead equipment (18 months or more) ordered and due before energization, and financial security posted. The trade-off: screens that are too strict may delay real projects; screens that are too loose clog the queue with phantom load and distort planning. Even after screening, the remaining queue is about twice peak demand.",
+   "where_why": "The friction sits at the queue entry and study stage of load interconnection. Developers know their own commitment and financing; the operator cannot observe it (information asymmetry). Developers are also tempted to file speculative or duplicate requests across sites to keep options open. Readiness screens and financial security act as costly signals to separate committed developers from speculative ones. Political pressure (the governor's directive) and the waiver of dispute resolution add regulatory uncertainty. One caveat: ERCOT's separate impact report relies on developers' own answers, which ERCOT did not independently verify.",
+   "stakeholders": [
+    {
+     "name": "ERCOT",
+     "stake": "Wants a credible, studyable queue and reliable load forecasts without stranding transmission investment."
+    },
+    {
+     "name": "Data-center and crypto developers",
+     "stake": "Disqualified projects lose queue position and time; surviving ones gain a scarcer slot."
+    },
+    {
+     "name": "PUCT and Texas state government",
+     "stake": "Balance economic development against grid reliability and political accountability."
+    },
+    {
+     "name": "Existing ratepayers",
+     "stake": "Exposed to reliability risk and to costs of grid build-out for load that may never materialize."
+    }
+   ],
+   "hints": [
+    "Use a screening or signaling lens: financial security and equipment-order proofs work as costly signals. Compare with generator interconnection queue reforms (such as cluster studies) and the attrition that followed them.",
+    "Puzzle: why did base-load projects fail at a much higher rate (12 of 69) than studied-load projects (6 of 146)? Think about selection into each category.",
+    "When the 18 projects are eventually identified, ask whether disqualified developers re-site to other grids or reapply in Texas. Data-center siting may respond to queue rationing."
+   ],
+   "data_leads": "ERCOT large-load interconnection status reports and Batch Zero audit filings; PUCT dockets; LBNL Queued Up data for a generator-queue attrition comparison; EIA-930 for ERCOT demand.",
+   "keywords": [
+    "interconnection queues",
+    "data center electricity demand",
+    "load forecasting",
+    "collateral requirements",
+    "interconnection policy"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [
+    {
+     "title": "Provisioning of Large-Scale Systems: The Interplay Between Network Effects and Strategic Behavior in the User Base",
+     "journal": "Management Science",
+     "year": 2015,
+     "url": "https://doi.org/10.1287/mnsc.2015.2210",
+     "cites": 27,
+     "why": "Models capacity provisioning when strategic users impose congestion, a useful analog for how a grid operator rations capacity among strategic large-load applicants."
+    }
+   ],
+   "url": "https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/",
+   "follows": [
+    {
+     "id": "2026-11-27#3",
+     "label": "Nov 27 · Texas resumes approvals for 1,800+ stalled large-load projects, mostly data cent"
+    }
+   ],
+   "source": "Energy News Beat",
+   "date": "Dec 11"
+  },
+  {
+   "candidate_id": 53,
+   "headline": "OpenAI discloses per-query electricity, water and emissions for ChatGPT: 2.9 Wh and about 1 mL of on-site water on average",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+   "summary": "In December 2026 OpenAI published a study and technical report on ChatGPT and Codex queries, based on real requests from July 2026. Per query:\n- Electricity: median 0.33 Wh, average 2.9 Wh.\n- On-site data-center water: median 0.002 mL, average 0.97 mL.\n- Water used to generate the electricity (US sites only): median 0.91 mL, average 11 mL.\n- Emissions (US sites only): median 0.15 g CO2e, average 1.5 g.\n\nDCD's headline pairs the 0.91 mL power-plant median with the 2.9 Wh average, which mixes two different measures. From March to July, average electricity per query fell 27% and average on-site water fell 49%.",
+   "background": "Few AI firms disclose operational footprint metrics, so outside estimates of AI energy and water use have relied on assumptions. The mean is far above the median: a small share of long, demanding jobs, such as heavy Codex tasks, uses far more power. That skewed distribution makes 'per query' figures highly sensitive to which statistic is reported. OpenAI reports 1.2 billion weekly users but has not disclosed total query volume.",
+   "problem": "The disclosure is self-reported, unverified and narrow in scope:\n- It covers just over a quarter of inference capacity, for one month.\n- Training, API traffic, construction and chip manufacturing are excluded. Pretraining for one recent flagship model alone works out to about 2.43 Wh per query so far.\n- Emissions use the local grid and ignore clean-energy purchases; counting renewables at Google sites would cut them by 89%.\n- Without total query volume, total consumption cannot be calculated.\n\nThe choice of median versus mean, and of location-based versus market-based accounting, can shift the reported footprint by an order of magnitude.",
+   "where_why": "The problem arises in voluntary environmental disclosure for AI services. The firm chooses metrics, boundaries and statistics, and has incentives to present favorable numbers (for example, medians and comparisons such as '250,000 queries per water bottle'). Because OpenAI rents its compute, it does not observe effects on the communities hosting the data centers. Data-center operators hold the facility data, so information is split across the supply chain.",
+   "stakeholders": [
+    {
+     "name": "OpenAI",
+     "stake": "Wants to shape the public narrative on AI's footprint and preempt regulation."
+    },
+    {
+     "name": "Cloud and data-center hosts (e.g., Google sites)",
+     "stake": "Their grid mix and cooling choices determine much of the reported footprint."
+    },
+    {
+     "name": "Host communities and utilities",
+     "stake": "Need site-level water and power data that per-query averages do not provide."
+    },
+    {
+     "name": "Regulators, researchers and investors",
+     "stake": "Need comparable, verifiable metrics to model AI demand and assess claims."
+    }
+   ],
+   "hints": [
+    "Use a disclosure-strategy lens: which statistic (median vs. mean) and which accounting boundary does a firm choose when it discloses voluntarily, and why?",
+    "The heavy-tailed workload distribution matters for capacity planning. Think about how mix shifts (more agentic or Codex tasks) would move aggregate demand even as per-query efficiency improves.",
+    "Combine the per-query figures with grid marginal emissions data to test how sensitive the footprint is to where and when queries are served."
+   ],
+   "data_leads": "OpenAI technical report; EPA eGRID and EIA-930 for regional grid emissions intensity; EIA-861 for utility sales in data-center regions.",
+   "keywords": [
+    "data center electricity demand",
+    "voluntary disclosure",
+    "market-based emissions accounting",
+    "marginal emissions",
+    "load forecasting"
+   ],
+   "dataset_candidates": [
+    "OpenAI per-query energy and water technical report (Dec 2026)"
+   ],
+   "datasets": [
+    "epa_egrid",
+    "eia930"
+   ],
+   "related": [
+    {
+     "title": "How Sustainable Is Big Data?",
+     "journal": "Production and Operations Management",
+     "year": 2018,
+     "url": "https://doi.org/10.1111/poms.12837",
+     "cites": 166,
+     "why": "An essay on the environmental costs and benefits of big-data computing, which frames why per-query AI footprint metrics matter for sustainable operations."
+    },
+    {
+     "title": "How do suppliers respond to institutional complexity? Examining voluntary public environmental disclosure in a global manufacturing supply network",
+     "journal": "Journal of Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1002/joom.1293",
+     "cites": 79,
+     "why": "Studies voluntary environmental disclosure choices under institutional pressure, relevant to why and how OpenAI chose its metrics."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 10,
+   "headline": "EEOC votes 2-1 to end EEO-1 workforce demographic reporting, a requirement since 1966",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgdive.com/news/eeoc-votes-to-end-annual-demographic-reporting-from-employers-eeo1/876971/",
+   "summary": "On Dec. 8, 2026, the EEOC voted 2-1 to approve a final rule ending EEO-1 and the related EEO-2 through EEO-6 annual demographic reports. Chair Andrea Lucas and Brittany Panuccio voted for it; Kalpana Kotagal voted against. EEO-1 has been required since 1966 for private employers with 100 or more employees and federal contractors with 50 or more. The final rule text had not been published at press time, so the effective date and exact scope are unconfirmed.",
+   "background": "Lucas called the reports unconstitutional and 'not reasonable, necessary or appropriate for Title VII enforcement.' She said the EEOC can still obtain records and use statistical evidence. July's proposal also sought to drop recordkeeping and reporting requirements under the ADA, GINA and PWFA; whether the final rule does so is unconfirmed. HR Dive places the move within the administration's broader push against disparate-impact liability. State reporting requirements still apply; HR Dive names California, Colorado and Massachusetts.",
+   "problem": "Removing a mandatory, standardized federal social disclosure leaves workforce diversity data to voluntary reporting and a patchwork of state rules. The open question is whether firms keep measuring and publishing, stop quietly, or disclose selectively. Comparability for investors and enforcement agencies may degrade. Reactions differ: Kotagal says the rule will 'kneecap' worker protection; SHRM backed ending the reports only if a 'better, more useful framework' replaced them; the Interfaith Center on Corporate Responsibility called the data 'vital.'",
+   "where_why": "The friction is at the regulatory-mandate layer of social disclosure. A uniform federal requirement goes away while investor and state demands remain, creating federal-state fragmentation and regulatory uncertainty (a future administration could reverse the rule). Firms face a trade-off between disclosure costs, litigation exposure and stakeholder expectations. Because firms that disclosed only because of the mandate can now opt out, selection into voluntary disclosure becomes observable.",
+   "stakeholders": [
+    {
+     "name": "EEOC leadership",
+     "stake": "Wants to cut reporting burdens and move away from disparate-impact enforcement."
+    },
+    {
+     "name": "Employers and federal contractors",
+     "stake": "Lower compliance costs, but face state requirements and investor pressure."
+    },
+    {
+     "name": "Workers and civil-rights advocates",
+     "stake": "Lose systemic data used to detect discrimination."
+    },
+    {
+     "name": "ESG investors and rating agencies",
+     "stake": "Lose a standardized, comparable workforce diversity metric."
+    },
+    {
+     "name": "States (CA, CO, MA)",
+     "stake": "Their own reporting regimes gain relative importance."
+    }
+   ],
+   "hints": [
+    "This is a mandatory-to-voluntary disclosure shock. Compare firms that previously published their EEO-1 voluntarily with those that did not, and track whether disclosure persists.",
+    "Firms in states with their own reporting mandates provide a within-firm or cross-state contrast.",
+    "Think about what happens to ESG rating disagreement on social metrics when a standardized input disappears."
+   ],
+   "data_leads": "Corporate sustainability reports and 10-K human-capital disclosures (SEC EDGAR); the Federal Register for the final rule text; MSCI or LSEG ESG social scores; California pay data reports.",
+   "keywords": [
+    "voluntary disclosure",
+    "regulatory uncertainty",
+    "federal-state jurisdiction",
+    "esg rating disagreement",
+    "regulatory enforcement"
+   ],
+   "dataset_candidates": [
+    "California Civil Rights Department pay data reports"
+   ],
+   "datasets": [
+    "sec_edgar",
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Misreporting of Mandatory ESG Disclosures: Evidence from Gender Pay Gap Information",
+     "journal": "Management Science",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/mnsc.2024.05125",
+     "cites": 49,
+     "why": "Shows misreporting in mandatory UK gender pay gap disclosures, a direct comparison for how social-disclosure quality depends on the mandate."
+    },
+    {
+     "title": "Market Reaction to Mandatory Nonfinancial Disclosure",
+     "journal": "Management Science",
+     "year": 2018,
+     "url": "https://doi.org/10.1287/mnsc.2018.3099",
+     "cites": 822,
+     "why": "Estimates the market reaction to mandated nonfinancial disclosure in the EU; the EEOC rule is a reverse shock."
+    }
+   ],
+   "url": "https://www.esgdive.com/news/eeoc-votes-to-end-annual-demographic-reporting-from-employers-eeo1/876971/",
+   "follows": [],
+   "source": "ESG Dive",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 125,
+   "headline": "Komatsu plans to move its North American component remanufacturing from Indonesia to Lexington, Kentucky",
+   "theme": "Circular Economy",
+   "original_url": "https://smileypete.com/komatsu-shifting-remanufacturing-to-lexington-from-indonesia/",
+   "summary": "Komatsu North America is acquiring (or has acquired) a 25-acre parcel in Lexington's Providence Business Park for a future facility that restores used construction and mining equipment components to like-new condition. It expects to create 96 new full-time jobs over 10 years. The move builds on Komatsu's February 2026 purchase of SRC of Lexington, now Komatsu Lexington Remanufacturing Operation.",
+   "background": "The company frames the shift as bringing operations closer to North American customers. Remanufacturing is a reverse supply chain: used cores must be collected from customers, shipped to a facility, restored, and returned to the market.\n\nNot reported, or unclear:\n- The investment amount, construction timeline and opening date.\n- How much of the Indonesian operation is moving.\n- Whether the land is already bought: Smiley Pete says acquired, while WKYT and the governor's release say Komatsu is planning to acquire it.",
+   "problem": "Where to locate remanufacturing capacity: offshore, low-cost Indonesia versus near North American customers. The trade-off pits labor and processing costs against the cost of shipping heavy used cores both ways, lead times for rebuilt components, and exposure to cross-border trade frictions. The move also deepens vertical integration, since Komatsu bought an independent remanufacturer.",
+   "where_why": "The decision sits at the reverse-logistics and facility-siting node of a closed-loop supply chain. Core returns are uncertain in timing and condition, and heavy components are expensive to move. Proximity therefore matters more for remanufacturing than for forward production. State incentives and trade policy may also shift relative costs; a secondary source mentions up to $2.15 million in state tax incentives, which is unverified.",
+   "stakeholders": [
+    {
+     "name": "Komatsu North America",
+     "stake": "Wants faster turnaround and closer customer service in its remanufacturing business."
+    },
+    {
+     "name": "Indonesian remanufacturing operation and workers",
+     "stake": "May lose volume and jobs."
+    },
+    {
+     "name": "Kentucky and Lexington governments",
+     "stake": "Gain 96 jobs and investment, possibly at the cost of incentives."
+    },
+    {
+     "name": "Construction and mining equipment customers",
+     "stake": "Shorter lead times on rebuilt components."
+    }
+   ],
+   "hints": [
+    "Remanufacturing siting differs from forward-production siting because core collection is a two-way flow. Closed-loop facility location models fit here.",
+    "Compare with Caterpillar's reman network and other OEMs: is reverse-chain reshoring more common than forward reshoring?",
+    "The SRC acquisition raises a make-vs-buy question in remanufacturing: why do OEMs absorb independent remanufacturers?"
+   ],
+   "data_leads": "Panjiva bill-of-lading data (public alternative: Census USA Trade Online) on component flows from Indonesia; Kentucky Economic Development Finance Authority incentive approvals; Komatsu annual reports.",
+   "keywords": [
+    "reshoring",
+    "closed-loop supply chain",
+    "reverse logistics",
+    "facility siting",
+    "vertical integration"
+   ],
+   "dataset_candidates": [
+    "Kentucky Economic Development Finance Authority incentive approvals"
+   ],
+   "datasets": [
+    "panjiva",
+    "census_trade"
+   ],
+   "related": [
+    {
+     "title": "The Role of Industry Studies and Public Policies in Production and Operations Management",
+     "journal": "Production and Operations Management",
+     "year": 2016,
+     "url": "https://doi.org/10.1111/poms.12640",
+     "cites": 90,
+     "why": "Reviews industry-studies and public-policy research in OM, a framing for incentive-driven siting of remanufacturing capacity."
+    }
+   ],
+   "url": "https://smileypete.com/komatsu-shifting-remanufacturing-to-lexington-from-indonesia/",
+   "follows": [],
+   "source": "Smiley Pete Publishing",
+   "date": "Dec 10"
+  },
+  {
+   "candidate_id": 76,
+   "headline": "Maersk moves five ships on an India and Middle East to US service to the US flag ahead of the Jan. 9 end of the port-fee pause",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
+   "summary": "Maersk says the first five ships on its MECL service have moved to the US registry and been renamed after US lakes. The service links Jebel Ali, Indian ports and Salalah with Newark, Charleston, Savannah and Houston. Two more renamings are pending.\n\n| Old name | New name | Previous flag | Built | TEU |\n|---|---|---|---|---|\n| Maersk San Vicente | Maersk Seneca | Singapore | South Korea | 9,034 |\n| Maersk San Clemente | Maersk Superior | Singapore | South Korea | 9,034 |\n| Tauranga Maersk | Maersk Mead | Denmark | China | 9,000 |\n| Tacoma Maersk | Maersk Huron | Denmark | China | 9,000 |\n| Tangier Maersk | Maersk Champlain | Denmark | China | 9,000 |\n\nBefore this, the US fee scheme had added only one ship (a CMA CGM vessel) to the US registry, according to Maritime Administration data.",
+   "background": "The US imposed port charges on China-linked ships after a probe found China used unfair advantages to dominate shipping. Earlier this year the charges reached millions of dollars on some large ships, and some carriers diverted services to Mexico and Canada. In November, the USTR extended the pause on the charges through Jan. 9 during US-China trade-truce talks. China has suspended its retaliatory port fees on US-linked vessels through Jan. 10. Maersk says the service itself is unchanged.",
+   "problem": "Carriers must decide how to restructure fleets to limit exposure to fees whose return depends on trade talks. Options include reflagging, redeploying ships across services, or diverting cargo to neighboring countries. Reflagging may raise crew and operating costs. Maersk did not state its reason or respond to a request for comment; the port-fee link is FreightWaves' framing. Three of the five are China-built, so it is unclear which features of the fee rules reflagging actually addresses.",
+   "where_why": "The decision sits at fleet assignment and flag registry for the ocean liner network. Policy uncertainty (the pause could lapse Jan. 9) and fee rules based on vessel attributes (ownership, build country, flag) create incentives to reshuffle assets rather than change routes. This is a real-options response to a policy with an uncertain start date.",
+   "stakeholders": [
+    {
+     "name": "Maersk and other container carriers",
+     "stake": "Want to avoid multimillion-dollar fees while keeping service networks intact."
+    },
+    {
+     "name": "USTR and the US Maritime Administration",
+     "stake": "Want to rebuild the US-flag fleet and counter Chinese shipping dominance."
+    },
+    {
+     "name": "US shippers and East and Gulf Coast ports",
+     "stake": "Exposed to cost pass-through or to services diverted to Mexico or Canada."
+    },
+    {
+     "name": "China",
+     "stake": "Its retaliatory fees and the trade talks shape whether either side's fees resume."
+    }
+   ],
+   "hints": [
+    "Treat the fee pause and its deadline as a policy-timing event. Track flag changes and vessel redeployments around announcement dates (an anticipatory-response design).",
+    "Compare responses across carriers: reflagging (Maersk, CMA CGM) versus diversion to Mexican or Canadian ports. Which ship and service attributes predict which response?"
+   ],
+   "data_leads": "Maritime Administration US-flag fleet lists; NOAA AIS vessel tracks for redeployment; Federal Register USTR Section 301 actions; Census trade data for Mexico and Canada diversion.",
+   "keywords": [
+    "maritime policy",
+    "trade diversion",
+    "regulatory uncertainty",
+    "industrial policy",
+    "cost pass-through"
+   ],
+   "dataset_candidates": [
+    "MARAD US-flag privately owned fleet list"
+   ],
+   "datasets": [
+    "noaa_ais",
+    "federal_register"
+   ],
+   "related": [],
+   "url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 10"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "ERCOT's readiness audit and OpenAI's per-query disclosure are two sides of the same information gap. Grid planners cannot verify how much AI load is real, and AI firms choose which footprint statistics to reveal; ERCOT's impact report even relies on developers' own unverified answers. The EEOC rollback adds a third angle: a contrast between mandated, standardized reporting and voluntary self-reporting. Together they suggest asking when mandatory, verified disclosure (on load commitments, energy use or workforce data) changes operational outcomes.",
+ "also": [
+  {
+   "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3pyNlNqOFhaZHhlQzBkcVRxSlU4RWpPb19DRWJPVTRvTWdqSWZiTDZLWXFSTWU4TGs2bWJkTWxwRHRWS3lqN2Qyb2lxNHFHTTlmQmxqV3Q3TWdsUzVlQ0Y5c0NSVzFOckJPOE1IZnluZXhXYmp5QllUakhMZExXZjBzaGFjWGlxak1ZeS1iLXZQczk2NjMyd2Zn?oc=5",
+   "source": "gCaptain",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Indonesia Opens $670M CATL Battery Plant Boosting EV Industry",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaV81V08zWkxEbmRyWXctODYyZnlTd1ZFNWcydE1Fdm5yMnlpRU1sLW5DTzFNMGdRR0VuZXBTUy11TExUSU5RdWpzckZ0UFRPNDN1d0RxUllpcW9xcC1iUGhfZnlOcTNvWld2cjB6LU95YjdLam5DZktsRG1YMzhjX3RpYTkwbS1XQXh0bW9PUWlJV1djSWlmVHN5bHRreklzT21RVWpwY2xxdW5vVGlpRkRWQXMwUFluX1hReDFWbFVMYjVKY0NESlNHZmR4NkJtU0JtQXg5SmEzMUxXQVN3cE5wYS0?oc=5",
+   "source": "Fuel Cells Works",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Tariff shifts send Lifetime Brands’ plastics sourcing back to China",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFVRR2RPbDBtcXp3MWdBSk9aREpOUWtwaEtiSXBDTk0tTkVPS2hMZmRTR0ZkTXVEektlQ0xPVGdsbTlBZENnVTRHNmxDR2s5NUNUMHZxV2RNbzhxQ2pnakhMcDVLeVNSd3F2ZWFsZ3RkQ2R0RXN3Y1d4WUFPaUwtMV9Dal92MHNoOUF3VU5sbC0ta3dZT2dn?oc=5",
+   "source": "Plastics News",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
+   "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
+   "source": "ESG Dive",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "USDA Targets JBS and National Beef in Antitrust Investigation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDZsZG5Sd1E4WDg4a0hSdHZ2clN4Q3d2LVRMVjFOZUV2MVBDSmJoSXBkam1fdlVFQS1INXNQRUc5aEhiOWYyMjBoS1UtVWo0WHRlYlZLV0JhanZKcVRDZWl1enNLTG81VGYxZXVuMzVkTnNXQTg4U0xvQUpoeGRKVVJCVHZIajFsSW5HTmVsNU13NWNuMXJiaHdVTlAwdGlSVnd2UQ?oc=5",
+   "source": "AgroLatam",
+   "theme": "Food & Agriculture"
+  }
+ ]
+}
