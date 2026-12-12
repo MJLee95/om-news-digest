@@ -2352,5 +2352,37 @@
    "2026-12-11#5"
   ],
   "last_seen": "2026-12-11"
+ },
+ "aemo nem generation information": {
+  "name": "AEMO NEM Generation Information",
+  "first_seen": "2026-12-12",
+  "items": [
+   "2026-12-12#1"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "nsw planning portal major projects register": {
+  "name": "NSW Planning Portal major projects register",
+  "first_seen": "2026-12-12",
+  "items": [
+   "2026-12-12#1"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "greyparrot analyzer global waste composition data": {
+  "name": "Greyparrot Analyzer global waste composition data",
+  "first_seen": "2026-12-12",
+  "items": [
+   "2026-12-12#4"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "bis entity list": {
+  "name": "BIS Entity List",
+  "first_seen": "2026-12-12",
+  "items": [
+   "2026-12-12#5"
+  ],
+  "last_seen": "2026-12-12"
  }
 }
