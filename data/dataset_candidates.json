@@ -110,9 +110,10 @@
   "items": [
    "2026-10-16#5",
    "2026-10-20#5",
-   "2026-11-27#4"
+   "2026-11-27#4",
+   "2026-12-13#5"
   ],
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-13"
  },
  "pjm generator outage and emergency procedures postings": {
   "name": "PJM Generator Outage and Emergency Procedures postings",
@@ -2384,5 +2385,53 @@
    "2026-12-12#5"
   ],
   "last_seen": "2026-12-12"
+ },
+ "texas comptroller data center sales tax exemption reports": {
+  "name": "Texas Comptroller data center sales tax exemption reports",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#1"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "logistics managers' index monthly sub-indices": {
+  "name": "Logistics Managers' Index monthly sub-indices",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#2"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "census value of construction put in place (warehouse and data center categories)": {
+  "name": "Census Value of Construction Put in Place (warehouse and data center categories)",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#2"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "panama canal authority transit statistics and gatun lake level data": {
+  "name": "Panama Canal Authority transit statistics and Gatun Lake level data",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#3"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "korea customs service trade statistics (battery scrap hs codes)": {
+  "name": "Korea Customs Service trade statistics (battery scrap HS codes)",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#4"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "eurostat comext eu trade data": {
+  "name": "Eurostat Comext EU trade data",
+  "first_seen": "2026-12-13",
+  "items": [
+   "2026-12-13#5"
+  ],
+  "last_seen": "2026-12-13"
  }
 }

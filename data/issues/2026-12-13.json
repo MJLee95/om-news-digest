@@ -1,0 +1,375 @@
+{
+ "intro": "Today's issue covers ERCOT data showing that most Texas data center projects seeking grid connection have no customer yet, and warehouse prices at COVID-era highs as capacity shrinks. It also covers a record-dry November that has forced new Panama Canal draft limits, a Korean review of whether battery recycling counts as manufacturing, and renewed US pressure on the EU's deforestation rule.",
+ "items": [
+  {
+   "candidate_id": 33,
+   "headline": "ERCOT survey: 286 of 429 proposed Texas large-load sites, requesting 61% of sought power, have no end-use customer",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://finance.biggo.com/news/a48ab77c-d1dd-408a-8b35-6b04dcebe6f1",
+   "summary": "An ERCOT survey found that 286 of 429 proposed data center and crypto-mining sites (about two-thirds) have no end-use customer. Those sites account for 61% of the power requested. Only 104 sites (24%) are fully contracted and 39 (9%) partly contracted. The 429 sites would request 177.4 GW and cost about $4 trillion, against a Texas grid all-time peak of 91.1 GW. A separate audit delivered to Gov. Abbott cleared 344 of 362 large data center projects waiting to connect; the two figures cover different project groups and should not be combined.",
+   "background": "Abbott ordered the audit in August amid anger over power bills and water use. In September, before the audit began, ERCOT had already excluded 373 projects totaling 302 GW. Developers expect about $214 billion in public support, including $167 billion from a state sales-tax exemption, but only $54 billion (25%) is approved or under signed agreement. The exemption cost Texas about $1.3 billion in fiscal 2026, up from $157.5 million in fiscal 2023. Abbott lost the governor's race to Gina Hinojosa, who takes office Jan. 19 and has promised a moratorium on data center approvals.",
+   "problem": "ERCOT's report says most facilities seek interconnection before they have a customer. The grid operator must plan transmission and generation for load that may never arrive, and real projects compete in the queue with speculative ones. Disqualifications are contested: Rowan Digital paused its 400 MW 'Stampede' campus in Temple while it disputes how the audit treated it.",
+   "where_why": "The problem sits at the interconnection request stage, where queue positions are cheap options on scarce grid capacity. Developers have private information about whether a customer is real, and the rules let them file before contracting. Queue positions also trade: more than half of sites have changed owners in the past two years or expect to. Contracting rates differ by size, at 35% of large projects versus 11% of medium ones, which suggests that maturity signals vary. The tax exemption adds an incentive to hold a position.",
+   "stakeholders": [
+    {
+     "name": "ERCOT and the Texas PUC",
+     "stake": "Avoid overbuilding or underbuilding the grid; ERCOT presents a new study schedule at the PUC's Dec. 17 meeting"
+    },
+    {
+     "name": "Data center and crypto developers",
+     "stake": "Keep valuable queue positions and incentives, which audits and customer requirements threaten"
+    },
+    {
+     "name": "Texas ratepayers",
+     "stake": "Exposure to bill increases from grid buildout for speculative load"
+    },
+    {
+     "name": "Texas state budget and incoming Hinojosa administration",
+     "stake": "Rising sales-tax exemption cost; a possible approval moratorium"
+    }
+   ],
+   "hints": [
+    "Treat a queue position as a real option. What do screening tools such as deposits, customer-attestation requirements and milestone deadlines do to the mix of projects that self-select into the queue?",
+    "The size gradient in contracting rates (35% vs 11%) and the frequent ownership turnover suggest a secondary market for queue positions; compare this with generator interconnection queues.",
+    "The change of governor and the threatened moratorium create a potential policy shock to developer behavior around January 19."
+   ],
+   "data_leads": "ERCOT large-load interconnection reports and the PUC docket for the Dec. 17 meeting; LBNL Queued Up for comparison with generator queues; Texas Comptroller data on sales-tax exemption cost.",
+   "keywords": [
+    "interconnection queues",
+    "data center electricity demand",
+    "capacity investment under uncertainty",
+    "load forecasting",
+    "siting moratorium"
+   ],
+   "dataset_candidates": [
+    "Texas Comptroller data center sales tax exemption reports"
+   ],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [],
+   "url": "https://finance.biggo.com/news/a48ab77c-d1dd-408a-8b35-6b04dcebe6f1",
+   "follows": [
+    {
+     "id": "2026-12-04#2",
+     "label": "Dec 4 · ERCOT seeks permission to publish water, power and noise data for 400+ Texas dat"
+    },
+    {
+     "id": "2026-12-11#1",
+     "label": "Dec 11 · ERCOT disqualifies 18 large-load projects (11.2 GW) from its first batch interco"
+    }
+   ],
+   "source": "MLQ.ai",
+   "date": "Dec 12"
+  },
+  {
+   "candidate_id": 4,
+   "headline": "Logistics Managers' Index: November warehouse prices hit highest reading since early 2022 as capacity contracts",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+   "summary": "The Logistics Managers' Index (LMI) warehousing price reading was 82.2 in November, the highest since early 2022. Warehouse capacity read 41.1, a sharp contraction that has continued through the fall (readings above 50 mean growth). According to Phys.org, the overall LMI was 70.4, up 14.7 points from a year earlier. Respondents expect warehousing prices at 84.7, the highest expectation in four years, and transportation prices at 87.7.",
+   "background": "The warehouse building boom that began during COVID has slowed. LMI co-author Zac Rogers says new warehouses cannot compete with data center construction budgets, and that shifting tariffs have done little to bring manufacturing closer to home. Shippers ordered just above replacement levels for most of the year and built little stock until October. Los Angeles and Long Beach face big delays after a record September and October rail weather disruptions, and Savannah had a record October.",
+   "problem": "Storage capacity is tightening just as newly proposed tariffs may trigger pre-buying, which pushes up the cost of holding buffer inventory. Firms must decide whether to stock up ahead of tariffs despite expensive space, and developers must decide whether to build warehouses when construction capacity is being pulled toward data centers. The claim that AI and data centers are a cause is the analysts' interpretation, not something the index measures.",
+   "where_why": "The friction is in the storage and construction capacity layer. Warehouse supply responds with long lags, and it competes for construction labor, power and capital with data centers. Demand for space spikes with tariff-driven stock-building and port delays, so a slow-moving capacity cycle meets a volatile, policy-driven demand shock.",
+   "stakeholders": [
+    {
+     "name": "Shippers and retailers",
+     "stake": "Higher holding costs just as they weigh tariff pre-buys and buffer stock"
+    },
+    {
+     "name": "Warehouse developers and 3PLs",
+     "stake": "Pricing power now, but uncertain returns on new capacity that must compete with data center budgets"
+    },
+    {
+     "name": "Port and rail operators (LA/Long Beach, Savannah)",
+     "stake": "Congestion and dwell times that spill over into storage demand"
+    },
+    {
+     "name": "Consumers",
+     "stake": "Possible pass-through of logistics costs into prices"
+    }
+   ],
+   "hints": [
+    "Model a capacity investment cycle with competing uses of construction inputs, in the spirit of peak-load or capacity-expansion models.",
+    "Watch whether tariff announcements line up with jumps in inventory and warehousing-price readings, which would reveal pre-buy behavior constrained by storage capacity.",
+    "Ask whether data center construction activity in a metro area crowds out warehouse completions there; this is a regional comparison worth exploring."
+   ],
+   "data_leads": "Monthly LMI sub-indices; Census business inventories and import data (USA Trade Online); public port TEU statistics for LA/Long Beach and Savannah; commercial CoStar or industrial vacancy reports, with Census construction spending as a public alternative.",
+   "keywords": [
+    "capacity utilization",
+    "pre-buy behavior",
+    "inventory management",
+    "cost pass-through",
+    "port congestion"
+   ],
+   "dataset_candidates": [
+    "Logistics Managers' Index monthly sub-indices",
+    "Census Value of Construction Put in Place (warehouse and data center categories)"
+   ],
+   "datasets": [
+    "census_trade"
+   ],
+   "related": [
+    {
+     "title": "E-tailer’s Inventory Location and Pricing With Strategic Consumers",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241274644",
+     "cites": 5,
+     "why": "Models the trade-off between central and local warehousing, where holding and shipping costs drive inventory location; rising warehouse prices shift that trade-off."
+    },
+    {
+     "title": "Centralized and Decentralized Warehouse Logistics Collaboration",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1287/msom.2019.0774",
+     "cites": 64,
+     "why": "Bounds the value of multiple suppliers and retailers sharing a warehouse, a natural response when storage capacity is scarce and expensive."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 13"
+  },
+  {
+   "candidate_id": 47,
+   "headline": "Panama Canal cuts Neopanamax draft to 49 ft from Dec. 27 after driest November in its hydrological record",
+   "theme": "Climate Risk & Adaptation",
+   "original_url": "https://www.intellinews.com/panama-canal-tightens-draught-after-driest-november-on-record/",
+   "summary": "The Panama Canal Authority (ACP) says November 2026 was the driest month in the canal's hydrological record. The watershed got only 75 mm of rain, the driest November in 77 years and about 82% below average according to Breakwave. From Dec. 27 the maximum draft at the Neopanamax locks will be 49 ft (14.94 m). The ACP projects Gatun Lake at 84.6 ft by year-end, against the 2023 record low of 81.63 ft.",
+   "background": "Since Nov. 11, inflows have been too low and the canal has drawn on reservoir reserves. Breakwave says the WMO called this El Niño the strongest since modern records began in 1950, and expects it to last through Q1 2027. Meteorologists quoted by Splash247 warn the worst may still be ahead. The cut reverses a recent restoration of full draft. Sources disagree on timing: IntelliNews says it ends a seven-week recovery, while Splash247 says full draft was restored less than a month earlier.",
+   "problem": "Draft limits force carriers to load ships lighter, reroute or pay more for transit. Shippers face uncertainty about lead times on routes that use the canal. The ACP must allocate scarce water between transits and reserves, and frequent reversals in draft policy make planning harder. Wider effects on global trade beyond the canal have not been verified.",
+   "where_why": "The problem arises at a single maritime chokepoint whose capacity depends on rainfall-fed lakes. A climate shock becomes a capacity constraint through a lock system with no substitute water supply. Short notice and back-and-forth draft decisions add uncertainty for carriers and cargo owners that plan weeks ahead.",
+   "stakeholders": [
+    {
+     "name": "Panama Canal Authority (ACP)",
+     "stake": "Balance transit revenue and service against preserving Gatun Lake water"
+    },
+    {
+     "name": "Container and bulk carriers",
+     "stake": "Lost payload per transit, rerouting costs and schedule disruption"
+    },
+    {
+     "name": "Cargo owners on routes using the canal",
+     "stake": "Longer, less predictable lead times and the need for buffer inventory"
+    },
+    {
+     "name": "Alternative routes and ports",
+     "stake": "Possible traffic diverted from the canal"
+    }
+   ],
+   "hints": [
+    "The 2023 drought and this episode give repeated, partly anticipated shocks to the same chokepoint. Compare how responses differed once firms had prior experience.",
+    "Draft cuts announced with notice versus sudden ones offer a contrast for studying how lead-time uncertainty changes routing and inventory decisions.",
+    "The canal's water-allocation choice can be framed as a capacity allocation problem under random supply."
+   ],
+   "data_leads": "ACP draft advisories and Gatun Lake level series; NOAA MarineCadastre AIS for vessel routing in US waters; Census USA Trade Online data by port and district; commercial schedule-reliability data such as Sea-Intelligence.",
+   "keywords": [
+    "chokepoint disruption",
+    "climate adaptation",
+    "maritime policy",
+    "cascading disruptions",
+    "random yield"
+   ],
+   "dataset_candidates": [
+    "Panama Canal Authority transit statistics and Gatun Lake level data"
+   ],
+   "datasets": [
+    "noaa_ais",
+    "census_trade"
+   ],
+   "related": [
+    {
+     "title": "Shape of Water: Power Dynamics for Supply Chain Resilience",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1111/jscm.70028",
+     "cites": 3,
+     "why": "A real-time case study of power dynamics and resilience in a waterway supply chain under climate-driven disruption, which closely matches the canal's water-allocation tensions."
+    }
+   ],
+   "url": "https://www.intellinews.com/panama-canal-tightens-draught-after-driest-november-on-record/",
+   "follows": [],
+   "source": "Portogente",
+   "date": "Dec 12"
+  },
+  {
+   "candidate_id": 56,
+   "headline": "Korea to review moving battery raw-material recycling from waste industry to manufacturing by 2029",
+   "theme": "Circular Economy",
+   "original_url": "https://en.sedaily.com/economy/2026/12/09/korea-clears-site-power-hurdles-for-14-trillion-won-data",
+   "summary": "On Dec. 9, Korea's third investment-support package, announced at a meeting chaired by Finance Minister Lee Hyoung-il, said the government will review by 2029 moving battery raw-material recycling from the waste-related industry category to manufacturing. Other measures include testing battery performance before removal from vehicles, unifying transport and storage standards, and possibly letting battery recyclers move into the Sepung Industrial Complex in Gwangyang, with wastewater treatment capacity tripled.",
+   "background": "Earlier packages came on Aug. 13 and Oct. 1. The same package supports five delayed projects worth 16.4 trillion won, including AI data centers in Dangjin and Ulsan backed by 7 trillion won each from SK Group and others. It also introduces a 'Korean-style eco-design' repairability grade label, though the government has no plan to restrict smartphones with built-in batteries. A DigitalToday report about 11 months earlier already described battery recycling being upgraded to 'critical mineral manufacturing' for industrial-park entry rules, so the idea is not entirely new.",
+   "problem": "While classified as waste handling, recyclers face siting, permitting and industrial-park entry barriers that manufacturers do not. Reclassification could open up investment, but it raises questions about environmental oversight. Because this is only a review with a 2029 horizon, investors face prolonged uncertainty about the rules.",
+   "where_why": "The friction is regulatory. The industry category determines where a plant may locate and what permits it needs, and that affects recycler capacity, feedstock logistics and the economics of recovered materials. Gaps in upstream standards, such as battery testing and transport and storage rules, add uncertainty about feedstock quality.",
+   "stakeholders": [
+    {
+     "name": "Battery recyclers",
+     "stake": "Easier siting and permitting and access to industrial complexes"
+    },
+    {
+     "name": "Korean government ministries",
+     "stake": "Domestic critical-mineral supply and investment, balanced against environmental control"
+    },
+    {
+     "name": "Battery and EV makers",
+     "stake": "Secure recovered materials and a clear path for end-of-life batteries"
+    },
+    {
+     "name": "Communities near industrial complexes",
+     "stake": "Wastewater and pollution risks from recycling plants"
+    }
+   ],
+   "hints": [
+    "An industry-classification change works as a regulatory threshold. Compare entry and siting of recyclers before and after any reclassification, or across complexes that admit them and those that do not.",
+    "Pre-removal performance testing affects the choice between second-life use and recycling; think of it as an information intervention in reverse logistics.",
+    "Contrast this with how the EU and US set end-of-waste criteria for black mass."
+   ],
+   "data_leads": "Korean government investment-package releases and industrial complex tenant lists; Korean customs trade data on black mass and battery scrap (via UN Comtrade); commercial BNEF/Benchmark recycling capacity data, with USGS Mineral Commodity Summaries as a public alternative.",
+   "keywords": [
+    "battery recycling",
+    "end-of-waste criteria",
+    "facility siting",
+    "industrial policy",
+    "second-life batteries"
+   ],
+   "dataset_candidates": [
+    "Korea Customs Service trade statistics (battery scrap HS codes)"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "usgs_minerals"
+   ],
+   "related": [
+    {
+     "title": "E-waste Take-Back and Producer Eco-innovation: Empirical Analysis of State Regulations in the United States",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251328587",
+     "cites": 13,
+     "why": "Uses staggered difference-in-differences to estimate how US state e-waste regulations affect producer eco-innovation, a template for evaluating a regulatory reclassification shock."
+    },
+    {
+     "title": "LOOKING FORWARD, PUSHING BACK AND PEERING SIDEWAYS: ANALYZING THE SUSTAINABILITY OF INDUSTRIAL SYMBIOSIS",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2009,
+     "url": "https://doi.org/10.1111/j.1745-493x.2009.03174.x",
+     "cites": 196,
+     "why": "Contrasts industrial symbiosis with supply chains for waste flows, relevant to co-locating recyclers in an industrial complex like Gwangyang."
+    }
+   ],
+   "url": "https://en.sedaily.com/economy/2026/12/09/korea-clears-site-power-hurdles-for-14-trillion-won-data",
+   "follows": [],
+   "source": "Chosunbiz",
+   "date": "Dec 12"
+  },
+  {
+   "candidate_id": 43,
+   "headline": "US ambassador urges the EU to exempt or simplify deforestation rules for low-risk suppliers",
+   "theme": "Food & Agriculture",
+   "original_url": "https://www.vietnam.vn/en/my-de-nghi-lien-minh-chau-au-don-gian-hoa-quy-dinh-chong-pha-rung",
+   "summary": "According to a search preview of a secondary report, US Ambassador to the EU Andrew Puzder argued in a published commentary that the EU should exempt or simplify its Deforestation Regulation (EUDR) for suppliers from countries with negligible deforestation risk. His stated aims were to limit costs for European farmers and consumers and to strengthen transatlantic trade. Where and when the commentary appeared, its exact wording, and any EU response could not be confirmed.",
+   "background": "About nine months earlier, US officials visited Madrid, Rome, Paris, Berlin and Brussels. They warned the EU could lose US soy imports and sought changes to the rule that denies 'low-risk' status to countries losing more than 70,000 hectares of forest a year. About seven months earlier, the USDA lobbied for a 'no risk' country category, and the EU said it expected no further delay to its December 2026 start date.",
+   "problem": "Importers and traders must decide how much to invest in plot-level traceability and due diligence while the rule's scope and country risk categories remain politically contested. A 'no risk' tier would lower costs for some origins but could weaken the rule's integrity. It is unclear whether the EUDR has taken effect or been changed again.",
+   "where_why": "The problem sits at the EU border compliance stage and upstream in multi-tier commodity supply chains such as soy. The risk-tier design, including the 70,000-hectare threshold, sets the level of due-diligence burden by origin, which creates incentives to lobby and to shift sourcing. Repeated delays and pressure for changes create regulatory uncertainty that discourages investment in traceability.",
+   "stakeholders": [
+    {
+     "name": "US government and soy exporters",
+     "stake": "Lower compliance costs and continued EU market access"
+    },
+    {
+     "name": "European Commission",
+     "stake": "Credibility of the EUDR and its timeline under trade pressure"
+    },
+    {
+     "name": "EU importers, traders and farmers",
+     "stake": "Due-diligence costs and input prices"
+    },
+    {
+     "name": "High-risk producer countries and environmental groups",
+     "stake": "Competitive position, and whether the rule actually curbs deforestation"
+    }
+   ],
+   "hints": [
+    "The 70,000-hectare threshold is a regulatory cutoff. Think about bunching or strategic positioning of countries near the low-risk boundary.",
+    "Repeated delays and lobbying let you study how firms time traceability investments under policy uncertainty, with real options as a lens.",
+    "Watch for trade diversion: do EU soy and cocoa imports shift toward origins expected to be classed as low-risk?"
+   ],
+   "data_leads": "UN Comtrade and Eurostat Comext data on EU imports of EUDR commodities by origin; Global Forest Watch tree-cover loss data; company EUDR readiness statements in CDP forests responses and annual reports.",
+   "keywords": [
+    "deforestation",
+    "regulatory uncertainty",
+    "multi-tier traceability",
+    "mandatory due diligence",
+    "corporate lobbying"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext EU trade data",
+    "Global Forest Watch tree cover loss data"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12336",
+     "cites": 73,
+     "why": "Examines empirically whether firms diversify or concentrate sourcing in response to domestic and upstream policy uncertainty, directly relevant to sourcing under an unsettled EUDR."
+    }
+   ],
+   "url": "https://www.vietnam.vn/en/my-de-nghi-lien-minh-chau-au-don-gian-hoa-quy-dinh-chong-pha-rung",
+   "follows": [],
+   "source": "Vietnam.vn",
+   "date": "Dec 12"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 4,
+   "takeaway": "This review evaluates 58 OR/OM papers and 105 medical-journal papers on hospital blood inventory management against a standardized rubric. It documents a large gap between the assumptions in academic models and how hospitals actually manage blood inventory.",
+   "connection": "It is a useful template for any perishable-inventory or capacity model in today's stories, such as buffer stocks under tight warehouse space, because it shows which simplifying assumptions keep OM models from being adopted in practice.",
+   "title": "OM Forum—When Theory Meets Practice: A Review of Hospital Blood Inventory Management",
+   "journal": "M&SOM",
+   "url": "https://doi.org/10.1287/msom.2026.0152"
+  }
+ ],
+ "thread_to_pull": "The ERCOT survey and the warehouse index both point to AI data centers competing for scarce shared resources: grid interconnection capacity in one case, construction budgets for warehouses in the other, according to LMI analysts. Korea's package similarly bundles data center siting with recycling-complex measures. Asking how data center buildout crowds out other infrastructure, whether warehouses, industrial parks or grid headroom, could connect energy-system and supply-chain capacity research.",
+ "also": [
+  {
+   "title": "Nvidia's 96 MW Aurora data center will throttle AI for the grid in 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmxiSjlraEJGVjJJQjhDTWtHYjMzS05oZm84WDdmR254amphdmo4U3NkUkwzLTc5MUtGU3hpN3ZvcW5lUlFaOUw4TnRia25NUXFTQlVaVW9xQXBQLU9VUk1ZNWRpdGdYVjAtanNhYTVEMHItSm9uWWdsY2V4d05pOWVZZDlERGpGcV9aczM1Z2lzejlER0E?oc=5",
+   "source": "MLQ.ai",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Italy derails EU attempt to overhaul carbon market",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeERwYmEwRWhSaXhfN1VjV1E4bF9saEZadGtVOXUxcXZncjVqT0lwQlJEREppRU5mOWFzS1RFUjUtSjFiZXV3Q3RqVzdjN29rRGU3N1NlOHVxRTNza3VQc2ZqLUNZbTlFdHNKTjl2ZlBHdWRGQ2FzZTF3YmVFbk1MZlprWVV5aDBPbnMxMENyZno4WVhVTFZwOUxlbDFFSmlGMHh2WVdZWmxOZ21taXVN?oc=5",
+   "source": "Free Malaysia Today",
+   "theme": "Sustainable Operations"
+  },
+  {
+   "title": "Cefic welcomes EU’s diversifyEU package to strengthen supply chain resilience",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEhMaklfSWxsUHU2OWtOZFgwdENyRHFVeVhvbGp4aTVpRDZEMXlqaVhLQzUzZ3hpZndRSEtoOVlYS2doRmVkV28yTGxVYVhzNFRyNFV0TWhfVHF1Z0luemIxQ1ZfM19hRWJHOHlkOGRSbGIyM0s5NHVuOUUyM1huVTk1eXBhVGRDbUpwQzFFRHgtQUZReGROQi1TT0pobVdrV0J4aUlsTjNsQ2N2eEhsQUV0Ui0zNk9reko2cDloXzFIZ9IByAFBVV95cUxONGh1V3pNSEI4SzFHZ2d4Vkp5R0ZoOTRBSEhuYmNXS1ZYNnoyMl9iT2tabVJGVDZvcjNWbFA2V19zRHItMVVSSi1GZDZFRXVGYTJOSnhtNzhHc0t4OHRoRk9MMUR6ZWx6bkJLMGdhSF8tbkZybmNhZXctME0yNktlOEtPRS1JZEtmZDhDWlgxU1J3MFpvR2JoaTI0eU1TTDZaVlQzV3IyMVJpYUtGYnUwaUQ4VmgyTWU1T2dIUjlLT3BxRmJLQWJ6Vg?oc=5",
+   "source": "Indian Chemical News",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "European Union makes critical-minerals mine near Prince George a strategic priority",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd245MjhLMm40R1FPa254REt4dzA1VU5pZ1A1dVBTazY0ZEl1Z1VmV1hwbWVpNDJqYnQzVzFydUFPVWllR0ZUVl95NnllRzBnME5rR1B6Z0NHblJGN29aMDBOYjJDdnhfczlMM2V1R1c4cXpxcmN3Y21oQzhxVXRqRWMxQ3E5N0p5ZVNCRnpTRmpQbHNJR2FlY1BmWURjbUhTZ2c?oc=5",
+   "source": "CBC",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "55 zero-emission locomotives to cut Swiss freight emissions",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXRPTFBOMWxhSmItdXdteDFXSGNSVDRtYTJJSTlpdEhZVEMxWWd5MG10WDFMZEtrSjN0d3pwLVh5Y0RqZmZIbHUwZ1RTVVNpSVdNMW02YmRWWE1rUTJEbDZEME5KSVFwSEtkQmpFOWxKbG42bjV1bGplckJ1OG9Hel9ESjQ0RkNKdDk4ZDNoVlVUWnNJeE40TFZTQTZ0Z2ZlMGtF?oc=5",
+   "source": "RailAdvent",
+   "theme": "Logistics Decarbonization"
+  }
+ ]
+}
