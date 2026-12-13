@@ -1,0 +1,235 @@
+{
+ "overview": "The week was dominated by one question asked in several jurisdictions at once: how grids should screen, price and allocate costs for AI data-center load that may never arrive. PJM, ERCOT, Ofgem, NSW and the new federal BAAJA law each produced a distinct policy response. Two cyber incidents (Transnet's port terminal system and LG Energy Solution's 15 battery plants) showed shared IT acting as a single point of failure across physically diversified operations. On ESG, mandatory disclosure and voluntary targets weakened (EEOC, CARB reliefs, Nvidia's SBTi exit, EABL's quiet target delay) while point-of-sale carbon labeling moved toward mandates.",
+ "patterns": [
+  {
+   "title": "Phantom load and the shift to cost causation for data centers",
+   "explanation": "Every major grid story this week concerned speculative large-load requests. ERCOT's survey found 61% of requested MW have no end-use customer and its audit disqualified 11.2 GW. Ofgem counts 75.8 GW of UK requests against 1.7 GW under construction, and PJM advocates contest forecast-driven capacity costs. Regulators are answering with the same toolkit: readiness screens, financial assurances (BAAJA Sec. 2107), mandated new renewables plus curtailment (NSW), and voluntary flexibility pledges (OpenAI). For OM this is a live screening and contract-design problem with several simultaneous policy variations to compare.",
+   "item_ids": [
+    "2026-12-07#1",
+    "2026-12-07#2",
+    "2026-12-08#1",
+    "2026-12-09#1",
+    "2026-12-10#1",
+    "2026-12-11#1",
+    "2026-12-12#1",
+    "2026-12-13#1"
+   ]
+  },
+  {
+   "title": "Common-mode failures and landside bottlenecks in physically diversified networks",
+   "explanation": "Transnet's NAVIS malware idled every terminal on the shared platform, while independently run Durban Gateway stayed open. LGES lost all 15 plants across six countries to one network intrusion. Meanwhile congestion surfaced in non-obvious places: the port-to-rail handoff at LA/Long Beach, warehouse capacity (LMI price index at 82.2) and Panama Canal draft limits. Resilience research that counts sites or suppliers misses these shared-infrastructure and handoff constraints.",
+   "item_ids": [
+    "2026-12-07#4",
+    "2026-12-08#3",
+    "2026-12-10#3",
+    "2026-12-13#2",
+    "2026-12-13#3"
+   ]
+  },
+  {
+   "title": "Disclosure and targets: retreat, gaming and forensic verification",
+   "explanation": "Mandates were removed or relaxed: EEOC ended EEO-1 and CARB extended SB 253 enforcement discretion. Voluntary targets showed their weaknesses. Nvidia exited SBTi after meeting intensity targets while supply-chain emissions grew, and EABL moved its net-zero date by a decade. Other firms chose favorable measurement boundaries: OpenAI's per-query footprint and hyperscalers' book-and-claim truck certificates. Against this, isotope testing exposed banned Xinjiang cotton that paper audits missed, and Switzerland mandated flight emissions labels. Together these give clean mandatory-to-voluntary and voluntary-to-mandatory shocks for disclosure research.",
+   "item_ids": [
+    "2026-12-07#3",
+    "2026-12-08#5",
+    "2026-12-09#2",
+    "2026-12-10#2",
+    "2026-12-10#4",
+    "2026-12-11#2",
+    "2026-12-11#3",
+    "2026-12-12#3"
+   ]
+  },
+  {
+   "title": "Sourcing restrictions colliding with capacity reality",
+   "explanation": "Several measures restrict sourcing or trade: the Pentagon's Chinese-minerals ban (with waivers), export controls (which sank Solidigm's $45bn New York fab and are being codified in the NDAA), the Section 232 battery probe, the EU's black-mass export ban and US port fees on carriers. Each runs into thin alternative capacity, which produces waivers, cancellations, reflagging or likely trade diversion. Credibility and time inconsistency, not tariff levels alone, drive firms' siting and investment responses.",
+   "item_ids": [
+    "2026-12-08#2",
+    "2026-12-08#4",
+    "2026-12-10#5",
+    "2026-12-11#5",
+    "2026-12-12#2",
+    "2026-12-12#5",
+    "2026-12-13#5"
+   ]
+  }
+ ],
+ "developing": [
+  {
+   "title": "PJM 2029/30 capacity auction and the data-center cost fight",
+   "update": "FERC did not postpone the Dec 9–15 base residual auction. Responses to the advocates' complaint are due Dec 17, after clearing, and Maryland OPC projects $10–20/month residential increases. Watch the clearing prices by zone and whether Maryland or others challenge the results.",
+   "item_ids": [
+    "2026-12-07#2",
+    "2026-12-09#1"
+   ]
+  },
+  {
+   "title": "ERCOT Batch Zero large-load screening",
+   "update": "ERCOT disqualified 18 projects (11.2 GW) and its survey shows most remaining sites lack customers; Rowan Digital paused a 400 MW campus to dispute its treatment. The PUCT takes up the audit and a new study schedule on Dec 17, the study starts in January, and a new governor (Jan 19) has floated a moratorium.",
+   "item_ids": [
+    "2026-12-11#1",
+    "2026-12-13#1"
+   ]
+  },
+  {
+   "title": "Peak-season port and landside congestion",
+   "update": "Transnet is reopening NAVIS terminals in phases with no backlog figures. LA's 9+ day dwell share hit a series high of 29.7%, driven by BNSF-bound rail boxes, and Panama cuts Neopanamax draft to 49 ft from Dec 27. Watch Transnet's restoration timeline, the BNSF vs UP backlog split and canal booking slots.",
+   "item_ids": [
+    "2026-12-07#4",
+    "2026-12-10#3",
+    "2026-12-13#2",
+    "2026-12-13#3"
+   ]
+  },
+  {
+   "title": "US trade-policy deadlines on minerals, shipping, batteries and chips",
+   "update": "The Pentagon minerals ban tightens Jan 1 with waivers expected, and the port-fee pause ends Jan 9 (Maersk has already reflagged five ships). The Section 232 battery probe has no rate or timeline, and identical chip-export language sits in both NDAA versions. Watch for enactment, Federal Register notices and pre-buying in monthly import data.",
+   "item_ids": [
+    "2026-12-08#4",
+    "2026-12-11#5",
+    "2026-12-12#2",
+    "2026-12-12#5"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Screening phantom load: do readiness and collateral requirements separate real from speculative data-center demand?",
+   "question": "Do readiness screens (site control, long-lead equipment orders, financial security, customer attestation) raise the share of requested large-load MW that reaches construction and energization? Do screened-out developers exit, reapply, or re-site to grids without screens?",
+   "why_now": "Several screening regimes started within one week. ERCOT's Batch Zero audit disqualified 18 projects (11.2 GW) on explicit criteria, and its survey reports contracting status by project size plus frequent ownership turnover of queue positions. BAAJA Sec. 2107 imposes federal financial assurances from its effective date. NSW ties fast-track approval to new-renewable contracts above a 15 MW/5 MW threshold. The UK queue (75.8 GW requested vs 1.7 GW under construction) has no comparable reform yet, so it serves as a contrast.",
+   "data": "ERCOT large-load interconnection status reports, the Batch Zero audit filing and the PUCT Dec 17 docket; ERCOT's customer-status survey; LBNL Queued Up (generator-queue attrition as a benchmark); the Ofgem Dec 2026 queue analysis and NESO TEC register; the NSW Planning Portal for data-center applications around the 15 MW threshold; state PUC large-load tariff dockets after BAAJA.",
+   "identification": "Within ERCOT, compare subsequent outcomes (withdrawal, ownership transfer, reapplication, re-siting) of disqualified vs surviving projects, using the binary audit criteria in a regression-discontinuity style where a project narrowly failed one test (e.g., equipment-order timing). Across grids, run a difference-in-differences on queue attrition before and after screening (ERCOT, BAAJA-covered utilities) vs the unreformed UK queue. In NSW, test for bunching just below the 15 MW/5 MW threshold. Complement this with a screening model in which collateral is a costly signal and queue positions are tradable options. Main threat: disqualified projects are selected on weakness, so subsequent attrition partly reflects project quality rather than the screen. A secondary threat is the AI capex cycle and Texas politics (moratorium threat) moving all projects at once.",
+   "literature": "Provisioning of Large-Scale Systems: The Interplay Between Network Effects and Strategic Behavior in the User Base offers a lens on strategic over-requesting of capacity. Transmission Capacity Allocation in Zonal Electricity Markets frames how screened load interacts with scarce network capacity.",
+   "item_ids": [
+    "2026-12-11#1",
+    "2026-12-13#1",
+    "2026-12-08#1",
+    "2026-12-10#1",
+    "2026-12-12#1",
+    "2026-12-07#1"
+   ]
+  },
+  {
+   "title": "Shared IT as common-mode risk: evidence from Transnet's NAVIS outage",
+   "question": "How much throughput and dwell-time loss does a shared terminal operating system add relative to independent systems during a cyber incident? How long does a multi-day peak-season capacity shock take to dissipate, at the attacked ports and at partner ports?",
+   "why_now": "The December 2026 NAVIS malware forced force majeure at every terminal on the platform, while Durban Gateway, on its own systems, kept operating. That creates a within-country treated/untreated split. The 2021 Transnet attack offers a prior episode to test learning. LGES's same-week shutdown of 15 plants, with US sites restarting first, is a manufacturing analogue for recovery sequencing.",
+   "data": "TNPA monthly port statistics (throughput, dwell) by terminal; global AIS data for anchorage waits and diversions to Walvis Bay and Maputo; South African fruit export volumes; LGES restart timing from Korean DART filings and press; daily stock returns of LGES and its customers.",
+   "identification": "Difference-in-differences: NAVIS terminals vs Durban Gateway, before and after Dec 4, with the July 2021 attack as a second event to compare recovery speed. Fit a fluid or queueing model of backlog dissipation to the AIS-derived waiting times. Main threat: Durban Gateway differs in cargo mix and likely absorbed diverted volume, violating no-interference (SUTVA) and inflating the estimated gap; the peak-season overlap with pre-existing congestion also confounds the counterfactual.",
+   "literature": "Whiplash: Congestion Dissipation in a Disrupted Circulatory Shipping System supplies the dissipation model. Patterns in firms' inventories and flexibility levels after a low-probability, high-impact disruption event frames firms' post-shock buffer responses. Impact of cybersecurity on operations and supply chain management and Securing supply chains: Subsidies, insurance, and hybrid incentives under costly verification address the underinvestment and verification angle.",
+   "item_ids": [
+    "2026-12-07#4",
+    "2026-12-08#3"
+   ]
+  },
+  {
+   "title": "Ratchet and exit: what firms do after meeting voluntary climate targets",
+   "question": "Are firms that meet intensity-based or certificate-dependent targets early more likely to exit SBTi, let targets lapse, or push target dates later, especially when the next step requires absolute supplier (Scope 3) reductions? Do investors price these exits?",
+   "why_now": "Nvidia exited SBTi immediately after meeting efficiency targets while its supply-chain emissions nearly tripled. EABL moved its direct-operations net-zero date to 2040 without a clear announcement after a biomass-driven emissions rebound. CARB's reliefs and the EEOC's end of EEO-1 add a broader wave of weakened disclosure commitments, so the timing of exits can be separated from firm-specific news.",
+   "data": "SBTi target dashboard status histories (validated, removed, expired, target-year changes); CDP climate responses for intensity vs absolute targets and market- vs location-based Scope 2; CDP supply-chain responses for supplier emissions; CRSP returns; SEC EDGAR N-PX proxy votes on climate proposals.",
+   "identification": "Hazard model of exit or target revision as a function of early achievement, target type (intensity vs absolute), reliance on certificates (gap between market- and location-based Scope 2), and an upcoming Scope 3 ratchet, plus an event study of exit announcements. Main threat: exits coincide with demand shocks (e.g., AI-driven growth) that both make intensity targets easy to meet and raise the cost of absolute targets, so growth must be controlled for. Concurrent firm news (Nvidia's CEO turmoil) contaminates event windows.",
+   "literature": "Firm Commitments speaks directly to the credibility of voluntary commitments and to exit. Meeting Corporate Renewable Power Targets models the procurement channel (certificates vs physical supply) through which targets are met on paper.",
+   "item_ids": [
+    "2026-12-12#3",
+    "2026-12-07#3",
+    "2026-12-10#2",
+    "2026-12-11#3"
+   ]
+  }
+ ],
+ "watch": [
+  "Dec 17: PUCT meeting on ERCOT's Batch Zero audit and new study schedule; the same day, responses to the advocates' FERC complaint against PJM are due, after the Dec 9–15 auction, so watch for 2029/30 clearing results.",
+  "EU Parliament plenary vote on the ENVI post-2030 ETS position (expected December), with EUA price reaction and any trilogue scheduling.",
+  "Jan 1 tightening of the Pentagon's Chinese-minerals ban (waiver scope) and the Jan 9 end of the US port-fee pause: track further carrier reflagging in MARAD lists.",
+  "Transnet backlog and full NAVIS restoration figures, and the Panama Canal's Dec 27 move to a 49 ft draft limit."
+ ],
+ "items": {
+  "2026-12-07#1": "OpenAI launches 'Grid Protectors' program pledging to curtail future data-center load during grid stress, with a 1,000 MW Georgia pilot",
+  "2026-12-07#2": "Consumer advocates from seven PJM states, including New Jersey, ask PJM to delay its December capacity auction over speculative data-center demand",
+  "2026-12-07#3": "EABL's operational emissions rise 9% in FY2026 as biomass fuel use falls; net-zero target for direct operations now set for 2040",
+  "2026-12-07#4": "Malware in Transnet's NAVIS terminal system idles South Africa's container terminals and triggers force majeure",
+  "2026-12-08#1": "Trump signs BAAJA permitting law; new data centers must pay full incremental grid costs",
+  "2026-12-08#2": "SK Hynix unit Solidigm drops planned $45bn NAND fab in New York after export licences for its China plant stall",
+  "2026-12-08#3": "Cyberattack shuts all 15 LG Energy Solution battery plants; most restart within two days",
+  "2026-12-08#4": "Pentagon to keep granting waivers for Chinese critical minerals after Jan. 1 tightening",
+  "2026-12-08#5": "Isotope tests find banned Xinjiang cotton in store-brand swabs at Walgreens, Dollar Tree and Dollar General",
+  "2026-12-09#1": "Maryland consumer advocate estimates data-center demand in PJM's capacity auction will add $10–20 a month to residential bills from June 2029",
+  "2026-12-09#2": "Switzerland mandates and the UK expects flight emissions estimates on airline booking pages",
+  "2026-12-09#3": "Dollar General has cut 1,600 SKUs and is starting store-specific assortment reductions across 21,000 stores",
+  "2026-12-09#4": "European Parliament environment committee votes 54–31 for a post-2030 ETS position that slows cap cuts less than the Commission proposed",
+  "2026-12-09#5": "South Korea's first Circular Economy Basic Plan targets cutting the landfill rate from 5.1% to 2.6% by 2036",
+  "2026-12-10#1": "Ofgem data: 75.8 GW of UK data-center grid requests, but only 1.7 GW under construction",
+  "2026-12-10#2": "California appears to extend climate-reporting reliefs into the 2027 SB 253 cycle",
+  "2026-12-10#3": "Port of Los Angeles: 29.7% of import containers have dwelled 9+ days as on-dock rail backlog grows",
+  "2026-12-10#4": "Google, Meta and Microsoft fund electric-truck routes they don't ship on via book-and-claim certificates",
+  "2026-12-10#5": "EU bans exports of battery black mass to non-OECD countries from December 9, 2026",
+  "2026-12-11#1": "ERCOT disqualifies 18 large-load projects (11.2 GW) from its first batch interconnection study after a readiness audit",
+  "2026-12-11#2": "OpenAI discloses per-query electricity, water and emissions for ChatGPT: 2.9 Wh and about 1 mL of on-site water on average",
+  "2026-12-11#3": "EEOC votes 2-1 to end EEO-1 workforce demographic reporting, a requirement since 1966",
+  "2026-12-11#4": "Komatsu plans to move its North American component remanufacturing from Indonesia to Lexington, Kentucky",
+  "2026-12-11#5": "Maersk moves five ships on an India and Middle East to US service to the US flag ahead of the Jan. 9 end of the port-fee pause",
+  "2026-12-12#1": "New South Wales requires large data centers to match annual demand with new renewables and storage",
+  "2026-12-12#2": "US opens Section 232 national-security probe into battery and energy-storage imports",
+  "2026-12-12#3": "Nvidia leaves SBTi after meeting efficiency-based targets as its supply-chain emissions nearly triple",
+  "2026-12-12#4": "Greyparrot data from 89 billion objects: just over half of MRF residue is still recyclable, with PET bottles a major loss",
+  "2026-12-12#5": "Both versions of the FY2027 NDAA include identical restrictions on advanced-chip exports to China",
+  "2026-12-13#1": "ERCOT survey: 286 of 429 proposed Texas large-load sites, requesting 61% of sought power, have no end-use customer",
+  "2026-12-13#2": "Logistics Managers' Index: November warehouse prices hit highest reading since early 2022 as capacity contracts",
+  "2026-12-13#3": "Panama Canal cuts Neopanamax draft to 49 ft from Dec. 27 after driest November in its hydrological record",
+  "2026-12-13#4": "Korea to review moving battery raw-material recycling from waste industry to manufacturing by 2029",
+  "2026-12-13#5": "US ambassador urges the EU to exempt or simplify deforestation rules for low-risk suppliers"
+ },
+ "dataset_candidates": [
+  {
+   "name": "Global Forest Watch tree cover loss data",
+   "mentions": 4
+  },
+  {
+   "name": "Trase supply chain data",
+   "mentions": 4
+  },
+  {
+   "name": "NESO Transmission Entry Capacity (TEC) Register",
+   "mentions": 3
+  },
+  {
+   "name": "Eurostat Comext trade database",
+   "mentions": 3
+  },
+  {
+   "name": "CISA ICS security advisories",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat packaging waste statistics (env_waspac)",
+   "mentions": 2
+  },
+  {
+   "name": "EIA weekly retail on-highway diesel prices",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat Comext monthly trade data",
+   "mentions": 2
+  },
+  {
+   "name": "PJM annual Load Forecast Report",
+   "mentions": 2
+  },
+  {
+   "name": "Net Zero Tracker company target database",
+   "mentions": 2
+  },
+  {
+   "name": "IMO Data Collection System (DCS) fuel consumption reports",
+   "mentions": 2
+  },
+  {
+   "name": "Drewry World Container Index",
+   "mentions": 2
+  },
+  {
+   "name": "Shanghai Containerized Freight Index (SCFI)",
+   "mentions": 2
+  }
+ ]
+}
