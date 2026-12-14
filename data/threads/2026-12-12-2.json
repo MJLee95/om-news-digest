@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-12#2",
+ "created": "2026-12-14",
+ "updates": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    "2026-12-12#2",
+    "2026-12-14#4"
+   ],
+   "note": "New thread, opened by reports that Commerce made public on Dec. 11, 2026 a Section 232 probe into battery and energy-storage imports, which had quietly begun Nov. 3. The Korea Herald adds a Jan. 6 comment deadline and notes there is no ally exemption, which exposes Korean makers' US plants."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "US Section 232 probe into battery and energy-storage imports",
+  "summary": "The US Commerce Department (BIS) has opened a Section 232 national-security investigation into imported batteries, battery energy storage systems and components. The probe covers cells, cathodes, anodes, electrolytes, inverters and battery management systems, and it could end in tariffs or quotas. The comment period is open and no tariff rate, quota or exemption has been announced.",
+  "origin": "Commerce started the investigation without public notice on Nov. 3, 2026, which was also US midterm election day. BIS made it public on Dec. 11, 2026 with a notice filed for public inspection in the Federal Register, so outlets saying it was 'opened' on Dec. 11 have the date wrong.\n\nThe probe follows the Section 232 template set by the 2018 steel and aluminum tariffs: a Commerce finding, then a presidential proclamation, then country-by-country deals. It also sits alongside related Section 232 cases:\n- An earlier processed critical minerals case, which already listed batteries as a product made from those minerals (start date unverified, believed to be April 2025).\n- A wind turbine case opened in August 2025.\n- A polysilicon/solar case, reported as completed by one retailer blog.\n\nSeparately, under Section 301, the tariff on certain Chinese lithium-ion storage batteries rose from 7.5% to 25% on Jan. 1, 2026, according to a retailer blog.",
+  "causes": "Chinese firms make roughly 80% of the world's batteries (a Carnegie Endowment figure cited via Reuters), so China is the implicit target even though the notice names no country. Commerce says it is concerned about:\n- Heavy US dependence on foreign supply chains.\n- Foreign subsidies and prices kept low by 'state-sponsored overproduction.'\n- The risk that foreign governments restrict exports or 'weaponize' their control over supply.\n- The risk that foreign-made batteries could themselves be weaponized by their makers.\n\nBatteries matter for the grid, EVs and defense, and Section 232 is the administration's main tool for sector-wide tariffs.",
+  "actors": [
+   {
+    "name": "US Commerce Department / BIS (Secretary Lutnick)",
+    "role": "Runs the investigation, collects public comments and reports its findings to the President",
+    "stake": "Its sector-wide trade-protection and supply-security agenda"
+   },
+   {
+    "name": "President Trump",
+    "role": "Decides whether to impose tariffs or quotas after receiving Commerce's report",
+    "stake": "Industrial policy goals and leverage in trade negotiations"
+   },
+   {
+    "name": "Chinese battery makers (e.g., CATL)",
+    "role": "Dominant global suppliers of cells and storage systems; the implicit target",
+    "stake": "Continued access to the US market, including CATL's growing share of energy storage"
+   },
+   {
+    "name": "Korean battery makers with US plants",
+    "role": "Run US factories that rely on imported cathode and anode materials",
+    "stake": "Higher input costs because the notice has no ally exemption; likely to seek exclusions or a country deal"
+   },
+   {
+    "name": "US storage integrators and importers (Fluence, Enphase, Tesla)",
+    "role": "Import cells, largely from China; Fluence is most exposed, and Enphase sources storage cells only from two Chinese suppliers",
+    "stake": "Margins and sourcing strategy; Fluence lost $138M last quarter"
+   },
+   {
+    "name": "Developers and utilities",
+    "role": "Buyers signing contracts for 2027–28 storage projects",
+    "stake": "Cost uncertainty over whether tariffs will apply to their projects"
+   }
+  ],
+  "status": "The investigation is open and public comments are being solicited. No tariff rate, quota, timeline for action or exemption has been announced, and no countries are named. Commerce's report is due 270 days after the Nov. 3 start, around July 31, 2027. The President then reportedly has 90 days to decide and 15 days to implement, so action could come as late as about late October 2027. Still open:\n- How broadly the scope will be applied (for example, whether solar microinverters are covered).\n- Whether allies such as South Korea get exclusions.",
+  "watch": [
+   "Jan. 6, 2027: public comment deadline (reported by the Korea Herald; to be verified against the Federal Register notice)",
+   "By about July 31, 2027: Commerce's Section 232 report to the President",
+   "About 90 days after the report (roughly late Oct. 2027): presidential decision on tariffs or quotas and any country deals",
+   "Outcomes of the related Section 232 cases on critical minerals and wind turbines, as signals of the likely remedy"
+  ],
+  "research": [
+   {
+    "question": "How do battery importers and storage integrators change sourcing, inventory (pre-tariff stockpiling) and supplier diversification when a Section 232 probe is announced but no tariff has been set?",
+    "shock": "Dec. 11, 2026 public announcement (investigation began Nov. 3, 2026)",
+    "data": "US Census/USITC import data by HTS code for lithium-ion cells and parts; customs bill-of-lading data (e.g., ImportGenius/Panjiva); firm 10-Q inventory and supplier disclosures (Fluence, Enphase, Tesla)"
+   },
+   {
+    "question": "Does tariff uncertainty delay or reprice US battery storage deployments and project contracting for 2027–28?",
+    "shock": "Probe announcement and the open window until the July 2027 report",
+    "data": "EIA-860M planned and operating battery capacity, ISO interconnection queues, and storage price indices"
+   },
+   {
+    "question": "Do allied producers' US plants (Korean makers) shift upstream material sourcing in response to sector-wide trade remedies with no ally exemptions?",
+    "shock": "Section 232 notice without country exemptions (Dec. 2026)",
+    "data": "Company filings and announcements, customs data on cathode and anode imports by origin, and trade ministry statements"
+   }
+  ]
+ },
+ "updated": "2026-12-14",
+ "items": [
+  "2026-12-12#2",
+  "2026-12-14#4"
+ ],
+ "sources": [
+  "https://finance.yahoo.com/economy/policy/articles/commerce-probing-battery-imports-fluence-135235680.html",
+  "https://www.koreaherald.com/article/10969137",
+  "https://srnnews.com/us-opens-tariff-probes-into-imported-batteries-storage-systems/",
+  "https://newzino.com/story/us-opens-tariff-probes-into-imported-batteries-storage-systems-c2e72e",
+  "https://chipdispatch.com/articles/commerce-opens-section-232-probe-into-battery-and-grid-storage-imports",
+  "https://finance.biggo.com/news/595cfdc0-baab-4f9a-a1d3-95f2cd88acc4",
+  "https://aistockwire.com/blog/section-232-battery-probe-fluence-flnc-enphase-enph-december-2026",
+  "https://www.portlandiaelectric.supply/blogs/news/u-s-launches-new-investigation-into-imported-batteries-what-it-means-for-solar-energy-storage"
+ ]
+}

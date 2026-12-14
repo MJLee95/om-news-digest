@@ -243,9 +243,10 @@
   "items": [
    "2026-10-20#5",
    "2026-11-29#3",
-   "2026-12-01#1"
+   "2026-12-01#1",
+   "2026-12-14#3"
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-14"
  },
  "colorado caa producer responsibility program plan and fee schedule": {
   "name": "Colorado CAA producer responsibility program plan and fee schedule",
@@ -1419,9 +1420,10 @@
   "name": "PJM Independent Market Monitor State of the Market reports",
   "first_seen": "2026-11-18",
   "items": [
-   "2026-11-18#5"
+   "2026-11-18#5",
+   "2026-12-14#2"
   ],
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-14"
  },
  "iea energy and ai report data tables": {
   "name": "IEA Energy and AI report data tables",
@@ -2433,5 +2435,37 @@
    "2026-12-13#5"
   ],
   "last_seen": "2026-12-13"
+ },
+ "us cbp uflpa entity list": {
+  "name": "US CBP UFLPA Entity List",
+  "first_seen": "2026-12-14",
+  "items": [
+   "2026-12-14#3"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "korea customs service trade statistics": {
+  "name": "Korea Customs Service trade statistics",
+  "first_seen": "2026-12-14",
+  "items": [
+   "2026-12-14#4"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "eu mrv thetis ship emissions data": {
+  "name": "EU MRV THETIS ship emissions data",
+  "first_seen": "2026-12-14",
+  "items": [
+   "2026-12-14#5"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "fueleu maritime pooling statistics (european commission)": {
+  "name": "FuelEU Maritime pooling statistics (European Commission)",
+  "first_seen": "2026-12-14",
+  "items": [
+   "2026-12-14#5"
+  ],
+  "last_seen": "2026-12-14"
  }
 }

@@ -1,0 +1,403 @@
+{
+ "intro": "Today's issue centers on who pays for the grid buildout driven by data centers, with Texas revisiting how transmission costs are split and PJM letting a contested capacity auction proceed. Also covered: a stalled EU forced-labour database, a US Section 232 probe that reaches Korean battery plants in the US, and early evidence that pooling dominates FuelEU Maritime compliance.",
+ "items": [
+  {
+   "candidate_id": 55,
+   "headline": "Texas PUC weighs changing transmission cost formula to shift more grid costs onto data centers and other large users",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/",
+   "summary": "The Public Utility Commission of Texas was due to consider a proposal (reported Dec. 14, 2026) to change how the cost of building and maintaining transmission lines is split among user classes. Households would likely pay a smaller share and large industrial users, including data centers, a larger one. A PUC report found residential users paid 47% of transmission costs in 2020–2024 while making up only 38% of peak demand when analyzed daily.",
+   "background": "Under the current method, grid operators identify the highest 15-minute intervals of use in June through September, and each user class pays transmission costs in proportion to its draw at those times. The design rewards large users for cutting back during tight periods. Bitcoin miners drew criticism in 2023 for earning millions this way. Senate Bill 6 (2025), passed to prepare for a wave of data centers, told regulators to check whether the formula is still appropriate. With heavy wind and solar on the grid, tight periods now tend to come at sunrise and sunset rather than at peak demand, according to the Office of Public Utility Counsel. Total transmission costs are rising for everyone as the grid expands, so a smaller household share does not necessarily mean lower bills.",
+   "problem": "The question is how to allocate fast-growing, largely fixed network costs across user classes. Coincident-peak allocation lets flexible large users avoid costs by curtailing at a few intervals, which pushes costs onto households that lack such tools. Moving away from it could remove large users' incentive to cut back when the grid is tight. It would also raise costs for slim-margin manufacturers, not only data centers.",
+   "where_why": "The friction lies in retail and transmission cost allocation, the step between grid investment and the bill each user class pays. The allocation metric (summer 15-minute peaks) no longer matches when the system is actually stressed. Large users can strategically time their load around the metric, households cannot, and the new load driving transmission expansion (data centers) is not necessarily the load that bears its cost under the old formula.",
+   "stakeholders": [
+    {
+     "name": "Residential customers / Office of Public Utility Counsel",
+     "stake": "A smaller share of rising transmission costs; currently pay 47% of costs versus 38% of daily peak demand"
+    },
+    {
+     "name": "Data centers (Data Center Coalition)",
+     "stake": "Say they want to pay their cost of service, but face higher transmission charges that could affect siting economics in Texas"
+    },
+    {
+     "name": "Industrial users (Texas Industrial Energy Consumers), including slim-margin manufacturers",
+     "stake": "Could lose the ability to cut transmission costs by curtailing at peaks, which raises operating costs"
+    },
+    {
+     "name": "PUC of Texas and legislators (e.g., Rep. Drew Darby)",
+     "stake": "Must meet SB 6's mandate while balancing fairness, grid reliability and economic development"
+    },
+    {
+     "name": "Flexible loads such as bitcoin miners",
+     "stake": "Peak-avoidance revenue and cost savings under the current formula"
+    }
+   ],
+   "hints": [
+    "Peak-based allocation as a mechanism-design problem: the allocation metric shapes strategic load timing. Compare coincident-peak, demand-charge and volumetric schemes.",
+    "Natural experiment: if the formula changes, compare large-load behavior during tight intervals, and new large-load siting, in ERCOT before and after, against neighboring markets.",
+    "Puzzle: as renewables move scarcity to sunrise and sunset, what does a 'fair' cost driver even mean for network costs?"
+   ],
+   "data_leads": "ERCOT 15-minute load data and large-load interconnection reports; PUC of Texas docket filings and the PUC transmission cost allocation report; EIA-861 for utility sales by customer class.",
+   "keywords": [
+    "large-load tariffs",
+    "cost pass-through",
+    "demand response",
+    "data center electricity demand",
+    "interruptible load"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 46,
+     "why": "Studies how utility tariff structures redistribute costs among customer groups (rooftop solar in Nevada), a close analogue to the fairness trade-offs in Texas's transmission allocation."
+    },
+    {
+     "title": "An Exponential Cone Programming Approach for Managing Electric Vehicle Charging",
+     "journal": "Operations Research",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/opre.2023.2460",
+     "cites": 51,
+     "why": "Models charging operations under demand charges based on peak-period load, the same peak-based billing logic that drives large-user curtailment behavior in Texas."
+    }
+   ],
+   "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/",
+   "follows": [],
+   "source": "The Texas Tribune",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 70,
+   "headline": "FERC lets PJM's 2029–30 capacity auction proceed despite seven states' advocates challenging data-center load forecasts",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
+   "summary": "FERC allowed PJM Interconnection's capacity auction for 2029–2030 to go ahead, with results due Dec. 22, 2026. Consumer advocates from seven states had asked for a postponement, arguing that data-center load forecasts are inflated. Observers expect the auction to add $5–10 billion to customer costs, and PJM's independent market monitor expects prices to hit the cap.",
+   "background": "A price cap, which came out of Gov. Josh Shapiro's settlement after record 2024 auction prices, has been in place since 2025. It was initially $325/MW-day for the 2026 auction, and FERC extended it for two more auctions. Capacity costs are about one-fifth of wholesale electricity costs and rose more than 80% in the first nine months of 2026 compared with the same period of 2025. Default power prices at Pennsylvania's seven major utilities rose 24–40% from 2024 to 2026. PJM serves 67 million customers in 13 states plus D.C. FERC also delayed PJM's reliability backstop procurement to February, sent it back for revision, and largely rejected PJM's large-load plans as state and utility territory.",
+   "problem": "Capacity procurement relies on load forecasts that may be inflated by speculative data-center projects. If forecasts are too high, consumers pay for unneeded capacity. Delaying the auction, PJM's CEO argues, sends mixed signals to investors. It is unclear whether remedies such as redoing the auction or issuing refunds have any precedent.",
+   "where_why": "The friction lies in the forward capacity market, where forecast demand three years out sets procurement and prices. Large-load developers have little cost to overstate future demand, which creates an information asymmetry. The cap truncates price signals, effects reach bills only after three or more years, and jurisdiction is split between FERC, PJM and the states.",
+   "stakeholders": [
+    {
+     "name": "Consumer advocates (e.g., Pennsylvania's Daryll Lawrence, Maryland)",
+     "stake": "Want to avoid billions in costs driven by inflated data-center forecasts; pursuing a complaint at FERC"
+    },
+    {
+     "name": "PJM Interconnection",
+     "stake": "Wants a predictable auction schedule to keep investor confidence and resource adequacy"
+    },
+    {
+     "name": "Generators and investors",
+     "stake": "Capacity revenues near the cap that signal new investment"
+    },
+    {
+     "name": "Data-center developers",
+     "stake": "Grid access and growth plans, which drive the contested forecasts"
+    },
+    {
+     "name": "FERC and state regulators",
+     "stake": "Jurisdiction over large-load rules and possible remedies such as refunds or a re-run auction"
+    }
+   ],
+   "hints": [
+    "Cheap-talk and forecast-sharing models: what happens when large-load customers' forecasts carry no penalty for overstatement?",
+    "Event study around the Dec. 22 results, comparing utility zones by their share of forecast data-center load.",
+    "Capacity investment timing under demand uncertainty, with a binding price cap as a truncation of upside."
+   ],
+   "data_leads": "PJM capacity auction results and load forecast reports; FERC eLibrary dockets for the advocates' complaint; EIA-861 retail prices by utility; LBNL interconnection queue data.",
+   "keywords": [
+    "capacity markets",
+    "load forecasting",
+    "data center electricity demand",
+    "capacity caps",
+    "federal-state jurisdiction"
+   ],
+   "dataset_candidates": [
+    "PJM Independent Market Monitor State of the Market reports"
+   ],
+   "datasets": [
+    "pjm_data",
+    "ferc_elibrary"
+   ],
+   "related": [
+    {
+     "title": "Strategic Communication for Capacity Alignment with Pricing in a Supply Chain",
+     "journal": "Management Science",
+     "year": 2016,
+     "url": "https://doi.org/10.1287/mnsc.2016.2527",
+     "cites": 97,
+     "why": "Shows when a downstream party with better demand information can credibly share forecasts with a capacity builder, which bears directly on data-center load-forecast credibility in PJM."
+    },
+    {
+     "title": "Capacity Investment Timing by Start-ups and Established Firms in New Markets",
+     "journal": "Management Science",
+     "year": 2011,
+     "url": "https://doi.org/10.1287/mnsc.1110.1309",
+     "cites": 150,
+     "why": "Analyzes capacity investment timing in new markets with high demand uncertainty, relevant to how generators respond to speculative data-center demand."
+    }
+   ],
+   "url": "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
+   "follows": [
+    {
+     "id": "2026-12-07#2",
+     "label": "Dec 7 · Consumer advocates from seven PJM states, including New Jersey, ask PJM to delay"
+    },
+    {
+     "id": "2026-12-09#1",
+     "label": "Dec 9 · Maryland consumer advocate estimates data-center demand in PJM's capacity auctio"
+    }
+   ],
+   "source": "Pennsylvania Capital-Star",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 74,
+   "headline": "European Commission six months late on Forced Labour Risk Database that underpins EU forced-labour product ban",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.hrw.org/news/2026/12/14/eu-database-delay-undermines-new-forced-labor-law",
+   "summary": "On Dec. 14, 2026, a coalition of businesses, trade unions and civil society groups urged the European Commission to publish its Forced Labour Risk Database without further delay. The Commission is six months past the deadline set in the law. Human Rights Watch says the regulation takes effect one year from the statement, around Dec. 14, 2027.",
+   "background": "The EU forced-labour regulation, adopted in 2024, lets the Commission and national authorities ban products made wholly or partly with forced labour from the EU market. The database is meant to show companies which products, product groups and regions carry documented forced-labour risk. It could also push governments in flagged regions to act. The Commission published implementation guidelines in June 2026.",
+   "problem": "Without the database, firms have less shared information for targeting due diligence before enforcement begins. Authorities lack a common risk map, which weakens and could delay effective enforcement. Notably, businesses themselves are asking for publication.",
+   "where_why": "The friction lies in upstream supplier due diligence and in the enforcement links of the regulation. Forced-labour risk sits deep in multi-tier supply chains where visibility is poor. A public risk database lowers information costs and coordinates firms and regulators, and its delay leaves each firm to build costly private risk assessments.",
+   "stakeholders": [
+    {
+     "name": "European Commission",
+     "stake": "Credibility and on-time implementation of the regulation"
+    },
+    {
+     "name": "Companies selling into the EU",
+     "stake": "Need clear risk signals to plan due diligence and sourcing before product bans apply"
+    },
+    {
+     "name": "Trade unions and civil society groups (including HRW)",
+     "stake": "Effective enforcement that protects workers"
+    },
+    {
+     "name": "Governments of flagged regions",
+     "stake": "Reputational and trade pressure if their regions are listed"
+    }
+   ],
+   "hints": [
+    "Public risk lists as coordination devices: compare with the US UFLPA Entity List and its effect on sourcing.",
+    "Audit-allocation models: how does a public risk prior change where buyers audit in multi-tier networks?",
+    "Watch for anticipatory sourcing shifts ahead of 2027 even without the database."
+   ],
+   "data_leads": "Import data by origin region (UN Comtrade, Eurostat Comext); RepRisk or GDELT forced-labour incidents; US CBP UFLPA Entity List as a comparison benchmark.",
+   "keywords": [
+    "forced labour",
+    "mandatory due diligence",
+    "multi-tier traceability",
+    "regulatory enforcement",
+    "supplier region risk"
+   ],
+   "dataset_candidates": [
+    "US CBP UFLPA Entity List",
+    "Eurostat Comext trade database"
+   ],
+   "datasets": [
+    "reprisk",
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Social Responsibility Auditing in Supply Chain Networks",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3950",
+     "cites": 96,
+     "why": "Models how a buyer allocates social-responsibility audits across a supplier network, the decision a public risk database would reshape."
+    },
+    {
+     "title": "Research Opportunities in Supply Chain Transparency",
+     "journal": "Production and Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1111/poms.13115",
+     "cites": 662,
+     "why": "Lays out research opportunities on supply chain transparency and provenance disclosure, the broader agenda behind a regulator-run risk database."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/12/14/eu-database-delay-undermines-new-forced-labor-law",
+   "follows": [],
+   "source": "Human Rights Watch",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 98,
+   "headline": "US Section 232 probe into batteries and storage systems puts Korean makers' US plants at risk through imported materials",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.koreaherald.com/article/10969137",
+   "summary": "On Dec. 11, 2026, the US Commerce Department announced a Section 232 national-security investigation into imported batteries, energy storage systems, and parts including cells, cathodes, anodes, electrolytes and inverters. The Korea Herald reports the review began Nov. 3. The probe could lead to tariffs or quotas. Public comments are due Jan. 6, and Commerce must report to President Trump by late July. The notice names no countries and has no exemptions for allies such as South Korea.",
+   "background": "Chinese firms make about 80% of the world's batteries and 60–90% of refined battery materials (Carnegie Endowment). Korean makers have localized storage-cell output in the US. LG Energy Solution makes LFP storage cells in Michigan, Samsung SDI's joint venture with Stellantis in Indiana began shipping storage systems this month, and SK On will supply US-made storage cells from Georgia from 2027. These plants still rely on imported cathode materials from Korea and anode materials mostly from China.",
+   "problem": "Localizing cell assembly may not shield firms from trade policy if duties hit imported components, which would raise the cost of every US-made cell. For example, SK On's Georgia plant will buy LFP cathode material from Posco Future M in Pohang under a 1.1 trillion won (about $815 million) deal for 2027–2029. Cathode exporters Posco Future M, EcoPro BM and L&F could be pressured to build US plants, while the scope and rates of any tariffs, including whether vehicles count as derivatives, remain unknown.",
+   "where_why": "The exposure sits in tier-1 and tier-2 materials (cathode and anode supply) feeding US assembly plants. It stems from concentration of refined materials supply, a long-term contract locked in before the policy outcome is known, and policy uncertainty that makes it hard to commit capacity upstream.",
+   "stakeholders": [
+    {
+     "name": "Korean cell makers (LGES, Samsung SDI, SK On)",
+     "stake": "Cost competitiveness of US plants if component imports face duties"
+    },
+    {
+     "name": "Korean cathode producers (Posco Future M, EcoPro BM, L&F)",
+     "stake": "Export contracts at risk; possible pressure to invest in US capacity"
+    },
+    {
+     "name": "US Commerce Department",
+     "stake": "Reducing reliance on concentrated, possibly 'weaponized' foreign supply"
+    },
+    {
+     "name": "US storage developers and utilities",
+     "stake": "Higher ESS costs and delivery uncertainty"
+    },
+    {
+     "name": "Chinese anode and battery suppliers",
+     "stake": "Loss of US market access"
+    }
+   ],
+   "hints": [
+    "Depth of localization: where along the bill of materials does tariff exposure sit once assembly is onshore?",
+    "Real-options view of reshoring upstream materials capacity under policy uncertainty that resolves around the late-July report.",
+    "Watch for pre-buy behavior in cathode and anode imports between the Jan. 6 comment deadline and a decision."
+   ],
+   "data_leads": "USITC DataWeb and Census trade data for HS lines covering cells, cathode and anode materials; Federal Register notice and public comments; Korea Customs Service export statistics; Panjiva bill-of-lading data for plant-level shipments.",
+   "keywords": [
+    "reshoring",
+    "supplier concentration",
+    "battery storage",
+    "pre-buy behavior",
+    "long-term supply contracts"
+   ],
+   "dataset_candidates": [
+    "Korea Customs Service trade statistics"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Flexibility Value of Reshoring Capacity Under Policy Uncertainty and Domestic Competition",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/msom.2023.0387",
+     "cites": 18,
+     "why": "Values onshore capacity when policy uncertainty affects both raw-material and finished-goods import costs, exactly the cell-versus-material exposure here."
+    },
+    {
+     "title": "Impact of the U.S.–China trade war on the operating performance of U.S. firms: The role of outsourcing and supply base complexity",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1225",
+     "cites": 229,
+     "why": "Measures how US–China tariffs hurt the operating performance of US firms depending on outsourcing and supply-base complexity."
+    }
+   ],
+   "url": "https://www.koreaherald.com/article/10969137",
+   "follows": [
+    {
+     "id": "2026-12-12#2",
+     "label": "Dec 12 · US opens Section 232 national-security probe into battery and energy-storage imp"
+    }
+   ],
+   "source": "머니투데이",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 107,
+   "headline": "Pooling dominates first-year FuelEU Maritime compliance as surplus prices fall after the pooling deadline",
+   "theme": "Logistics Decarbonization",
+   "original_url": "",
+   "summary": "Over 90% of ships met their 2025 FuelEU Maritime obligations through pooling, according to European Commission data cited by Zero carbon shipping. Surplus prices held around €200/tCO2eq through 2025 and fell to about €170 in May 2026 after the April 30 pooling deadline, according to OceanScore. The original DNV report this story is based on could not be located, so these figures come from other sources, not DNV.",
+   "background": "FuelEU Maritime lets operators pool ships so that over-compliant vessels' surplus offsets deficits elsewhere, creating a market for compliance surplus. Emissionlink reported trades of about €175–185 before the deadline, falling to about €120–130 afterward. A Korean Register analysis from October 2026 also found that pooling dominated and surplus prices fell.",
+   "problem": "Flexibility lowers compliance costs, but Korean Register warns that cheap compliance may delay investment in decarbonization. Low surplus prices weaken the signal to adopt alternative fuels and new vessels.",
+   "where_why": "The friction lies in the compliance market layer between fleet operations and fuel and vessel investment. Pooling concentrates compliance on a few over-performing ships. Deadline-driven trading and thin, opaque bilateral markets produce price drops, and early-phase targets may be loose relative to available surplus.",
+   "stakeholders": [
+    {
+     "name": "Shipowners and operators",
+     "stake": "Low-cost compliance through pooling versus long-term fuel and fleet investment"
+    },
+    {
+     "name": "Owners of surplus-generating ships (e.g., biofuel or LNG users)",
+     "stake": "Revenue from selling surplus, which falls as prices drop"
+    },
+    {
+     "name": "European Commission",
+     "stake": "Whether the regulation drives actual decarbonization"
+    },
+    {
+     "name": "Pooling platforms and brokers",
+     "stake": "Intermediation volume and price discovery"
+    }
+   ],
+   "hints": [
+    "Flexibility mechanisms and investment incentives: compare with banking and trading in cap-and-trade and with fleet averaging in vehicle standards.",
+    "Price dynamics around compliance deadlines as a test of market thinness.",
+    "Pooling as horizontal collaboration: who pools with whom, and why?"
+   ],
+   "data_leads": "EU MRV (THETIS) ship-level emissions and fuel data; European Commission FuelEU compliance and pooling statistics; OceanScore and Emissionlink surplus price reports.",
+   "keywords": [
+    "maritime policy",
+    "cap and trade",
+    "emissions standards",
+    "fleet turnover"
+   ],
+   "dataset_candidates": [
+    "EU MRV THETIS ship emissions data",
+    "FuelEU Maritime pooling statistics (European Commission)"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Offset or reduce: How should firms implement carbon footprint reduction initiatives?",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.14017",
+     "cites": 79,
+     "why": "Models firms' choice between offsetting and reducing emissions internally, mirroring the trade-off between buying pool surplus and investing in cleaner vessels."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVml4bklZeFpJeXkxSmRxRE1GOUxNTnB5X3lYZmFqanZPTHRNQWQxZlZPUUJwc3ZzUWtIZlRBcGRGWmQ4dDBLbjRwMF90dTYxMHBHTGJucXFXcnpYNUZVSEU3VkRfN3FsRlFTUHBqNndNRjhEcy1pdERhbTlzcUFER2dWQXV0MzRaNUhrZFNXV0d6RFFXdnFIQjlnQUkzNG8?oc=5",
+   "follows": [],
+   "source": "safety4sea",
+   "date": "Dec 14"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Texas and PJM are two sides of the same problem: who bears the cost when data-center load growth is uncertain and possibly overstated. Texas fights it in ex-post cost allocation, PJM in ex-ante capacity procurement. FuelEU pooling raises a parallel question in shipping, where flexibility mechanisms that lower near-term compliance cost may blunt investment signals. Comparing how allocation rules, price caps and pooling each shift the timing and distribution of costs could be a productive cross-sector lens.",
+ "also": [
+  {
+   "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVRnNzhSUzd3S3VKQUNMZVNpbG5OZEhubXI1OEQ4ZW45VjBjdU5SOGxKeGFIRXRFOHZvbkphdnhUYVVKclRDVExfVENBQUV6c1V3RkI0NmZMR2kzME1LYmVfUTdkanBoSThEd3RlWVJPdHgxQnRIYjgyR19sVzlNb1FBTjZNUmRVaUFUd3l3?oc=5",
+   "source": "gCaptain",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Breville Group (ASX:BRG) Posts Record Sales as It Shifts Manufacturing Beyond China",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjJFZjdLZXpfb0xsUFNvMFI3RTRNMzA1SE43dTN4MDROdmI3UUtDNE1wUmxvY3hMRktOdVNtQnFlZkRsMFpTXzl2Um1RMmhRbm9ZMGw0Wjk5dVNxWVROdTFsUEQ2Z1FpeEx3ZVZrOHhZSVRDM2xOc2MtRzdDanJVbFVHMjZZVHZrMTd2VlpobkVqME9JTXZ1LS0tVFFseUc5cVVXczVETHBuMjBvc2NmZG9xRHBRanZw?oc=5",
+   "source": "Kalkine",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Government’s own taskforce demands publication of Circular Economy Growth Plan",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXpJWFhlYUs4WkJTQ29NeW9zalBaY3FyYW5rQ0xqdnZqWTBmQXBfTnV1VkNaRlNGdjVtekNNUldlb3ljOXYwMGJhRVU3c0UyRlB4eXpTM0xmSEZ6SWJDVWgyZFNqMlVLQUh1RTlhallxUkZXVDBlNVBGWENLWl9ZdW9tMU41aTFHR3pnelRCNUFObGg5R1JRZFRaaEVCWHlRbmhoWmk2ZTdLdlFvYWFVQk9hX1RkVEFxVlpJ?oc=5",
+   "source": "Envirotec Magazine",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "Special Report: Supply Chain Breakdown & Agricultural Fallout Following the 2026 Woolworths Cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaDJ1WTJjSlRIUzJldy01ckhMYWZRamlJcFNHTlNQSXlybWpiMncwU21uUTg0Y2w2b1VDSlBycEtlVWVoeUowbHdfMXhxWXhIWDdRX3pOV0NVbTgzWHczZHVpYW5ucWZuRjRNUUwzdE10c1RFR2Jsel9jYWNFVUUxclRueXpBYzlQakNTdk5acVdsSG00ZnVMRVllcTUyUW9qdVo0UHBBVzY2ZngtUjUxal9uQVN5U09FRk9DVGZNUDV0aWVDSHRLS0VUVTVSS2lLREZ6X0dhX2VnYVNydUkzekVDeVJ1NHBZ?oc=5",
+   "source": "Sydney Times",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "The Hidden Shelf Trap: How Date Clutter Fuels Food Waste in Supermarkets",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEo3RHl0UHlHd0RKNGZFbHNHMkZvaFVWeUdnQUJXamI2cWg1NlpFWWtKblBFRzVNaVVmMGNGcjBmMkZGblN6MXAwZVV6czR4bDdfaWhBSld4T0xpd1VHeGFYdjJYT0lGRGRncndtVDQwNllCSGxNV0gtNUp3Qm11SUhsVEdmREwtV1dOSXRPLXhOQnMxOV8tZTRXR0lMendfV0xhc3FhUUdQVlRvYmZBWkxjMm0zZk1JSlNFdWJsYWluYXM4SVNTQ1NnbjBwZzQ?oc=5",
+   "source": "Nanyang Technological University - NTU Singapore",
+   "theme": "Sustainable Operations"
+  }
+ ]
+}
