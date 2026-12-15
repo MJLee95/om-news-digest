@@ -1,0 +1,396 @@
+{
+ "intro": "Today's issue is heavy on policy shocks. The EU drafts a Circular Economy Act that treats recycling as a China-dependence tool, and its member states stall on ETS reform. Malaysia moves to cut 'phantom' data center power demand, and Texas regulators approve a 1.2 GW behind-the-meter nuclear deal for AWS. US truckload rates post their biggest jump in a 23-month run.",
+ "items": [
+  {
+   "candidate_id": 124,
+   "headline": "EU Commission to propose Circular Economy Act with single market for secondary raw materials, common EPR rules and scrap export powers",
+   "theme": "Circular Economy",
+   "original_url": "",
+   "summary": "The European Commission is set to present its Circular Economy Act proposal on 15 December 2026 in Strasbourg. The aim is to raise recycling rates and cut dependence on China for critical raw materials. According to a draft seen by POLITICO, the law would create a single EU market for secondary raw materials and introduce common extended producer responsibility (EPR) rules and mutual recognition of end-of-waste status. It would also give the Commission powers to restrict exports of scrap metal and waste containing critical raw materials, potentially through quotas or export licences.",
+   "background": "The EU recycling rate has stayed just over 10% for a decade. Ten raw materials the EU considers critical, including lithium and gallium, are not recycled in the bloc at all. Member states' fragmented rules on when waste stops being waste make cross-border trade in recycled materials difficult, whether plastic food packaging or steel from old cars. Meanwhile large volumes leave the bloc: 12.8 million tonnes of EU recyclable materials went to Turkey in 2025. The act is separate from the 'DiversifyEU' package unveiled on 9 December, which targets high-risk dependencies through a 'diversification instrument'. Environment commissioner Jessika Roswall said the Commission's Regulatory Scrutiny Board initially rejected the proposal. Details come from leaked drafts and could change before and during Parliament and Council negotiations.",
+   "problem": "The proposal tries to turn waste into a strategic domestic feedstock. It would do this by harmonizing rules that raise intra-EU trade costs and by restricting exports that currently find better prices abroad. Export restrictions could secure supply for EU recyclers and industry. They could also depress scrap prices for collectors and exporters, and they may not create the processing capacity that is missing for materials recycled nowhere in the EU today. Harmonized EPR shifts end-of-life costs onto producers across all member states.",
+   "where_why": "The friction sits in the reverse supply chain at three points: collection and sorting, cross-border movement of secondary materials, and reprocessing. Regulatory fragmentation, such as differing end-of-waste criteria and national EPR schemes, raises transaction costs inside the EU. Thin domestic reprocessing capacity and higher foreign demand pull material out, for example to Turkey. For critical raw materials like lithium and gallium, the bottleneck is that recycling capacity does not exist, so keeping scrap inside the EU does not by itself solve the problem.",
+   "stakeholders": [
+    {
+     "name": "European Commission (Commissioner Roswall)",
+     "stake": "Wants to raise recycling above ~10% and reduce China dependence for critical raw materials"
+    },
+    {
+     "name": "EU recyclers and secondary-material processors",
+     "stake": "Gain from easier intra-EU trade and secured feedstock, but need to invest in capacity"
+    },
+    {
+     "name": "Scrap collectors and exporters",
+     "stake": "Could lose access to higher-priced export markets such as Turkey under quotas or licences"
+    },
+    {
+     "name": "Producers subject to EPR",
+     "stake": "Face harmonized end-of-life cost obligations across member states"
+    },
+    {
+     "name": "Importing countries (e.g., Turkey)",
+     "stake": "Risk losing a 12.8 Mt/year flow of EU recyclable materials"
+    }
+   ],
+   "hints": [
+    "Export restrictions on scrap are a classic trade-diversion and price-wedge setting. Compare to other scrap or raw-material export bans and ask who captures the domestic price drop.",
+    "Harmonizing end-of-waste rules is a reduction in cross-border transaction costs. Gravity-style models of intra-EU waste trade could isolate the effect when it happens.",
+    "Puzzle: keeping material in the bloc only helps if reprocessing capacity follows. A capacity investment model with uncertain feedstock and policy durability fits this setting."
+   ],
+   "data_leads": "UN Comtrade and Eurostat waste-trade statistics for scrap and recyclable flows by destination; Eurostat circular material use rate by member state; the Commission's final proposal text versus leaked drafts.",
+   "keywords": [
+    "secondary materials",
+    "extended producer responsibility",
+    "end-of-waste criteria",
+    "export controls",
+    "raw material security"
+   ],
+   "dataset_candidates": [
+    "Eurostat international trade in waste (env_wastrd)",
+    "Eurostat circular material use rate (cei_srm030)"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "LOOKING FORWARD, PUSHING BACK AND PEERING SIDEWAYS: ANALYZING THE SUSTAINABILITY OF INDUSTRIAL SYMBIOSIS",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2009,
+     "url": "https://doi.org/10.1111/j.1745-493x.2009.03174.x",
+     "cites": 196,
+     "why": "Compares industrial symbiosis and supply chains as ways to reuse and recycle waste, a useful framing for how a single EU market for secondary materials might reorganize interfirm waste flows."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEZ4WkplLVlUOEFIVVk0VWdRZm90YUxwYm1TWVFrVktPcXJmeTU2c3pqWlA1RzdZRTNPeE1ycE5VSUZ6dEdnc09DTkdUUzRKdmxZNkg3b0F6MmZRa3E3andoakFUbDMwSHBjYXBSeWFmd2ZUdGhkME9zMGxYdWU0c25hNlpUdERPRTVqdm1JcmgtZHZEMUFzc2loNA?oc=5",
+   "follows": [
+    {
+     "id": "2026-12-05#3",
+     "label": "Dec 5 · Unverified leak: EU Circular Economy Act draft said to include eco-modulated EPR"
+    }
+   ],
+   "source": "POLITICO.eu",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 45,
+   "headline": "Malaysia raises grid connection charges and requires data centers to prove customers or lose power allocations",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+   "summary": "Malaysia is tightening data center rules with higher grid connection charges, stricter sustainability standards and measures against speculative capacity reservations. Developers must show secured customers or risk losing power allocations, and projects will be prioritized by economic contribution. MIDA chairman Zafrul Aziz said planned capacity could reach 23 GW over the next decade, with about 8.3 GW currently in the interconnection pipeline.",
+   "background": "Since October, new Malaysian data centers must source at least 30% of their power from renewables. That rule relies on the Corporate Renewable Energy Supply Scheme (CRESS), which provides open grid access. In September, the Data Centre Task Force reportedly approved 5 GW of extra capacity on condition that it meets the 30% threshold. Amazon recently signed a 20-year solar-and-storage PPA under CRESS with Solarvest and Brookfield. Zafrul told Reuters that developers 'bid for the power ... [but] they don't have customers' and that growth may be 'too fast'.",
+   "problem": "Speculative developers reserve grid capacity without tenants. Utilities may then build infrastructure for demand that never materializes, and if projects are abandoned, the stranded costs fall on utilities and consumers. The government must screen out phantom demand without deterring real investment. Key details are still missing: the size of the new charges, the effective date and how 'secured customers' will be verified.",
+   "where_why": "The problem arises at the interconnection and capacity-allocation stage. Reserving capacity is cheap relative to its option value, and developers know far more about their true customer pipeline than the utility does. That combination of information asymmetry and underpriced options inflates queues. Higher connection charges and proof-of-customer requirements raise the cost of holding the option. Prioritizing by economic contribution adds an administrative screen on top of the price signal.",
+   "stakeholders": [
+    {
+     "name": "MIDA and the Malaysian government",
+     "stake": "Wants data center investment that is real and economically valuable, without grid overbuild"
+    },
+    {
+     "name": "Utilities and electricity consumers",
+     "stake": "Face financial risk if infrastructure is built for abandoned projects"
+    },
+    {
+     "name": "Speculative developers",
+     "stake": "Lose cheap capacity options and may forfeit allocations"
+    },
+    {
+     "name": "Hyperscalers (e.g., Amazon)",
+     "stake": "Need firm power and renewable supply via CRESS; may benefit from less queue clutter"
+    },
+    {
+     "name": "Renewable developers (e.g., Solarvest, Brookfield)",
+     "stake": "Gain demand from the 30% renewable requirement"
+    }
+   ],
+   "hints": [
+    "Treat capacity reservation as a real option. Connection charges and use-it-or-lose-it rules change its exercise value, as in queue reforms elsewhere.",
+    "Compare with US large-load tariff and interconnection reforms, such as ERCOT large-load rules and utility collateral requirements, for a cross-jurisdiction view.",
+    "Mechanism-design angle: price screens (charges) versus administrative screens (economic-contribution ranking) under developer private information."
+   ],
+   "data_leads": "Malaysian Energy Commission and MIDA announcements on pipeline capacity and approvals; CRESS contract announcements; ERCOT large-load interconnection reports as a US comparison.",
+   "keywords": [
+    "interconnection queues",
+    "large-load tariffs",
+    "data center electricity demand",
+    "collateral requirements",
+    "power purchase agreements"
+   ],
+   "dataset_candidates": [
+    "Suruhanjaya Tenaga (Energy Commission Malaysia) Malaysia Energy Information Hub"
+   ],
+   "datasets": [
+    "ercot_reports"
+   ],
+   "related": [
+    {
+     "title": "Meeting Corporate Renewable Power Targets",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4354",
+     "cites": 35,
+     "why": "Models how corporations meet renewable procurement targets with long-term PPA portfolios, directly relevant to Malaysia's 30% renewable requirement for data centers via CRESS."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 39,
+   "headline": "Texas PUC approves AWS behind-the-meter purchase of up to 1.2 GW from Vistra's Comanche Peak nuclear plant",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+   "summary": "On December 11, all five Public Utility Commission of Texas commissioners approved a net metering agreement letting AWS buy up to 1.2 GW behind the meter from Vistra's 2.4 GW Comanche Peak plant. The plant's remaining output stays available to ERCOT. The 20-year PPA, with options to extend another 20 years, supplies 'Project Spectrum', an AWS campus of up to $5 billion with 18 buildings on about 435 acres. Delivery starts in Q4 2027 and ramps up to the full amount by 2032.",
+   "background": "Vistra signed the deal in September 2025 without naming the buyer. Comanche Peak, about 40 miles southwest of Fort Worth, has two pressurized water reactors that began commercial operation in 1990 and 1993. In 2024 the NRC extended its license into the 2050s. ERCOT attached six conditions. The main one requires Amazon to fully cut its demand from the plant within 30 minutes of an ERCOT instruction during qualifying grid emergencies. The others are limits on AWS demand-response participation, mandatory post-curtailment reporting, compliance with future ERCOT rules, and a regulatory review 36 to 60 months after approval.",
+   "problem": "Co-locating a hyperscaler behind the meter at an existing nuclear plant secures firm, low-carbon power for the data center. It also removes up to half of the plant's output from the grid, which raises questions about reliability and about who pays for grid services the co-located load still relies on. The regulator's answer is curtailment and review conditions rather than a block. The price was not disclosed, and the 2032 ramp-up is a forecast.",
+   "where_why": "The tension arises at the boundary between wholesale markets and dedicated bilateral supply. Behind-the-meter arrangements can bypass transmission charges and market exposure, which creates potential cost shifting to other ratepayers. Existing baseload capacity is scarce, so committing it to one buyer has system-wide opportunity costs. The 30-minute curtailment rule effectively turns the data center into interruptible load during emergencies.",
+   "stakeholders": [
+    {
+     "name": "AWS",
+     "stake": "Wants firm, long-duration carbon-free power for a $5B campus on a predictable timeline"
+    },
+    {
+     "name": "Vistra",
+     "stake": "Locks in long-term revenue for existing nuclear capacity"
+    },
+    {
+     "name": "ERCOT",
+     "stake": "Needs to preserve reliability; secured emergency curtailment rights"
+    },
+    {
+     "name": "Texas ratepayers",
+     "stake": "Exposed if co-location shifts grid costs or tightens supply"
+    },
+    {
+     "name": "PUCT",
+     "stake": "Setting precedent for future co-location deals, with a 36–60 month review"
+    }
+   ],
+   "hints": [
+    "The 30-minute full-curtailment condition is an interruptible-load contract. Price its option value to ERCOT against the reliability risk of removing 1.2 GW.",
+    "Compare behind-the-meter co-location with front-of-meter PPAs and with the regulatory treatment of similar nuclear co-location requests in PJM.",
+    "Siting puzzle: hyperscalers are moving to existing generation rather than waiting in interconnection queues. What does that imply for where campuses locate?"
+   ],
+   "data_leads": "PUCT docket filings and ERCOT large-load interconnection reports; EIA-923 and EIA-860 for Comanche Peak generation and capacity; FERC eLibrary for related co-location proceedings.",
+   "keywords": [
+    "interruptible load",
+    "long-term supply contracts",
+    "data center electricity demand",
+    "facility siting",
+    "grid reliability standards"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "ercot_reports"
+   ],
+   "related": [
+    {
+     "title": "Net-Metered Distributed Renewable Energy: A Peril for Utilities?",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3854",
+     "cites": 73,
+     "why": "Analyzes how net-metered customer-side generation affects utility profits and welfare, a starting point for thinking about cost allocation when large loads net-meter against co-located plants."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 59,
+   "headline": "Cass truckload linehaul index rises 11.8% year over year in November, the largest gain in a 23-month streak",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/tl-linehaul-rates-surge-12-in-november-as-capacity-tightens",
+   "summary": "Cass Information Systems' truckload linehaul index, which excludes fuel and accessorials, rose 11.8% year over year and 1.8% month over month in November 2026. It was the 23rd straight annual increase and the largest yet. Shipments rose 6.9% year over year, their fourth straight annual gain, and expenditures jumped 31.4%. FreightWaves SONAR shows recent contract renewals averaging about 13% increases.",
+   "background": "The index is mostly based on contract rates but includes spot rates, and it is on track for a 7% increase over 2026. Its 2-year change is +14.3%, while shipments are still down 1.2% over two years. FreightWaves attributes tight supply to three causes: years of poor fleet economics, regulations aimed at removing noncompliant drivers, and shippers shifting to higher-quality carriers after the Supreme Court's broker-liability ruling. Cass said driver availability is 'nearly as tight as during the pandemic'. Analysts and carriers expect double-digit increases in 2027, but that is opinion, not data.",
+   "problem": "Rates are rising faster than volumes. That points to supply-side contraction, from driver regulations and carrier vetting, rather than a demand boom. Shippers face renewals with roughly 13% increases. They must decide whether to lock in contracts, lean on spot, shift modes or consolidate carriers. Liability-driven moves toward 'quality' carriers may themselves shrink effective capacity.",
+   "where_why": "The friction sits in the truckload capacity market and the contract procurement cycle. Exit from years of poor margins and regulatory removal of drivers cut supply. The broker-liability ruling changed shippers' incentives over which carriers they use, which narrows the usable carrier pool. Contract rates adjust with a lag through annual renewals, so cost pass-through hits shipper budgets in waves.",
+   "stakeholders": [
+    {
+     "name": "Shippers",
+     "stake": "Face ~13% contract increases and higher logistics spend; weigh contract versus spot and mode shift"
+    },
+    {
+     "name": "Asset-based carriers",
+     "stake": "Gain pricing power after years of poor economics"
+    },
+    {
+     "name": "Freight brokers",
+     "stake": "Squeezed by liability concerns as shippers favor vetted, higher-quality carriers"
+    },
+    {
+     "name": "Truck drivers and small fleets",
+     "stake": "Regulatory enforcement removes noncompliant drivers, tightening supply"
+    }
+   ],
+   "hints": [
+    "The broker-liability ruling is a candidate natural experiment for carrier selection and the size of the effective capacity pool.",
+    "Relational-contract lens: in a tightening market, how do contract tender acceptance and spot reversion change, and which shipper–carrier ties survive?",
+    "Puzzle worth noticing: expenditures +31.4% versus shipments +6.9%. Decompose this into rate, mix and accessorial effects."
+   ],
+   "data_leads": "Cass Freight Index and Truckload Linehaul Index (public monthly releases); DAT or SONAR contract and spot rates and tender rejections, with BTS freight indicators as a public alternative.",
+   "keywords": [
+    "freight rates",
+    "driver supply shock",
+    "carrier vetting",
+    "tender rejection",
+    "freight brokerage"
+   ],
+   "dataset_candidates": [
+    "Cass Freight Index and Truckload Linehaul Index"
+   ],
+   "datasets": [
+    "freight_rates"
+   ],
+   "related": [
+    {
+     "title": "Great Expectations: The Moderating Effects of Supplier Service Model and Market Dynamics on Relational Contract Performance",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241277463",
+     "cites": 2,
+     "why": "Studies how market dynamics moderate relational-contract performance between buyers and suppliers, directly applicable to whether shipper–carrier contracts hold as capacity tightens."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/tl-linehaul-rates-surge-12-in-november-as-capacity-tightens",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 14"
+  },
+  {
+   "candidate_id": 18,
+   "headline": "EU member states fail to agree a position on post-2030 ETS reform; talks pushed into the new year",
+   "theme": "Sustainable Operations",
+   "original_url": "https://www.esgtoday.com/eu-countries-fail-to-reach-agreement-on-ets-carbon-market/",
+   "summary": "EU member states failed to agree a negotiating position on EU Emissions Trading System reforms after talks ran into the early hours of Saturday. Final reforms now move into the new year, after Ireland's Council Presidency ends. The Commission's July proposal would cut the Linear Reduction Factor from 4.3% now (4.4% planned for 2028–2030) to 3.7% for 2031–2035 and 1.7% from 2036, easing pressure on industry.",
+   "background": "The ETS started in 2005 and has raised more than €270 billion. The Commission credits it with a 50% emissions cut in covered sectors. Italy led the objections. Minister Gilberto Pichetto Fratin cited the Linear Reduction Factor, industry allowances and CBAM, and said the ETS 'cannot become a factor that actually leads to de-industrialization'. Commissioner Wopke Hoekstra said a group of member states rejected a deal without seeing a final text. Ireland's Darragh O'Brien called it 'very disappointing' after more than 130 hours of meetings since July. ESG Today separately reports that Parliament has backed major ETS reforms; those details were not verified. The other dissenting states were not named.",
+   "problem": "Covered industries need a credible cap trajectory to plan capacity and abatement investments, but the post-2030 path is now unresolved. The disputed items are the cap's decline rate, free allowances and the interaction with CBAM. Together they determine expected carbon costs, competitiveness against imports and leakage risk. Political delay prolongs this uncertainty.",
+   "where_why": "The problem arises in the policy-setting stage that feeds firms' long-lived investment decisions. Member states with energy-intensive industry fear deindustrialization and inflation, while others want ambition. That makes it a coordination problem under unanimity-like politics. Regulatory uncertainty over the Linear Reduction Factor and allowances raises the value of waiting on irreversible abatement investments.",
+   "stakeholders": [
+    {
+     "name": "Italy and allied member states",
+     "stake": "Want softer cap decline, protected industry allowances and CBAM changes to avoid deindustrialization and inflation"
+    },
+    {
+     "name": "European Commission (Hoekstra)",
+     "stake": "Wants to preserve ETS credibility while easing industry pressure"
+    },
+    {
+     "name": "ETS-covered industrial firms",
+     "stake": "Need clarity on post-2030 carbon costs to commit to abatement and capacity"
+    },
+    {
+     "name": "Irish Council Presidency",
+     "stake": "Failed to close a deal before its term ends"
+    },
+    {
+     "name": "European Parliament",
+     "stake": "Reportedly backed major reforms; will negotiate with Council once it has a position"
+    }
+   ],
+   "hints": [
+    "Real-options models of technology choice under cap-and-trade price uncertainty speak directly to how delayed agreement affects abatement timing.",
+    "Event-study angle: EUA prices and stock returns of carbon-intensive firms around the failed talks and any eventual deal.",
+    "Watch the free-allocation and CBAM linkage. It decides carbon leakage exposure and could be modeled as a competitive game with importers."
+   ],
+   "data_leads": "EU Transaction Log (EUTL) for verified emissions and free allocation by installation; EUA futures prices; CDP responses on regulatory expectations and abatement plans.",
+   "keywords": [
+    "cap and trade",
+    "regulatory uncertainty",
+    "free allocation",
+    "carbon leakage",
+    "capacity investment under uncertainty"
+   ],
+   "dataset_candidates": [
+    "EU Transaction Log (EUTL) installation-level data",
+    "EEX EU Allowance (EUA) futures prices"
+   ],
+   "datasets": [
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Technology Choice and Capacity Portfolios under Emissions Regulation",
+     "journal": "Production and Operations Management",
+     "year": 2016,
+     "url": "https://doi.org/10.1111/poms.12523",
+     "cites": 467,
+     "why": "Shows how emissions price uncertainty under cap-and-trade shapes firms' technology choice and capacity portfolios, the investment problem left open by the ETS stalemate."
+    },
+    {
+     "title": "Is Price Commitment a Better Solution to Control Carbon Emissions and Promote Technology Investment?",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4365",
+     "cites": 280,
+     "why": "Compares quantity (cap-and-trade) and price (tax) commitments for driving firm technology investment under correlated uncertainty, relevant as the EU renegotiates its cap trajectory."
+    }
+   ],
+   "url": "https://www.esgtoday.com/eu-countries-fail-to-reach-agreement-on-ets-carbon-market/",
+   "follows": [
+    {
+     "id": "2026-12-09#4",
+     "label": "Dec 9 · European Parliament environment committee votes 54–31 for a post-2030 ETS positi"
+    }
+   ],
+   "source": "ESG Today",
+   "date": "Dec 14"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 1,
+   "takeaway": "Using microlevel store-visit data, the paper finds that consumers visit stores less after firms' ESG incidents. The drop is larger among ESG-conscious consumers, such as those in counties that are more educated, younger, Democratic-leaning or concerned about climate. The authors conclude that consumer behavior can influence firms' ESG policies.",
+   "connection": "It offers a demand-side check on whether ESG pressure works through markets, a counterpoint to today's regulation-driven stories like the EU Circular Economy Act and ETS reform.",
+   "title": "Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2024.04803"
+  },
+  {
+   "candidate_id": 0,
+   "takeaway": "In a model where firms choose cleaner production technology, CSR preferences tied narrowly to a firm's own emissions soften price competition. That steers demand toward the more polluting rival, and the resulting leakage can more than offset the firm's own abatement. Broader CSR preferences avoid this effect.",
+   "connection": "Its leakage logic parallels the carbon-leakage and CBAM debate blocking the EU ETS reform.",
+   "title": "Strategic Implications of Firm Corporate Social Responsibility Preferences",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2025.03652"
+  }
+ ],
+ "thread_to_pull": "Malaysia's proof-of-customer rule and the Texas PUC's curtailment conditions are two regulatory answers to the same question: how to allocate scarce grid capacity to data centers without leaving ratepayers holding the risk. One uses screening at the queue, the other uses interruptibility after connection. Meanwhile, both the EU scrap export powers and the stalled ETS reform show regulators trading off resource or carbon goals against industrial competitiveness, so comparing how firms respond to quantity limits versus price signals across these settings could be fruitful.",
+ "also": [
+  {
+   "title": "Nissan invests $1.4B in U.S.-made hybrids, next-gen SUVs",
+   "url": "https://www.manufacturingdive.com/news/nissan-invests-14b-in-us-made-hybrids-next-gen-suvs/877123/",
+   "source": "Manufacturing Dive",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "TQL Hit With $396M Nuclear Verdict: What It Means For Brokers",
+   "url": "https://www.freightwaves.com/news/tql-hit-with-396m-nuclear-verdict-what-it-means-for-brokers",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "EU opens key databases to enforce deforestation regulation from 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYnNGVUxROHNKZ0M2ODJVMEVTRUNvVEdrVDlBQmZ5cmFYQkRHV3R1Yy0zYVJ1N2h3MFVTaUlhb2VDc0RaY3MtWTgwcy03LTg0NFgzSVBYbGFJWDJyMW55Vi0yc2tlaGEwSHhoT0N6NHB5Y1F4WEkwTkZPbHlSVkhSS2I3MkJGcDA2cm16T1I1Y05lTDVBQ3J6bE02M0RLRF9odW1qYmQ4SVZlUQ?oc=5",
+   "source": "The Brussels Times",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "source": "Carbon Brief",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "EU proposes DiversifyEU package to boost supply chain resilience",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeThwVnc0Slh5U0x6Q0dONlY2TWpfcTlISTRaekJ3MF9DdGp0ZjB3LTV6VVQ3MnF5czJaSHRxcUQ3Rmc0TzRVUkt5cmFhWVNhT2xCSXVCcWVmeERSb3ZraFRUN08xRk0tVjBPZXRkZllHWVk0b3gtMUdSZmRDZVROZDl5LVplV1g4anNLQ2t4SkRiYlpWNGxyLVpKTDFTSkhuRlVpQXFoNA?oc=5",
+   "source": "Renewables Now",
+   "theme": "Trade & Industrial Policy"
+  }
+ ]
+}

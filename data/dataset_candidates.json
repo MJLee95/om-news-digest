@@ -2467,5 +2467,53 @@
    "2026-12-14#5"
   ],
   "last_seen": "2026-12-14"
+ },
+ "eurostat international trade in waste (env_wastrd)": {
+  "name": "Eurostat international trade in waste (env_wastrd)",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#1"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "eurostat circular material use rate (cei_srm030)": {
+  "name": "Eurostat circular material use rate (cei_srm030)",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#1"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "suruhanjaya tenaga (energy commission malaysia) malaysia energy information hub": {
+  "name": "Suruhanjaya Tenaga (Energy Commission Malaysia) Malaysia Energy Information Hub",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#2"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "cass freight index and truckload linehaul index": {
+  "name": "Cass Freight Index and Truckload Linehaul Index",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#4"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "eu transaction log (eutl) installation-level data": {
+  "name": "EU Transaction Log (EUTL) installation-level data",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#5"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "eex eu allowance (eua) futures prices": {
+  "name": "EEX EU Allowance (EUA) futures prices",
+  "first_seen": "2026-12-15",
+  "items": [
+   "2026-12-15#5"
+  ],
+  "last_seen": "2026-12-15"
  }
 }
