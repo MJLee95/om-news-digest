@@ -1,0 +1,402 @@
+{
+ "intro": "Today's issue covers an EU push to tie producer fees to product design, container schedule reliability at its lowest since mid-2022, Colorado's new pricing rules for data-center grid costs, unfinished US trade deals with Vietnam and India, and India's plan to lighten regulation of ESG rating providers. Several stories share a theme: the regulator settles the principle now and leaves the details to come later.",
+ "items": [
+  {
+   "candidate_id": 144,
+   "headline": "EU Circular Economy Act proposal moves toward harmonised, binding EPR fee eco-modulation across seven product streams",
+   "theme": "Circular Economy",
+   "original_url": "https://eeb.org/en/circular-economy-act-proposes-little-action-to-deliver-its-big-promises",
+   "summary": "The European Commission published its Circular Economy Act on 15 December 2026, according to the European Environmental Bureau (EEB). A leaked draft dated 3 December would set common extended producer responsibility (EPR) rules for seven streams: textiles and footwear, batteries, electrical and electronic equipment, single-use plastics, plastic fishing gear, packaging and vehicles. The draft would require producer responsibility organisations (PROs) to adjust producers' fees according to environmental performance, using 'objective, verifiable, transparent and non-discriminatory criteria' linked to product aspects under the Ecodesign for Sustainable Products Regulation (ESPR). The EEB said the Act 'proposes little action' overall. It did welcome more consistent rules on eco-modulation, cost coverage and governance, separate preparing-for-reuse targets for e-waste, and mandatory pre-demolition audits.",
+   "background": "EPR makes producers pay for the end-of-life management of their products, usually through collective PROs that charge fees per unit or per tonne. Eco-modulation means varying those fees by design attributes such as recyclability. In principle this restores the design incentive that collective schemes tend to dilute. Until now, eco-modulation criteria have differed by country and by PRO. Groups including the Ellen MacArthur Foundation called for EU-harmonised criteria that every PRO must apply. The Act would be a directly applicable regulation, and the proposal had been postponed several times. The specific criteria, timelines and final sector list have not been confirmed, and the 'mandatory' framing is based on the leaked draft rather than verified final text.",
+   "problem": "Eco-modulated fees only change design if the fee gap between 'good' and 'bad' products is large relative to redesign costs, and if the criteria cannot be gamed. Harmonising criteria across PROs and countries trades local flexibility for comparability and lower compliance costs for multinational producers. Critics also argue the overall package is too weak to move material flows. Fee levels, the size of the modulation gap and verification all remain open.",
+   "where_why": "The friction sits at the PRO cost-allocation stage. Collective systems pool costs across producers, which weakens each firm's incentive to redesign: a free-rider problem. Fee modulation is a regulatory patch on that pooled pricing. Three things make it hard. PROs, which are often producer-governed, may have weak incentives to set steep fee differentials. Product attributes are hard to verify, an information asymmetry between producer and PRO. And tying the criteria to ESPR creates dependence on another regulation's timeline.",
+   "stakeholders": [
+    {
+     "name": "Producers and brand owners (packaging, electronics, textiles, vehicles)",
+     "stake": "They face fee changes tied to design choices, and need to decide whether redesign or fee payment is cheaper across many EU markets."
+    },
+    {
+     "name": "Producer responsibility organisations (PROs)",
+     "stake": "They must implement harmonised criteria and cost coverage, which reduces their discretion and raises verification burdens."
+    },
+    {
+     "name": "European Commission and member states",
+     "stake": "They want circularity gains without fragmenting the single market. Long implementation delays have already hurt their credibility."
+    },
+    {
+     "name": "Environmental NGOs (EEB, Ellen MacArthur Foundation)",
+     "stake": "They pushed for harmonised eco-modulation, and see the broader Act as too weak to deliver its promises."
+    },
+    {
+     "name": "Recyclers and reuse operators",
+     "stake": "Their feedstock quality and volumes, and their reuse targets, depend on whether fee signals actually change product design."
+    }
+   ],
+   "hints": [
+    "Model a collective PRO as a mechanism designer that allocates system costs across heterogeneous producers. Ask how steep the fee differential must be to induce design-for-recycling, and compare that with individual producer responsibility.",
+    "Before/after natural experiment: countries whose PROs already eco-modulated (e.g., France) versus those that did not, compared on packaging recyclability or material choices once harmonised criteria bind.",
+    "Puzzle: when the PRO is governed by the very producers it charges, who sets the modulation gap, and does governance structure predict how steep it is?"
+   ],
+   "data_leads": "Published PRO fee schedules (e.g., national packaging PROs' tariff grids by material and recyclability), Eurostat packaging waste statistics, and Mintel GNPD packaging launches to track design changes; US state EPR PRO reports offer a comparison set.",
+   "keywords": [
+    "extended producer responsibility",
+    "packaging regulation",
+    "eco-modulation",
+    "recycled content",
+    "closed-loop supply chain"
+   ],
+   "dataset_candidates": [
+    "Eurostat packaging waste statistics (env_waspac)",
+    "National PRO eco-modulated fee schedules (e.g., France packaging PRO tariff grids)"
+   ],
+   "datasets": [
+    "mintel_gnpd",
+    "state_epr"
+   ],
+   "related": [
+    {
+     "title": "Design Incentives Under Collective Extended Producer Responsibility: A Network Perspective",
+     "journal": "Management Science",
+     "year": 2018,
+     "url": "https://doi.org/10.1287/mnsc.2017.2897",
+     "cites": 113,
+     "why": "Models how cost allocation within a collective EPR network shapes producers' design-for-recyclability incentives, which is exactly the lever eco-modulation targets."
+    },
+    {
+     "title": "Extended Producer Responsibility for E‐Waste: Individual or Collective Producer Responsibility?",
+     "journal": "Production and Operations Management",
+     "year": 2012,
+     "url": "https://doi.org/10.1111/j.1937-5956.2012.01327.x",
+     "cites": 381,
+     "why": "Compares individual and collective producer responsibility for design-for-recovery and competition, a useful benchmark for whether fee modulation can mimic IPR incentives."
+    }
+   ],
+   "url": "https://eeb.org/en/circular-economy-act-proposes-little-action-to-deliver-its-big-promises",
+   "follows": [
+    {
+     "id": "2026-12-15#1",
+     "label": "Dec 15 · EU Commission to propose Circular Economy Act with single market for secondary r"
+    },
+    {
+     "id": "2026-12-05#3",
+     "label": "Dec 5 · Unverified leak: EU Circular Economy Act draft said to include eco-modulated EPR"
+    }
+   ],
+   "source": "ENDS Europe",
+   "date": "Dec 15"
+  },
+  {
+   "candidate_id": 72,
+   "headline": "Container ship on-time arrivals fall to 22% in November 2026, sixth straight monthly decline",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
+   "summary": "Xeneta's November 2026 scorecard puts global on-time arrivals at 22%. That is the lowest since June 2022, 2 points below October and 17 points below the May peak of 39%. Europe–North America on-time arrivals fell 15 points to 37%, and average delay rose from 2.0 to 2.6 days. On-time departures from North European ports fell from 40% to 23%, with Rotterdam, Bremerhaven and Le Havre each between 8% and 14%. Far East–Europe on-time arrivals were just 4%.",
+   "background": "Carriers are moving from Cape of Good Hope diversions back to Suez routings. In the transition, ships returning via Suez arrived at North European terminals at the same time as ships still on the longer Africa route. That bunching congested the terminals, and winter fog in Germany slowed work later in the month. The global average delay barely changed (6.4 days versus 6.5), but the share of ships arriving on time has fallen every month since June. On Far East–Europe, Suez routings are 8.8 days shorter than the Cape routes, but delays on the lane cancel out most of that saving. Delays at US East Coast ports (Savannah, Charleston, New York, Norfolk) averaged 3.2 days. Xeneta reports 20.1% on-time for Far East–North America, and reliability on the Maersk/Hapag-Lloyd Gemini service, marketed on reliability, has reportedly fallen to single digits.",
+   "problem": "Lower reliability means more variable lead times. That forces shippers to hold more safety stock or pay for faster or alternative modes, even when the average transit time improves. The puzzle is that a structurally shorter route (Suez) does not deliver its benefit while the network re-synchronises. The decision at stake is how shippers and carriers should buffer against variability during a network transition.",
+   "where_why": "The problem arises at terminal and port-call level in Northern Europe, and spreads downstream to trans-Atlantic and US East Coast lanes. The underlying friction is a coordination failure during a routing regime change: two vessel flows with different cycle times converge on terminals with fixed berth and yard capacity. Weather shocks add to it. Schedule buffers built for the Cape routing no longer match actual sailing times.",
+   "stakeholders": [
+    {
+     "name": "Shippers (importers, retailers, manufacturers)",
+     "stake": "They face higher safety stock and stockout risk, and need to re-plan lead times."
+    },
+    {
+     "name": "Ocean carriers and alliances (e.g., Maersk/Hapag-Lloyd Gemini)",
+     "stake": "Their reliability-based service promises and pricing power are at risk, and they face rotation-restructuring costs."
+    },
+    {
+     "name": "North European terminal operators (Rotterdam, Bremerhaven, Le Havre)",
+     "stake": "Berth and yard congestion reduces throughput and pushes delays onto vessels."
+    },
+    {
+     "name": "US East Coast ports",
+     "stake": "They inherit bunched arrivals and average 3.2-day delays."
+    }
+   ],
+   "hints": [
+    "Inventory models with stochastic lead times: separate the effect of mean transit time from variance. The Suez return shortens the mean while variance rises.",
+    "Treat the Suez-return transition as an event, and compare lanes by how exposed they were to the routing change using vessel-level arrival data.",
+    "Puzzle: does a reliability-branded alliance lose more customer volume than other carriers when its on-time rate collapses?"
+   ],
+   "data_leads": "Public NOAA AIS vessel tracks for US port arrivals and dwell times; commercial Xeneta/Sea-Intelligence schedule reliability series; Panjiva bills of lading to link shippers to carriers and lanes.",
+   "keywords": [
+    "port congestion",
+    "chokepoint disruption",
+    "inventory management",
+    "dwell time",
+    "slot sharing"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ocean_schedules",
+    "noaa_ais"
+   ],
+   "related": [
+    {
+     "title": "Carrier Portfolio Management for Shipping Seasonal Products",
+     "journal": "Operations Research",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/opre.2017.1616",
+     "cites": 23,
+     "why": "Studies a shipper choosing among vessels with different schedules and rates, which can be extended to schedule unreliability."
+    },
+    {
+     "title": "Just‐in‐time for supply chains in turbulent times",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13979",
+     "cites": 225,
+     "why": "Examines just-in-time versus just-in-case inventory under recurrent disruptions, the trade-off shippers face when reliability falls."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 15"
+  },
+  {
+   "candidate_id": 149,
+   "headline": "Colorado PUC adopts large-load tariff framework requiring data centers to cover their costs and 90% clean new generation",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://coloradonewsline.com/2026/12/15/regulators-data-center-electricity-use/",
+   "summary": "On 11 December 2026 the Colorado Public Utilities Commission adopted a large-load tariff framework in Xcel Energy's case (Proceeding 26AL-0137E, filed April 2026). The framework sets three principles: rates for large customers can't fall below cost of service, those costs can't be shifted onto other customers, and approvals must serve the public interest, including environmental goals. The PUC rejected Xcel's proposed generation and transmission rates as 'significantly too low and potentially misleading'. It also requires at least 90% of new capacity built for data centers to be clean energy. According to Kiowa County Press, which has not been cross-checked, the order raises the generation demand charge to $20.78/kW-month, requires 15-year contracts, and lowers the large-load threshold from 50 MW to 25 MW.",
+   "background": "Utilities are fielding large data-center interconnection requests that may require new generation and transmission. If those loads under-pay, or shrink after the utility has built capacity for them, other ratepayers end up holding stranded costs. States are adopting large-load tariffs that use demand charges, minimum contract terms and size thresholds to price this risk. Colorado's tariff takes effect only once a written order is issued. A working group of Xcel, PUC staff and the Colorado Energy Office has 90 days to work out the details.",
+   "problem": "Regulators must set prices and contract terms that protect existing customers without pushing data centers to other states. The PUC declined to adopt a public benefits charge. Environmental groups say the commission deferred key protections against cost-shifting if data centers close or shrink. The 90% clean-capacity requirement adds a procurement constraint on top of cost recovery.",
+   "where_why": "The problem sits in retail rate design and utility capacity planning, at the point of interconnection and contracting. The frictions are threefold. Load forecasts are uncertain, so utilities commit lumpy, long-lived capacity to speculative demand. Utilities may have misaligned incentives to under-price service in order to win load and grow their rate base. And there is a hold-up problem: once capacity is built, a data center can exit and leave costs with other ratepayers.",
+   "stakeholders": [
+    {
+     "name": "Xcel Energy",
+     "stake": "It wants to attract large loads and recover capital costs, but its proposed rates were rejected as too low."
+    },
+    {
+     "name": "Data center developers",
+     "stake": "Higher demand charges, 15-year commitments and clean-energy requirements raise costs and affect where they choose to locate."
+    },
+    {
+     "name": "Residential and small business ratepayers",
+     "stake": "They are exposed to cost-shifting if large loads under-pay, shrink or close."
+    },
+    {
+     "name": "Environmental groups (SWEEP, Earthjustice)",
+     "stake": "They support the 90% clean requirement but want a public benefits charge and stronger exit protections."
+    },
+    {
+     "name": "Colorado PUC and Colorado Energy Office",
+     "stake": "They must balance economic development, affordability and climate goals in the final working-group terms."
+    }
+   ],
+   "hints": [
+    "Contract design under demand uncertainty: minimum term, take-or-pay and exit fees as screening devices that separate firm loads from speculative ones.",
+    "Cross-state comparison: code large-load tariff features (threshold MW, contract length, demand charge, clean requirement) and relate them to announced data-center projects.",
+    "Notice that lowering the threshold from 50 MW to 25 MW creates a regulatory notch. Look for projects bunching just below it."
+   ],
+   "data_leads": "Public Colorado PUC docket 26AL-0137E and other state PUC large-load filings; EIA-861 utility sales and customer data; LBNL interconnection queue data for regional load and supply context.",
+   "keywords": [
+    "large-load tariffs",
+    "data center electricity demand",
+    "regulatory thresholds",
+    "facility siting",
+    "capacity investment under uncertainty"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "eia861"
+   ],
+   "related": [
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 46,
+     "why": "Analyses how utility tariff structures balance fairness across customer classes and utility finances, a close analogue to pricing large loads without cost-shifting."
+    }
+   ],
+   "url": "https://coloradonewsline.com/2026/12/15/regulators-data-center-electricity-use/",
+   "follows": [],
+   "source": "Colorado Newsline",
+   "date": "Dec 15"
+  },
+  {
+   "candidate_id": 4,
+   "headline": "US signs joint statements with Vietnam and India on tariff deals, but tariff schedules and US concessions remain unclear",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+   "summary": "On 14 December 2026, at the G20 Summit in Miami, the US signed joint statements declaring tariff negotiations with Vietnam and India concluded. Vietnam will reportedly eliminate tariffs on almost all US exports, lift its ban on remanufactured goods and buy $2.6B of US farm goods, but neither document says what the US offers in return. India calls its deal the 'substantial conclusion of the interim stage'. It says the deal gives preferential US tariff treatment to labour-intensive exports such as textiles, apparel, leather, footwear and toys, worth about $30B, and India intends to buy $500B of US goods over five years.",
+   "background": "The Vietnam framework reached more than a year earlier would have capped US tariffs at 20%. Since then, the Supreme Court struck down the IEEPA tariffs that were the core of the US concessions. Before this agreement, Vietnamese goods faced a 12.5% tariff from a Section 301 forced-labor investigation. A 35% duty from a manufacturing-overcapacity investigation was also planned. India's February framework set an 18% reciprocal rate. Neither deal is final, and the figures differ by source: AP cites planned tariffs of 20% on Vietnam and 17% on India.",
+   "problem": "Firms pursuing China+1 sourcing need to know the landed-cost difference between Vietnam, India and other origins. But product-level tariff schedules, timetables and US commitments are unpublished. The legal basis for tariffs has also shifted, from IEEPA to Section 301 investigations. Sourcing commitments made now carry high option value and high regret risk.",
+   "where_why": "The problem sits at the supplier-selection and capacity-commitment stage of global sourcing, especially for apparel, footwear and electronics. The friction is policy uncertainty layered on legal instability. Tariff instruments are being swapped, and deals are announced before their terms are specified. This creates information asymmetry between governments and firms, and encourages wait-and-see behavior.",
+   "stakeholders": [
+    {
+     "name": "US importers and brands sourcing apparel, footwear, toys and electronics",
+     "stake": "They need predictable landed costs to decide whether to shift volumes to Vietnam or India."
+    },
+    {
+     "name": "Vietnamese and Indian exporters",
+     "stake": "They could gain market share if preferential rates materialise, or face 35% or Section 301 duties if they do not."
+    },
+    {
+     "name": "US exporters (agriculture, vehicles, remanufactured goods)",
+     "stake": "They could gain market access from Vietnam's tariff and non-tariff barrier removal and from Indian purchase pledges."
+    },
+    {
+     "name": "US government",
+     "stake": "It is seeking leverage and purchase commitments after losing the IEEPA tariff tool in court."
+    }
+   ],
+   "hints": [
+    "Real-options view of sourcing: how does unresolved tariff uncertainty change the value of waiting versus committing capacity to a new origin?",
+    "Event study around the 14 December joint statements, using bill-of-lading shipment shifts by HS code for the sectors India named as preferential.",
+    "Puzzle: the Supreme Court decision removed the tariff instrument the Vietnam deal was built on. What, then, is an announced but unspecified trade deal still worth to firms?"
+   ],
+   "data_leads": "Public USITC DataWeb and Census USA Trade Online imports by HS line and origin; Federal Register Section 301 notices; Panjiva bill-of-lading data for firm-level supplier shifts.",
+   "keywords": [
+    "supplier diversification",
+    "regulatory uncertainty",
+    "trade diversion",
+    "tariff circumvention",
+    "sourcing restrictions"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usitc_dataweb",
+    "panjiva"
+   ],
+   "related": [
+    {
+     "title": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12350",
+     "cites": 34,
+     "why": "Provides a theoretical framework and data sources for studying how 2025-era tariffs and tariff uncertainty reshape supply chains, directly applicable here."
+    },
+    {
+     "title": "Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12336",
+     "cites": 73,
+     "why": "Empirically tests whether firms diversify or concentrate sourcing in response to policy uncertainty, the core decision these unfinished deals create."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 15"
+  },
+  {
+   "candidate_id": 26,
+   "headline": "SEBI proposes a lighter, standalone regulatory framework for India's ESG rating providers",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/",
+   "summary": "SEBI's consultation paper of 10 December 2026 would move ESG rating providers out from under the credit-rating-agency rules that have covered them since 2023. Under the proposal, SEBI would:\n- merge the two provider categories\n- cut minimum capital sharply\n- remove specialist-staff and board-committee requirements\n- drop the six mandatory products\n- allow providers to use both issuer-pays and subscriber-pays models\n- let providers rate unlisted and supply-chain firms\n- let foreign providers operate via branches or contracts.\nUnsolicited ratings would have to show separate E, S and G scores alongside the overall score. The consultation closes on 24 January 2027.",
+   "background": "Only 19 ESG rating providers are registered with SEBI. The regulator says current rules are onerous for an industry that 'remains at a nascent stage'. Scope would be limited to providers that issue composite ESG scores, excluding pure data providers. ANI reports a Rs 50 lakh net-worth requirement for new applicants, with a phase-in to Rs 1 crore for existing providers; this needs checking against the SEBI paper. ESG-focused mutual funds would have to show ratings from SEBI-registered providers in their monthly portfolio statements, provided those ratings use Indian sustainability data or India-specific factors.",
+   "problem": "Deregulation may increase entry, competition and coverage of unlisted and supply-chain firms. But it may also weaken quality controls and reintroduce issuer-pays conflicts of interest. With only one outstanding rating per company, rating shopping and divergence across providers become central concerns. The trade-off is market development versus rating reliability.",
+   "where_why": "The friction is at the ratings-market level: who pays, who can enter, and what must be disclosed. Issuer-pays creates misaligned incentives. ESG performance is hard to verify, an information asymmetry between rated firms and investors. Lower entry barriers change competitive intensity. Requiring funds to show ratings that use India-specific factors also creates a regulatory nudge toward local methodologies.",
+   "stakeholders": [
+    {
+     "name": "ESG rating providers (domestic and foreign)",
+     "stake": "Lower compliance costs and new business lines (unlisted firms, green debt certification), but more competition."
+    },
+    {
+     "name": "Rated companies, including supply-chain suppliers",
+     "stake": "May face more ratings, possibly unsolicited, with E, S and G scores disclosed."
+    },
+    {
+     "name": "Investors and ESG mutual funds",
+     "stake": "Need reliable, comparable ratings and must disclose them monthly."
+    },
+    {
+     "name": "SEBI",
+     "stake": "Wants a viable ESG ratings market without compromising credibility."
+    }
+   ],
+   "hints": [
+    "Industrial-organisation lens on ratings: compare issuer-pays and subscriber-pays models and rating shopping when only one rating is outstanding per firm.",
+    "If adopted, compare rating dispersion or coverage of Indian firms before and after, using global providers' ratings as a benchmark.",
+    "Puzzle: does allowing providers to rate supply-chain suppliers turn ESG ratings into a supplier-screening tool for Indian buyers?"
+   ],
+   "data_leads": "SEBI's register of ESG rating providers and consultation paper; India BRSR filings for firm ESG data; MSCI or LSEG ESG scores via university access for cross-provider comparisons.",
+   "keywords": [
+    "rating agency regulation",
+    "esg rating disagreement",
+    "conflicts of interest",
+    "fund labeling"
+   ],
+   "dataset_candidates": [
+    "SEBI register of ESG rating providers",
+    "India BRSR (Business Responsibility and Sustainability Reporting) filings"
+   ],
+   "datasets": [
+    "msci_esg",
+    "lseg_esg"
+   ],
+   "related": [
+    {
+     "title": "Investor Reliance on ESG Ratings and Stock Price Performance",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2024.08288",
+     "cites": 33,
+     "why": "Uses a Sustainalytics methodology change as a quasi-experiment to show how investors rely on, and misread, ESG ratings, relevant to SEBI's mandated rating displays for funds."
+    }
+   ],
+   "url": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 15"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 11,
+   "takeaway": "The paper asks how gray marketers affect a firm's information disclosure decisions. Gray marketers buy the focal firm's product in a low-price market and resell it in a high-price one. In a Cournot setting, the authors show the focal firm's disclosure strategy differs from when it faces an 'official' competitor that sources independently.",
+   "connection": "It is relevant to today's tariff story: price gaps across markets created by trade policy are the same arbitrage conditions that sustain gray markets.",
+   "title": "EXPRESS: Disclosure When Competing Against Gray Marketers",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261519137"
+  },
+  {
+   "candidate_id": 4,
+   "takeaway": "The paper examines whether the 2012 Generic Drug User Fee Amendments (GDUFA) weakened FDA scrutiny of applicants' manufacturing and quality-control capabilities. GDUFA succeeded in speeding up generic drug reviews, and the study tests empirically whether that speed came at the cost of manufacturing quality.",
+   "connection": "It shows how to evaluate a regulatory process change empirically for unintended quality effects, a template that fits SEBI's easing of ESG rating rules.",
+   "title": "Promoting Generics: Effects on Pharmaceutical Quality",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2022.03711"
+  }
+ ],
+ "thread_to_pull": "The EU Act, Colorado's tariff and SEBI's proposal all set principles now and leave the details to later: ESPR-linked criteria, a 90-day working group, a consultation. In the trade deals, the US concessions are unspecified. Comparing how firms act during these 'principle-adopted, details-pending' windows (pre-buying, siting, redesign or waiting) could be a common lens. The GDUFA paper is a reminder to also look for unintended quality costs once regulation is relaxed.",
+ "also": [
+  {
+   "title": "The EUDR Starts This Month and Only Lithuania Has Filed Its Laws",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMOWN6YUhEMHNEMGxPeGlJUDZyMFl1M2tORjhMd0twN01vUTk4Nkhrd1ZyLUJBX1dPZzZ1YW1qeG9zaUJzX2FrYlJRRkU4d09VSEFwUmlmZU9pbWRmNGZGWTVOb0xpQQ?oc=5",
+   "source": "Wood Central",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Data center bans can raise power bills and CO2 emissions",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZFRrc09YcDF6WTNWdHVjMkNuRzZKcmJUbkRmd2oxeTEwUWotM0gtcDg3WkxoNkhxakw5dXNKbzVpNW55Zm5CQWg0VzZvOXVicGhHNjdKMWVHay1UOG9QMFRwWlhqa1libVJwbzNEQXhLNmF5eHc?oc=5",
+   "source": "Phys.org",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+   "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+   "source": "Carbon Brief",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Utah sues 25 chemical makers for alleged PFAS contamination",
+   "url": "https://www.manufacturingdive.com/news/utah-pfas-afff-claims-sues-25-entities-3m-qnity-dupont-chemours-carrier/877301/",
+   "source": "Manufacturing Dive",
+   "theme": "Sustainable Operations"
+  },
+  {
+   "title": "BASF & Veolia Move to Close the Battery Metal Refining Gap",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFJpWG1CVXgyT2p3d0FGZGlFbTczTzVJNWZyZ2RULTNKLUQtS1NOY1plcFJXUklrTERlTUM5QzNNTzBabl9ubk5ncTViUjB0THBieTVERGpiRTdtVEREVGtIQ2pfUkRHNXF5eFNFOTY2THJhWEFTeXhSTWNKRnljRm9LczVIUXA4M0tZZE5HdXpySjFHNXFzc2hjTHVlMDBONm04Wk0xNmw0VjM2UjdlQnp3?oc=5",
+   "source": "Battery Technology",
+   "theme": "Critical Minerals & Batteries"
+  }
+ ]
+}

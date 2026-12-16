@@ -349,9 +349,10 @@
   "first_seen": "2026-10-23",
   "items": [
    "2026-10-23#3",
-   "2026-12-05#3"
+   "2026-12-05#3",
+   "2026-12-16#1"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-16"
  },
  "eia weekly retail on-highway diesel prices": {
   "name": "EIA weekly retail on-highway diesel prices",
@@ -2515,5 +2516,29 @@
    "2026-12-15#5"
   ],
   "last_seen": "2026-12-15"
+ },
+ "national pro eco-modulated fee schedules (e.g., france packaging pro tariff grids)": {
+  "name": "National PRO eco-modulated fee schedules (e.g., France packaging PRO tariff grids)",
+  "first_seen": "2026-12-16",
+  "items": [
+   "2026-12-16#1"
+  ],
+  "last_seen": "2026-12-16"
+ },
+ "sebi register of esg rating providers": {
+  "name": "SEBI register of ESG rating providers",
+  "first_seen": "2026-12-16",
+  "items": [
+   "2026-12-16#5"
+  ],
+  "last_seen": "2026-12-16"
+ },
+ "india brsr (business responsibility and sustainability reporting) filings": {
+  "name": "India BRSR (Business Responsibility and Sustainability Reporting) filings",
+  "first_seen": "2026-12-16",
+  "items": [
+   "2026-12-16#5"
+  ],
+  "last_seen": "2026-12-16"
  }
 }

@@ -16,6 +16,13 @@
     "2026-12-15#1"
    ],
    "note": "POLITICO (15 Dec) confirms the Commission was set to present the CEA that day in Strasbourg. It corroborates the draft's single market for secondary raw materials, common EPR rules, mutual recognition of end-of-waste status, and export powers via quotas or licences. Research notes add the Regulatory Scrutiny Board delay, Agence Europe's draft details on EPR scope, marketplace and PRO rules, and Italy's push for export controls; formal adoption is still unconfirmed."
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    "2026-12-16#1"
+   ],
+   "note": "The Commission published the CEA on 15 Dec 2026 as a communication plus four legislative proposals, so the brief moves from 'expected' to 'proposed'. The new EEB-sourced item extends the EPR scope to seven streams (adding plastic fishing gear and vehicles) and describes ESPR-linked fee modulation, both still from the leaked draft. It also reports EEB criticism that the Act 'proposes little action', alongside welcomed e-waste reuse targets and pre-demolition audits."
   }
  ],
  "history": [
@@ -83,93 +90,159 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-15",
+   "brief": {
+    "title": "EU Circular Economy Act: EPR harmonisation and scrap export limits",
+    "summary": "The European Commission is set to present its Circular Economy Act (CEA), a proposed regulation, in Strasbourg on 15 Dec 2026. Drafts seen by POLITICO and Agence Europe show it would harmonise extended producer responsibility (EPR), create a single market for secondary raw materials, and give the Commission powers to restrict exports of metal scrap and of waste rich in critical raw materials. Adoption had not been officially confirmed at the time of writing, and the date was still described as tentative.",
+    "origin": "The Commission says the CEA serves the Competitiveness Compass and Clean Industrial Deal (early 2025) goals: making the EU the world leader on the circular economy by 2030 and doubling the EU circularity rate. A public consultation and call for evidence ran from 1 Aug to 6 Nov 2025. A consultancy reports a closed targeted stakeholder consultation in Dec 2025. On 23 Dec 2025, Communication COM(2025) 805 committed to a CEA in 2026 to create a Single Market for waste and secondary raw materials, and presented short-term 'pilot' measures. The 2026 Commission Work Programme scheduled the proposal for Q3 2026. The EESC issued opinions ahead of the proposal on 17 Jun 2026 (NAT) and 22 Oct 2026 (CCMI, raw materials). Around Oct 2026, more than 40 industry associations called for stronger EPR rules. On 13 Nov 2026, Commissioner Roswall previewed single-point EPR registration. The Regulatory Scrutiny Board then found shortcomings in the impact assessment, and on 24 Nov the date slipped from 2 Dec to 15 Dec.",
+    "causes": "Producers deal with 27 separate EPR and end-of-waste systems, which raises compliance costs and impedes cross-border trade in recycled materials. Demand for secondary materials is weak. The EU wants to cut dependence on China and other suppliers for critical raw materials by recovering them, for example from e-waste. Some member states, led by Italy, want metal scrap kept in the EU. The Commission and EIB estimate the EU's annual circular-economy investment gap at EUR 82 billion. The Act is framed around competitiveness, economic security and a 'level playing field', alongside environmental goals.",
+    "actors": [
+     {
+      "name": "European Commission (Commissioner Roswall; Executive VPs Ribera and Séjourné presenting)",
+      "role": "Drafting and presenting the CEA proposal",
+      "stake": "Simplification and competitiveness, a single market for secondary raw materials, and new powers to control scrap and critical-raw-material waste exports"
+     },
+     {
+      "name": "Producers, brands and packaging industry (EUROPEN and 40+ associations)",
+      "role": "Pay EPR fees in each member state; lobbying for a harmonised EPR framework and a digital one-stop shop",
+      "stake": "Lower multi-country compliance costs; exposure to fees adjusted by environmental criteria"
+     },
+     {
+      "name": "Non-EU sellers and online marketplaces",
+      "role": "Draft would require a single EU representative for non-EU sellers and require marketplaces to collect sellers' EPR compliance information",
+      "stake": "Higher compliance burden versus easier market access; enforcement against free-riders"
+     },
+     {
+      "name": "Member states (Italy and others) and national PROs",
+      "role": "Pushing for scrap export controls at the Competitiveness Council; running national EPR schemes, which the draft would require to be non-profit and producer-controlled",
+      "stake": "Keeping metal feedstock in the EU; control over national schemes versus harmonisation"
+     },
+     {
+      "name": "Waste and recycling sector (e.g. FEAD)",
+      "role": "Tracking the sign-off; affected by end-of-waste mutual recognition and export powers",
+      "stake": "Cross-border movement of materials, export market access and secondary material prices"
+     },
+     {
+      "name": "Environmental NGOs (EEB, Zero Waste Europe, ECOS, RREUSE)",
+      "role": "Advocating for an ambitious Act",
+      "stake": "Embedding circular-economy principles across the whole economy, beyond waste management"
+     },
+     {
+      "name": "European Parliament and Council",
+      "role": "Co-legislators under the ordinary legislative procedure once the proposal is tabled",
+      "stake": "Shaping the final regulation"
+     }
+    ],
+    "status": "The proposal is scheduled for presentation on 15 Dec 2026 in Strasbourg, after slipping from Q3 2026 and then from 2 Dec. Official adoption text was not yet confirmed. Two independent draft accounts (Agence Europe on 4 Dec; POLITICO) describe the following:\n- **End-of-waste:** common EU end-of-waste and by-product criteria, with national or case-by-case fallback decisions logged in a common database and in principle recognised in other member states.\n- **EPR scope:** common EPR rules covering textiles and footwear, batteries, electrical and electronic equipment, packaging and certain single-use plastics.\n- **EPR fees:** financial contributions adjusted by environmental criteria. This partly corroborates earlier reports of eco-modulation.\n- **Registration:** national registers plus a single digital gateway, a single EU representative for non-EU sellers, and marketplace checks on seller compliance.\n- **Export powers:** implementing acts allowing restrictions on exports of ferrous and non-ferrous metal waste and waste rich in critical raw materials, via quotas, export licences or other measures.\nThe earlier '2027' timing attributed to Roswall conflicts with all other sources. It may refer to adoption or entry into force.",
+    "watch": [
+     "Whether the Commission formally adopted the CEA on 15 Dec 2026 or slipped again (check the Commission press corner and the initiative page)",
+     "Whether the final text keeps the environmentally modulated EPR fees and the scrap and critical-raw-material waste export powers, and any first implementing acts on quotas or licences",
+     "Start of Parliament and Council negotiations under the ordinary legislative procedure",
+     "Interaction with the Packaging and Packaging Waste Regulation and other existing EPR laws the CEA would harmonise"
+    ],
+    "research": [
+     {
+      "question": "How would EU export restrictions on ferrous and non-ferrous scrap affect EU scrap prices, recycler margins, trade diversion and the secondary-feedstock share of EU metal producers?",
+      "shock": "Tabling of the CEA (15 Dec 2026), and later the adoption of implementing acts imposing quotas or licences",
+      "data": "Eurostat Comext trade by HS code (7204 ferrous scrap, 7602 aluminium scrap), scrap price indices, producer disclosures; event study around the proposal date"
+     },
+     {
+      "question": "Do EPR fees modulated by environmental criteria change product and packaging design (recyclability, recycled content), and how should fee schedules be designed when producers face 27 harmonised schemes?",
+      "shock": "CEA-mandated fee modulation, compared with pre-existing national schemes",
+      "data": "National PRO fee schedules, packaging composition data, product ecodesign data; also suited to analytical modelling of producer design responses"
+     },
+     {
+      "question": "How costly is EPR fragmentation, and does a single digital gateway plus marketplace compliance checks change cross-border and non-EU seller entry and compliance?",
+      "shock": "Implementation of the single gateway, single-representative and marketplace obligations",
+      "data": "National EPR registers, PRO membership counts, marketplace seller data, cross-border e-commerce statistics"
+     }
+    ]
+   }
   }
  ],
  "brief": {
   "title": "EU Circular Economy Act: EPR harmonisation and scrap export limits",
-  "summary": "The European Commission is set to present its Circular Economy Act (CEA), a proposed regulation, in Strasbourg on 15 Dec 2026. Drafts seen by POLITICO and Agence Europe show it would harmonise extended producer responsibility (EPR), create a single market for secondary raw materials, and give the Commission powers to restrict exports of metal scrap and of waste rich in critical raw materials. Adoption had not been officially confirmed at the time of writing, and the date was still described as tentative.",
-  "origin": "The Commission says the CEA serves the Competitiveness Compass and Clean Industrial Deal (early 2025) goals: making the EU the world leader on the circular economy by 2030 and doubling the EU circularity rate. A public consultation and call for evidence ran from 1 Aug to 6 Nov 2025. A consultancy reports a closed targeted stakeholder consultation in Dec 2025. On 23 Dec 2025, Communication COM(2025) 805 committed to a CEA in 2026 to create a Single Market for waste and secondary raw materials, and presented short-term 'pilot' measures. The 2026 Commission Work Programme scheduled the proposal for Q3 2026. The EESC issued opinions ahead of the proposal on 17 Jun 2026 (NAT) and 22 Oct 2026 (CCMI, raw materials). Around Oct 2026, more than 40 industry associations called for stronger EPR rules. On 13 Nov 2026, Commissioner Roswall previewed single-point EPR registration. The Regulatory Scrutiny Board then found shortcomings in the impact assessment, and on 24 Nov the date slipped from 2 Dec to 15 Dec.",
-  "causes": "Producers deal with 27 separate EPR and end-of-waste systems, which raises compliance costs and impedes cross-border trade in recycled materials. Demand for secondary materials is weak. The EU wants to cut dependence on China and other suppliers for critical raw materials by recovering them, for example from e-waste. Some member states, led by Italy, want metal scrap kept in the EU. The Commission and EIB estimate the EU's annual circular-economy investment gap at EUR 82 billion. The Act is framed around competitiveness, economic security and a 'level playing field', alongside environmental goals.",
+  "summary": "The European Commission published its Circular Economy Act (CEA) package on 15 Dec 2026. It comprises a communication and four legislative proposals: the CEA regulation, a separate WEEE regulation, a recast landfill directive and an extractive-waste directive amendment. The package would harmonise extended producer responsibility (EPR), create a single market for secondary raw materials and give the Commission powers to restrict scrap and critical-raw-material waste exports. It now goes to Parliament and Council.",
+  "origin": "The CEA was promised under the EU's Competitiveness Compass and Clean Industrial Deal (early 2025; dates unverified). It aims to make at least 24% of EU materials circular by 2030. A Have Your Say consultation closed on 6 Nov 2025, and the EEB criticised a gap between resilience promises and a focus on technical recycling fixes. On 23 Dec 2025, Communication COM(2025) 805 committed to a 2026 CEA. In mid-2026 the EEB warned that key elements were missing.\n\nAutumn 2026 events:\n- **9 Oct:** an Austrian note backed by Czechia and Estonia asked for a single EU-wide EPR entry point, citing costs to small cross-border sellers under the Packaging Regulation (EU) 2025/40.\n- **12 Oct:** the Environment Council split on easing packaging EPR, and Roswall pointed to the CEA as the vehicle.\n- **13 Nov:** in Wuppertal, Roswall promised one-time registration and reporting through a single representative and single point of entry.\n- **Delay:** the Regulatory Scrutiny Board flagged impact-assessment shortcomings, and the date slipped from 2 Dec to 15 Dec.\n- **Early Dec:** leaked drafts were reported by Agence Europe (4 Dec) and POLITICO.",
+  "causes": "The EU imports over 60% of its critical raw materials (about 90% for rare earths), while around 30% of its waste is still landfilled. Producers face 27 separate EPR and end-of-waste regimes, which raises compliance costs and hampers cross-border trade in recycled materials. Demand for secondary materials is weak; WRI says Europe can't recycle its way to circularity without buyers. Simplification politics (small-seller EPR burdens) and some member states' wish to keep metal scrap in the EU also push the Act. It is framed around competitiveness, economic security and simplification rather than an environmental legal basis.",
   "actors": [
    {
-    "name": "European Commission (Commissioner Roswall; Executive VPs Ribera and Séjourné presenting)",
-    "role": "Drafting and presenting the CEA proposal",
-    "stake": "Simplification and competitiveness, a single market for secondary raw materials, and new powers to control scrap and critical-raw-material waste exports"
+    "name": "European Commission (Commissioner Roswall; EVPs Ribera and Séjourné)",
+    "role": "Proposed the CEA package on 15 Dec 2026",
+    "stake": "Simplification and competitiveness, critical-raw-material security, new discretionary powers over scrap exports. Claims €3.8bn/yr business savings and 280,000 t/yr extra CRM recovery."
    },
    {
-    "name": "Producers, brands and packaging industry (EUROPEN and 40+ associations)",
-    "role": "Pay EPR fees in each member state; lobbying for a harmonised EPR framework and a digital one-stop shop",
-    "stake": "Lower multi-country compliance costs; exposure to fees adjusted by environmental criteria"
+    "name": "Producers, brands and platforms (e.g. IKEA, H&M, Philips; plastics makers; non-EU sellers and marketplaces)",
+    "role": "Pay EPR fees across member states; subject to harmonised rules and a digital single entry point",
+    "stake": "Lower multi-country compliance costs, exposure to environmentally modulated fees. Plastics makers warn that recycling capacity is closing."
    },
    {
-    "name": "Non-EU sellers and online marketplaces",
-    "role": "Draft would require a single EU representative for non-EU sellers and require marketplaces to collect sellers' EPR compliance information",
-    "stake": "Higher compliance burden versus easier market access; enforcement against free-riders"
+    "name": "Member states (Austria, Czechia, Estonia; Luxembourg; Italy and others)",
+    "role": "Council co-legislators; run national EPR schemes",
+    "stake": "Lighter small-producer burdens versus preserving national EPR systems; keeping metal feedstock in the EU"
    },
    {
-    "name": "Member states (Italy and others) and national PROs",
-    "role": "Pushing for scrap export controls at the Competitiveness Council; running national EPR schemes, which the draft would require to be non-profit and producer-controlled",
-    "stake": "Keeping metal feedstock in the EU; control over national schemes versus harmonisation"
+    "name": "Producer responsibility organisations and the waste/recycling sector (e.g. WEEE Forum)",
+    "role": "Would have to modulate fees by environmental performance; affected by end-of-waste mutual recognition and export powers",
+    "stake": "Governance and cost-coverage rules, cross-border material flows, export access and secondary material prices"
    },
    {
-    "name": "Waste and recycling sector (e.g. FEAD)",
-    "role": "Tracking the sign-off; affected by end-of-waste mutual recognition and export powers",
-    "stake": "Cross-border movement of materials, export market access and secondary material prices"
-   },
-   {
-    "name": "Environmental NGOs (EEB, Zero Waste Europe, ECOS, RREUSE)",
-    "role": "Advocating for an ambitious Act",
-    "stake": "Embedding circular-economy principles across the whole economy, beyond waste management"
+    "name": "Environmental NGOs (EEB) and WRI",
+    "role": "Critiquing and shaping the proposal",
+    "stake": "EEB says the Act 'proposes little action' and wants prevention, reuse and repair targets, but welcomes eco-modulation consistency. WRI stresses demand-side markets."
    },
    {
     "name": "European Parliament and Council",
-    "role": "Co-legislators under the ordinary legislative procedure once the proposal is tabled",
-    "stake": "Shaping the final regulation"
+    "role": "Co-legislators under the ordinary legislative procedure",
+    "stake": "Shaping the final regulations and directives"
    }
   ],
-  "status": "The proposal is scheduled for presentation on 15 Dec 2026 in Strasbourg, after slipping from Q3 2026 and then from 2 Dec. Official adoption text was not yet confirmed. Two independent draft accounts (Agence Europe on 4 Dec; POLITICO) describe the following:\n- **End-of-waste:** common EU end-of-waste and by-product criteria, with national or case-by-case fallback decisions logged in a common database and in principle recognised in other member states.\n- **EPR scope:** common EPR rules covering textiles and footwear, batteries, electrical and electronic equipment, packaging and certain single-use plastics.\n- **EPR fees:** financial contributions adjusted by environmental criteria. This partly corroborates earlier reports of eco-modulation.\n- **Registration:** national registers plus a single digital gateway, a single EU representative for non-EU sellers, and marketplace checks on seller compliance.\n- **Export powers:** implementing acts allowing restrictions on exports of ferrous and non-ferrous metal waste and waste rich in critical raw materials, via quotas, export licences or other measures.\nThe earlier '2027' timing attributed to Roswall conflicts with all other sources. It may refer to adoption or entry into force.",
+  "status": "**Adopted as a proposal on 15 Dec 2026; not yet law.** The package contains:\n- the CEA regulation and annexes, with an impact assessment\n- a separate WEEE regulation\n- a recast landfill directive\n- an extractive-waste directive amendment\n\nPer the leaked 3 Dec draft (reported by the EEB; not yet checked against the final text):\n- **EPR scope:** common rules for seven streams: textiles and footwear, batteries, EEE, single-use plastics, plastic fishing gear, packaging and vehicles.\n- **Eco-modulation:** PROs would adjust fees by environmental performance using 'objective, verifiable, transparent and non-discriminatory' criteria linked to ESPR product aspects.\n- **Other EPR elements:** rules on cost coverage and governance, separate preparing-for-reuse targets for e-waste, and mandatory pre-demolition audits.\n- **Registration:** a digital single entry point, reportedly 24 months after entry into force.\n\nOther confirmed or reported features:\n- **Export powers:** discretionary Commission powers to limit exports of metal waste and CRM-rich waste, e.g. via quotas or licences. Triggers and procedure are still to be read in the final text.\n- **Single market:** common end-of-waste rules with mutual recognition.\n- **Authorised representative:** the package builds on the environmental omnibus deal, which suspended the authorised-representative requirement.",
   "watch": [
-   "Whether the Commission formally adopted the CEA on 15 Dec 2026 or slipped again (check the Commission press corner and the initiative page)",
-   "Whether the final text keeps the environmentally modulated EPR fees and the scrap and critical-raw-material waste export powers, and any first implementing acts on quotas or licences",
-   "Start of Parliament and Council negotiations under the ordinary legislative procedure",
-   "Interaction with the Packaging and Packaging Waste Regulation and other existing EPR laws the CEA would harmonise"
+   "Close reading of the final regulation text: whether eco-modulation is binding and harmonised as in the leak, and the triggers and procedure for scrap/CRM export restrictions",
+   "Parliament committee assignment and Council working-party start under the ordinary legislative procedure (2027)",
+   "Industry reactions on scrap curbs (steelmakers vs scrap recyclers) and any first implementing acts on quotas or licences once adopted",
+   "Interaction with the Packaging Regulation (EU) 2025/40, textile EPR (applying from Apr 2028 per one source) and the new WEEE regulation"
   ],
   "research": [
    {
-    "question": "How would EU export restrictions on ferrous and non-ferrous scrap affect EU scrap prices, recycler margins, trade diversion and the secondary-feedstock share of EU metal producers?",
-    "shock": "Tabling of the CEA (15 Dec 2026), and later the adoption of implementing acts imposing quotas or licences",
-    "data": "Eurostat Comext trade by HS code (7204 ferrous scrap, 7602 aluminium scrap), scrap price indices, producer disclosures; event study around the proposal date"
+    "question": "How would EU export restrictions on ferrous, non-ferrous and CRM-rich scrap affect EU scrap prices, recycler margins, trade diversion and the secondary-feedstock share of EU metal producers?",
+    "shock": "CEA proposal on 15 Dec 2026 (announcement effect); later implementing acts imposing quotas or licences",
+    "data": "Eurostat Comext by HS code (7204, 7602, etc.), scrap price indices, listed steel/aluminium and recycler stock returns (event study), producer disclosures"
    },
    {
-    "question": "Do EPR fees modulated by environmental criteria change product and packaging design (recyclability, recycled content), and how should fee schedules be designed when producers face 27 harmonised schemes?",
-    "shock": "CEA-mandated fee modulation, compared with pre-existing national schemes",
-    "data": "National PRO fee schedules, packaging composition data, product ecodesign data; also suited to analytical modelling of producer design responses"
+    "question": "Does harmonised, ESPR-linked EPR fee eco-modulation change product and packaging design (recyclability, recycled content, durability), and how should PROs design fee schedules across seven streams?",
+    "shock": "CEA-mandated eco-modulation compared with pre-existing heterogeneous national schemes",
+    "data": "National PRO fee schedules across countries and streams, packaging composition data, ESPR product data; analytical modelling of producer design responses to modulated fees"
    },
    {
-    "question": "How costly is EPR fragmentation, and does a single digital gateway plus marketplace compliance checks change cross-border and non-EU seller entry and compliance?",
-    "shock": "Implementation of the single gateway, single-representative and marketplace obligations",
-    "data": "National EPR registers, PRO membership counts, marketplace seller data, cross-border e-commerce statistics"
+    "question": "How costly is EPR fragmentation for small and cross-border sellers, and does a digital single entry point change entry, registration and compliance?",
+    "shock": "Single entry point roll-out (reportedly 24 months after entry into force); omnibus suspension of the authorised-representative requirement",
+    "data": "National EPR registers, PRO membership counts, marketplace seller data, cross-border e-commerce statistics, the Commission impact assessment"
    }
   ]
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   "2026-11-14#4",
   "2026-12-05#3",
-  "2026-12-15#1"
+  "2026-12-15#1",
+  "2026-12-16#1"
  ],
  "sources": [
+  "https://environment.ec.europa.eu/publications/circular-economy-act_en",
+  "https://agenceurope.eu/en/bulletin/article/14004/1/european-commission-focuses-on-recycling-to-secure-supplies-of-critical-raw-materials",
+  "https://www.byteseu.com/2591557/",
+  "https://www.yahoo.com/news/articles/european-commission-seeks-input-circular-203541357.html",
+  "https://therecycler.com/posts/circular-economy-act-faces-scrutiny/",
+  "https://wasteculture.com/news/3560/Commissions-Circular-Economy-Act-risks-missing-the-point-EEB-warns-and-the-clock-is-ticking.html",
+  "https://data.consilium.europa.eu/doc/document/ST-14126-2026-INIT/en/pdf",
+  "https://agenceurope.eu/en/bulletin/article/13958/12/environment-ministers-divided-over-how-to-ease-extended-producer-responsibility-obligations-for-small-packaging-sellers",
+  "https://agenceurope.eu/en/bulletin/article/13981/14/european-commission-seeks-to-ease-movement-of-recycled-materials-within-eu",
   "https://www.euwid-recycling.com/news/policy/european-commission-postpones-publication-of-circular-economy-act-again-241126/",
   "https://agenceurope.eu/en/bulletin/article/13997/5/european-commission-to-propose-legislation-to-facilitate-circulation-of-recycled-materials",
-  "https://agenceurope.eu/en/bulletin/article/13981/14/european-commission-seeks-to-ease-movement-of-recycled-materials-within-eu",
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=COM:2025:805:FIN",
-  "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-circular-economy-act",
-  "https://environment.ec.europa.eu/news/commission-launches-consultation-upcoming-circular-economy-act-2025-08-01_en",
-  "https://sustainablefutures.linklaters.com/post/102kz6n/european-commission-consults-on-the-circular-economy-act",
-  "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14812-Circular-Economy-Act",
-  "https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/circular-economy-act",
-  "https://packagingeurope.com/news/circular-economy-act-must-strengthen-eus-epr-framework-say-industry-voices/14798.article",
-  "https://packagingeurope.com/news/public-consultation-and-call-for-evidence-launched-for-circular-economy-act/13161.article",
-  "https://publyon.com/eu-circular-economy-act-how-will-it-shape-the-future-of-the-eu-and-your-business/"
+  "https://dontwasteit.hu/en/circular-economy-act-draft-leak/"
  ]
 }
