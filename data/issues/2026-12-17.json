@@ -1,0 +1,379 @@
+{
+ "intro": "Today's issue leans on the grid. PJM warns it may have to curtail data centers to keep D.C.-area homes powered next summer, and Georgia shifts more fuel costs onto large loads. Also: Stellantis schedules rolling idlings across its North American plants, KPMG quantifies a widening Scope 3 disclosure gap between Europe and the US, and CBP lifts its forced-labor ban on Giant bicycles after remediation.",
+ "items": [
+  {
+   "candidate_id": 140,
+   "headline": "PJM says cutting power to data centers may be needed to avoid summer rolling outages in the D.C. region",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.washingtontimes.com/news/2026/dec/16/cutting-power-data-centers-may-way-prevent-rolling-outages-summer/",
+   "summary": "On Dec. 16, 2026, PJM, the largest US grid operator, said it may have to cut power to data centers during next summer's hottest days. Otherwise it could face rolling outages for residential customers in parts of Maryland, northern Virginia and Washington, D.C. The warning came as PJM completed another capacity auction. Consumer advocates from five states (Delaware, Illinois, Maryland, Ohio, Pennsylvania) said the auction would add $5 billion to $10 billion to regular customers' bills.",
+   "background": "PJM serves 65 million people from the mid-Atlantic to Illinois. It has struggled more than any other US grid operator to keep pace with data-center load growth, and northern Virginia is the world's largest data-center market. The stopgaps so far are two Department of Energy actions. One ordered power plants to keep running past their retirement dates. The other gave PJM temporary authority to take data centers and other major users off the grid in emergencies, which PJM has not yet used. Data centers typically switch to backup diesel generators when they lose grid power.",
+   "problem": "The core question is who bears scarcity when supply cannot meet peak demand: residential customers through rolling outages, or large loads through curtailment. Curtailment shifts data centers onto diesel backup, which raises emissions and creates political risk. PJM's CEO noted that a future administration might be less friendly to this approach. CEO David Mills also rejected calls to delay the auction or limit it to non-data-center demand, which leaves the cost of new load spread across all ratepayers.",
+   "where_why": "The problem sits at the boundary between capacity planning and real-time reliability in a wholesale market. Fast-growing large loads arrive faster than generation can be built. Emergency curtailment authority exists but is temporary and untested. Pricing does not separate firm load from flexible load, so the costs of reliability spill onto residential bills. The friction comes from three things: a capacity shortfall, regulatory uncertainty over emergency powers, and misaligned incentives between data-center developers and incumbent ratepayers.",
+   "stakeholders": [
+    {
+     "name": "PJM Interconnection",
+     "stake": "Avoid rolling outages and keep its auction design legitimate amid political pressure."
+    },
+    {
+     "name": "Data-center operators in northern Virginia",
+     "stake": "Risk curtailment and costly diesel operation; want firm, reliable supply."
+    },
+    {
+     "name": "Residential customers in MD, VA, D.C.",
+     "stake": "Face possible rolling outages and $5B to $10B in added bills, per consumer advocates."
+    },
+    {
+     "name": "US Department of Energy",
+     "stake": "Its emergency orders (delayed plant retirements, curtailment authority) are currently propping up reliability."
+    },
+    {
+     "name": "State consumer advocates (DE, IL, MD, OH, PA)",
+     "stake": "Want to shield regular ratepayers from data-center-driven capacity costs."
+    }
+   ],
+   "hints": [
+    "Interruptible-load contracts and priority service: how would you price the option to curtail a data center versus a household?",
+    "Compare who is curtailed first under emergency authority with who pays under capacity-market cost allocation. Is the incidence consistent?",
+    "Diesel backup turns grid curtailment into on-site emissions. A lifecycle or marginal-emissions lens could change the welfare ranking of options."
+   ],
+   "data_leads": "PJM Data Miner and capacity auction results; EIA-930 hourly load for the PJM/Dominion zones; FERC eLibrary filings on PJM large-load rules; EIA-860 for delayed retirements.",
+   "keywords": [
+    "data center electricity demand",
+    "interruptible load",
+    "demand response",
+    "capacity markets",
+    "grid reliability standards"
+   ],
+   "dataset_candidates": [
+    "DOE Federal Power Act Section 202(c) emergency orders"
+   ],
+   "datasets": [
+    "pjm_data",
+    "eia930"
+   ],
+   "related": [
+    {
+     "title": "A Deep Demand Response Program for Local Electricity Systems",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251363654",
+     "cites": 5,
+     "why": "Models how a utility can design demand-response programs to exploit load flexibility, a starting point for thinking about large-load curtailment as a reliability resource."
+    },
+    {
+     "title": "Electricity Time‐of‐Use Tariff with Stochastic Demand",
+     "journal": "Production and Operations Management",
+     "year": 2017,
+     "url": "https://doi.org/10.1111/poms.12610",
+     "cites": 65,
+     "why": "Analyzes time-of-use versus flat tariffs under stochastic demand, relevant to pricing peak-period consumption by large loads."
+    }
+   ],
+   "url": "https://www.washingtontimes.com/news/2026/dec/16/cutting-power-data-centers-may-way-prevent-rolling-outages-summer/",
+   "follows": [],
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "date": "Dec 17"
+  },
+  {
+   "candidate_id": 15,
+   "headline": "Georgia PSC makes large-load customers such as data centers pay more of the fuel costs they cause",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+   "summary": "On Dec. 15, 2026, the Georgia Public Service Commission approved a stipulated agreement with Georgia Power. It requires the utility's largest customers, such as data centers, to pay for more of the fuel costs they cause. Base rates stay frozen through at least 2028, so the change works through fuel cost recovery rather than base rates. The Southern Environmental Law Center expects it to lower fuel charges for everyday Georgians.",
+   "background": "In May, PSC staff and Georgia Power agreed to a review of how the utility credits real-time pricing revenue to fuel cost recovery. Tuesday's approval concludes that review. SELC, representing Georgia Interfaith Power & Light, says the decision changes Georgia Power's accounting practices for these costs. The May agreement also lets Georgia Power accumulate a regulatory asset to recover in its next rate case.",
+   "problem": "The decision is a cost-allocation choice: how much of the marginal fuel cost from large new loads is charged to those loads versus socialized across all customers. No dollar figure for the cost shift or the residential bill reduction has been reported. Who ultimately pays the regulatory asset is unresolved, and advocates are still waiting for a full rate case.",
+   "where_why": "The issue arises in retail rate design, specifically the fuel-cost recovery clause and how real-time pricing revenue from large customers is credited. With base rates frozen, the fuel clause becomes the main lever for reallocating costs. The friction is an information and accounting problem: attributing marginal fuel costs to specific customer classes is contestable. Regulators, the utility and advocates also have conflicting interests over cross-subsidies.",
+   "stakeholders": [
+    {
+     "name": "Georgia Power",
+     "stake": "Recover costs, including a deferred regulatory asset, while continuing to attract large loads."
+    },
+    {
+     "name": "Data centers and other large-load customers",
+     "stake": "Higher effective energy costs in Georgia, which may influence siting decisions."
+    },
+    {
+     "name": "Residential customers / SELC and Georgia Interfaith Power & Light",
+     "stake": "Expect lower fuel charges; want a full rate case."
+    },
+    {
+     "name": "Georgia PSC",
+     "stake": "Balance economic development against protecting ratepayers from cross-subsidies."
+    }
+   ],
+   "hints": [
+    "Treat this as a state-level cost-allocation shock and compare it with large-load tariff changes in other states for data-center siting responses.",
+    "The regulatory-asset deferral means the incidence of costs plays out over time. Who pays later may differ from who pays now.",
+    "Real-time pricing for large customers: how should its revenue be credited when those customers drive marginal fuel burn?"
+   ],
+   "data_leads": "Georgia PSC docket filings on fuel cost recovery; EIA-861 sales and revenue by customer class for Georgia Power; EIA-923 fuel costs by plant.",
+   "keywords": [
+    "large-load tariffs",
+    "data center electricity demand",
+    "cost pass-through",
+    "facility siting"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "eia861"
+   ],
+   "related": [
+    {
+     "title": "Net-Metered Distributed Renewable Energy: A Peril for Utilities?",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3854",
+     "cites": 73,
+     "why": "Studies how a rate policy (net metering) shifts costs and profits between utilities and customer groups, a useful analytical template for large-load cost allocation."
+    }
+   ],
+   "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+   "follows": [],
+   "source": "Utility Dive",
+   "date": "Dec 16"
+  },
+  {
+   "candidate_id": 2,
+   "headline": "Stellantis to idle all 11 North American assembly plants (9 sites) intermittently through Q1 2027",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
+   "summary": "On Dec. 14, 2026, Stellantis said it will idle North American plants on and off through Q1 2027, with stoppages of one to eight weeks and matching adjustments in stamping and powertrain. The schedule covers all 11 active assembly plants across nine sites, because the Saltillo, Mexico, complex counts as three plants. Windsor Assembly faces the longest downtime: most of January plus half of February and half of March.",
+   "background": "The idlings are tied to the FaSTLAne 2030 plan under CEO Antonio Filosa, which targets 80% North American plant utilization by 2030. Q3 inventory was 368,000 units, or 84 days of supply, down from 92 days in June, against a year-end target of 320,000 to 350,000 units. Q3 North American shipments fell 47,000 units (12%) year over year. Jefferson, Sterling Heights and all three Saltillo plants go down the week of Jan. 4. Mack faces six weeks of downtime, and Toluca four weeks in January and two in February.",
+   "problem": "Stellantis is cutting production to work down excess finished-goods inventory and raise utilization. That creates labor and supplier spillovers. Unifor warned that lower volumes could jeopardize Windsor's third shift. Stellantis says any downtime after January could still change, which leaves workers and suppliers facing uncertainty.",
+   "where_why": "The mismatch sits at the assembly stage, between production plans and realized demand. It propagates upstream to stamping, powertrain and parts suppliers. The friction is a capacity sized for higher volumes than current demand supports, combined with inventory overhang. Temporary idling is a lumpy, reversible capacity decision taken under demand uncertainty.",
+   "stakeholders": [
+    {
+     "name": "Stellantis",
+     "stake": "Reduce days of supply toward its target and reach 80% utilization without permanent closures."
+    },
+    {
+     "name": "Unifor and UAW-represented workers",
+     "stake": "Lost shifts; Windsor's third shift is at risk."
+    },
+    {
+     "name": "Tier-1 and tier-2 suppliers",
+     "stake": "Volatile order volumes, with schedules uncertain after January."
+    },
+    {
+     "name": "Dealers",
+     "stake": "Inventory levels and model availability."
+    }
+   ],
+   "hints": [
+    "Production smoothing versus chasing demand: rolling idlings are a natural case for bullwhip and capacity-flexibility models.",
+    "Compare days of supply across OEMs, as in the Toyota-versus-GM literature, to ask whether inventory gaps reflect structural differences or temporary shocks.",
+    "Staggered, plant-specific shutdown dates offer variation for tracing upstream supplier impacts."
+   ],
+   "data_leads": "Stellantis SEC filings and earnings call transcripts for inventory and shipment data; Federal Reserve G.17 motor vehicle assemblies; BTS TransBorder for Mexico/Canada parts flows.",
+   "keywords": [
+    "capacity utilization",
+    "inventory management",
+    "production smoothing",
+    "labor disruption"
+   ],
+   "dataset_candidates": [
+    "Federal Reserve G.17 motor vehicle assemblies series"
+   ],
+   "datasets": [
+    "sec_edgar",
+    "bts_transborder"
+   ],
+   "related": [
+    {
+     "title": "Drivers of Finished-Goods Inventory in the U.S. Automobile Industry",
+     "journal": "Management Science",
+     "year": 2009,
+     "url": "https://doi.org/10.1287/mnsc.1090.1095",
+     "cites": 190,
+     "why": "Empirically explains differences in finished-vehicle days of supply across US automakers, directly relevant to Stellantis's 84-day inventory problem."
+    },
+    {
+     "title": "Lumpy Capacity Investment and Disinvestment Dynamics",
+     "journal": "Operations Research",
+     "year": 2010,
+     "url": "https://doi.org/10.1287/opre.1100.0823",
+     "cites": 69,
+     "why": "Models lumpy capacity investment and disinvestment in oligopoly, a lens for idling versus closing plants."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 16"
+  },
+  {
+   "candidate_id": 8,
+   "headline": "KPMG: 76% of the world's largest firms disclose Scope 3, but US lags at 70% of top 100",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/",
+   "summary": "KPMG's biennial survey of more than 5,500 large companies, released Dec. 8, 2026, finds sustainability reporting up 4 points in two years, to 83%. Among firms that report on sustainability, 76% of the global 250 largest companies (G250) and 73% of the top 100 firms in each country (N100) publish Scope 3 data. Europe leads at 86%. In the US, 99% of the top 100 report on sustainability but only 70% include Scope 3, trailing Canada, Brazil, Uruguay and Peru.",
+   "background": "The survey covers the top 100 companies in each of 55 countries plus the G250, and has been tracked since 1993, when the reporting rate was 12%. Sustainability reporting in Europe rose 8 points since 2024, to 86%, likely due to the EU's CSRD. Reporting in the Americas peaked in 2017 and is now 72%, and only 30% of the top 100 companies per country there are required to report. Use of double materiality reached 77% of the G250 (+27 points), 63% of the N100 (+21 points) and 55% in the Americas (up from 40%).",
+   "problem": "Disclosure is diverging by regulatory regime. The survey counts whether firms disclose, not the quality of the Scope 3 data. Other coverage notes that most reporters focus on supplier data rather than emissions from product use or disposal, so high disclosure rates may mask incomplete coverage of the value chain.",
+   "where_why": "The gap arises at the reporting stage and traces back to regulatory constraints. Mandates like CSRD push European firms to disclose, while US firms largely disclose voluntarily. Scope 3 also depends on supplier data, which creates information asymmetry and measurement cost along multi-tier supply chains.",
+   "stakeholders": [
+    {
+     "name": "Large US firms",
+     "stake": "Choose whether to bear Scope 3 measurement costs absent a mandate."
+    },
+    {
+     "name": "EU regulators (CSRD)",
+     "stake": "Drive comparable value-chain disclosure."
+    },
+    {
+     "name": "Suppliers",
+     "stake": "Face data requests from disclosing customers."
+    },
+    {
+     "name": "Investors and ratings providers",
+     "stake": "Need comparable, credible Scope 3 data."
+    }
+   ],
+   "hints": [
+    "Mandatory versus voluntary regimes: the Europe/US split invites a difference-in-differences framing around CSRD.",
+    "Separate disclosure incidence from disclosure quality by checking which Scope 3 categories are covered.",
+    "Does customer Scope 3 disclosure propagate measurement or abatement to suppliers?"
+   ],
+   "data_leads": "CDP climate and supply chain responses for Scope 3 category coverage; SEC EDGAR 10-K climate text; the KPMG Survey of Sustainability Reporting country-level rates.",
+   "keywords": [
+    "scope 3 disclosure",
+    "mandatory climate reporting",
+    "materiality assessment",
+    "supplier emissions"
+   ],
+   "dataset_candidates": [
+    "KPMG Survey of Sustainability Reporting (biennial)"
+   ],
+   "datasets": [
+    "cdp",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Supply Chain Carbon Footprinting and Climate Change Disclosures of Global Firms",
+     "journal": "Production and Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1111/poms.13421",
+     "cites": 151,
+     "why": "Studies how supply chain carbon footprinting changed the content of global firms' climate disclosures, directly linked to the Scope 3 disclosure trend."
+    },
+    {
+     "title": "Are Firms Voluntarily Disclosing Emissions Greener?",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251318917",
+     "cites": 44,
+     "why": "Finds that voluntary disclosers have lower Scope 1 but higher upstream Scope 3 emissions, relevant to the gap between voluntary and mandatory disclosure."
+    }
+   ],
+   "url": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/",
+   "follows": [],
+   "source": "ESG Dive",
+   "date": "Dec 16"
+  },
+  {
+   "candidate_id": 166,
+   "headline": "CBP lifts forced-labor import ban on Giant bicycles after remediation; $112M+ repayment figure's attribution unclear",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.pinkbike.com/news/us-lifts-import-ban-on-giant-bicycles-after-112-million-in-worker-reimbursements.html",
+   "summary": "US Customs and Border Protection lifted the import ban it imposed on Giant Group in September 2025 over alleged forced labor at Giant's Taiwan factories. From Dec. 16, 2026, Giant bikes, parts and accessories can enter the US if otherwise compliant. CBP cited repayments of withheld wages and recruitment fees of more than $112 million. Pinkbike and Bicycle Retailer attribute that sum to Giant, while Slowtwitch reads it as CBP's forced-labor enforcement total, with Giant's share unspecified.",
+   "background": "Giant's reforms include a Zero Recruitment Fee Policy, retroactive compensation for former migrant workers, new worker housing and an independent auditor. Giant reported the reforms cost NT$80 million (about $2.5 million) in Q1 2026, and Bicycle Retailer says the total cost to Giant is unclear. The problems were exposed by journalist Peter Bengtsen's reporting. Giant's Taiwan factory also makes bikes for other brands, including Scott USA.",
+   "problem": "Import bans are meant to force remediation, but what counts as sufficient remediation, and what it costs, is opaque. Here even the headline repayment figure is disputed. The ban also affected other brands made in the same factory, which spreads the cost of enforcement beyond the targeted firm.",
+   "where_why": "The problem arises at the border-enforcement stage of a contract-manufacturing supply chain. Migrant-worker recruitment fees in the supplier's labor market created forced-labor indicators. Information asymmetry between factory, brands and regulator makes verification costly. Enforcement depends on audits and disclosure that outsiders cannot easily check.",
+   "stakeholders": [
+    {
+     "name": "Giant Group",
+     "stake": "Regains US market access after paying remediation costs."
+    },
+    {
+     "name": "Migrant workers",
+     "stake": "Recovery of recruitment fees and withheld wages."
+    },
+    {
+     "name": "CBP",
+     "stake": "Show that forced-labor enforcement produces remediation."
+    },
+    {
+     "name": "Brands sourcing from Giant (e.g., Scott USA)",
+     "stake": "Supply continuity hit by a ban aimed at their manufacturer."
+    }
+   ],
+   "hints": [
+    "Treat ban imposition and lifting as events: compare import volumes and brand sourcing before, during and after.",
+    "Spillovers to non-targeted brands sharing the factory connect to collateral damage from sanctions.",
+    "Compare remediation-driven versus audit-driven governance: what did the independent auditor add?"
+   ],
+   "data_leads": "CBP Withhold Release Order and Findings list; USITC DataWeb or Census USA Trade Online imports of bicycles from Taiwan (HS 8712); Panjiva bill-of-lading data for Giant consignees (public alternative: Census trade data).",
+   "keywords": [
+    "forced labour",
+    "regulatory enforcement",
+    "customs compliance",
+    "sourcing restrictions"
+   ],
+   "dataset_candidates": [
+    "CBP Withhold Release Orders and Findings list"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "census_trade"
+   ],
+   "related": [
+    {
+     "title": "Beyond Compliance-Based Governance: The Role of Social Intermediaries in Mitigating Forced Labour in Global Supply Chains",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478231224922",
+     "cites": 47,
+     "why": "Examines why audit-based compliance fails for forced labor and how worker-facing intermediaries help, relevant to Giant's remediation package."
+    },
+    {
+     "title": "Undiversity, Inequity, and Exclusion in Supply Chains: The Unintended Fallout of Economic Sanctions and Consumer Boycotts",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478231226021",
+     "cites": 32,
+     "why": "Shows how sanctions spill over to non-targeted supply chain members, echoing the ban's effect on other brands made at Giant's factory."
+    }
+   ],
+   "url": "https://www.pinkbike.com/news/us-lifts-import-ban-on-giant-bicycles-after-112-million-in-worker-reimbursements.html",
+   "follows": [],
+   "source": "Pinkbike",
+   "date": "Dec 16"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "The PJM and Georgia stories are two sides of the same allocation problem. One rations data-center load physically through curtailment; the other rations it financially through fuel-cost allocation. Comparing how states and ISOs assign reliability and cost burdens to large loads could reveal whether data-center siting responds more to price signals or to firmness of supply. Separately, the Stellantis idlings and the Giant ban both show disruptions that start at a single node and push costs onto workers and co-located firms.",
+ "also": [
+  {
+   "title": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses",
+   "url": "https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+   "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+   "source": "Inside Climate News",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "UK “alarmingly exposed” to supply chain disruption, says PAC report",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlNVZDAzNlV4RmpFT1lieDJsaWlyeUloakRZSWlCV3VSY2xOYjIxaGN5dWpTeWNyUGlsZ2Fub0hmNG1DRk5XSGVMWGJZZDFYUl9ROVQyeEptSGVWRFVKSnVzTVJGWXlleDVLbnVIVTY0Vk53VFNLVVRNdmdpSkpKZlBHMG5DRkVMMDgtUkVpVDBwb2hSUU1CUEoyUkJ5cVVqbFBsYmZQbEE2dE5iRHRZ?oc=5",
+   "source": "Meat Management",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Gotion to add battery cell production at its Manteno, Illinois, plant",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObFpHS2w3bnIwMGdSTXVucUZWelFCbkx2T2lfOWUtQWdLS1ZGZjRaM041RmhPY2ExeEJOekVLeHVIWHZicXRaZ2RLYnBoY21KY0lQdUxRdHQ2M2tPY29pdnVFTjNDN3RDNXdTOWgzcl9meXhyaGl0RFdDYVVBTXFlR2daRVpNb3lrcXFqYWV0c1JsaGlxQ1NCMUhKMGduc1Z0eHc?oc=5",
+   "source": "Charged EVs",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Gov. Shapiro, Bipartisan Multi-State Coalition Files Complaint With FERC Asking For Fundamental Changes In The Way PJM Interconnection Makes Power Decisions For 67 Million People - PA Environment Dige",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3oxQTBZLVpubzJFc0ZQX2ZzRm9Cb0drNFpJSlNZTTJqZ3ZIZmliUHRtUk13c2RUZEpudHRXbFdHYkxZcjB2OVdDTnBRZ0VEWlZ2elZWTWZvanNvVEJIZEJSR2FHTGtJNFlxTTZSMktNWjJib1V1b3ZKenp6UEwyVXRPWlBJazJBWDl3cHZjVQ?oc=5",
+   "source": "PA Environment Digest Blog",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}
