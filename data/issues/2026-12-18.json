@@ -1,0 +1,383 @@
+{
+ "intro": "Today's issue looks at who pays for AI-era grid buildouts in Louisiana and Texas, Europe's first regulator audit of CSRD climate-transition disclosures, a New York City law aimed at Amazon's last-mile model, and a domestic solar maker raising prices behind new import protection. Note: only the Entergy/Meta and ESMA items were fully verified. The Texas, NYC and First Solar items rest on headlines and snippets alone and are flagged as such.",
+ "items": [
+  {
+   "candidate_id": 45,
+   "headline": "Louisiana regulators approve seven Entergy gas plants (about 5.2 GW, about $15bn) dedicated to Meta's Hyperion data center campus",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+   "summary": "The Louisiana Public Service Commission approved Entergy Louisiana's plan to build seven natural gas plants for Meta's Hyperion campus in Richland Parish, which could draw up to 5GW. The plants total about 5.2GW and about $15 billion in construction cost, and they come on top of three plants already approved for the site (DCD, reported December 17, 2026). Entergy says Meta will pay the full cost of the gas plants. Meta will also give $3 million a year to Entergy's Power to Care bill-assistance program, and Entergy shareholders will match it.",
+   "background": "Meta announced Hyperion in late 2024 as a 4 million sq ft facility on 2,250 acres. It bought another 1,400 adjacent acres at the end of 2025, and DCD reports Meta later said it would more than double campus capacity. The approved generation fleet is effectively being sized around one customer's load. Entergy says the deal will save other customers more than $2bn over 20 years and bring residential customers about $100 a year in benefits once the data center reaches full load.",
+   "problem": "A regulated utility is committing roughly $15bn of long-lived gas capacity to one hyperscale customer whose long-run load is uncertain. The contested questions are whether 'Meta pays the full cost' actually shields other ratepayers over 20+ years, and who bears stranded-asset risk if the load shrinks or moves. The ratepayer-benefit figures are Entergy's own claims and have not been independently analyzed. The research notes did not capture the commission's vote count, any opposition, or construction timelines.",
+   "where_why": "The problem sits at the utility resource-planning and rate-design stage, where single-customer capacity is approved through a state PUC process. The underlying frictions are information asymmetry between the utility, the hyperscaler and regulators about true load trajectories and cost allocation; a mismatch between asset lives (decades) and contract terms; and the utility's incentive under cost-of-service regulation to grow its rate base.",
+   "stakeholders": [
+    {
+     "name": "Meta",
+     "stake": "Fast, firm power for a multi-GW AI campus; it accepts paying for the plants plus $3M a year in bill assistance."
+    },
+    {
+     "name": "Entergy Louisiana and its shareholders",
+     "stake": "About $15bn of new rate-base-like investment and load growth; it must defend the claimed customer benefits."
+    },
+    {
+     "name": "Louisiana residential and commercial ratepayers",
+     "stake": "Promised savings of more than $2bn over 20 years and about $100 a year, but exposure if costs or stranded assets shift back onto them."
+    },
+    {
+     "name": "Louisiana Public Service Commission",
+     "stake": "Balancing economic development against ratepayer protection, and its credibility in fast-tracked large-load approvals."
+    }
+   ],
+   "hints": [
+    "Treat it as capacity investment under demand uncertainty with contractual commitment: who holds the option to exit, and how should minimum-take or exit-fee terms be priced?",
+    "Compare utility-built dedicated generation (Louisiana) with cost-allocation rules for large loads elsewhere (see the Texas item) as alternative institutional answers to the same problem.",
+    "Check the utility's claimed residential benefit against what a counterfactual rate case would produce. Is the $100 a year driven by fixed-cost spreading over more kWh?"
+   ],
+   "data_leads": "Louisiana PSC docket filings (state_puc) for the Entergy application and contract terms; EIA-860 for planned generator additions; EIA-861 for Entergy Louisiana sales and customers to track rate effects over time.",
+   "keywords": [
+    "data center electricity demand",
+    "large-load tariffs",
+    "capacity investment under uncertainty",
+    "gas turbines",
+    "stranded assets"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "eia860"
+   ],
+   "related": [
+    {
+     "title": "Adaptive Two-Stage Stochastic Programming with an Analysis on Capacity Expansion Planning Problem",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/msom.2023.0157",
+     "cites": 34,
+     "why": "Models capacity expansion planning where decisions must be committed for multiple periods under uncertainty, which mirrors locking in 5.2 GW of gas for an uncertain hyperscale load."
+    },
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 46,
+     "why": "Studies how utility tariff design allocates costs and fairness across customer groups, a framework applicable to whether one large customer's dedicated plants shift costs onto others."
+    }
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+   "follows": [],
+   "source": "DatacenterDynamics",
+   "date": "Dec 17"
+  },
+  {
+   "candidate_id": 134,
+   "headline": "Texas PUC reportedly approves plan to shift more grid costs onto data centers (details unverified)",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "",
+   "summary": "According to an NBC 5 Dallas-Fort Worth headline, the Public Utility Commission of Texas approved a plan to shift more power grid costs onto data centers. The research notes could not verify the date, vote, docket or rule number, dollar amounts, or who supported and opposed the plan. Treat this as a lead to confirm in PUC records, not as an established fact.",
+   "background": "Texas has become a major destination for large flexible and inflexible loads such as data centers. How grid costs, especially shared network costs, are split between large loads and other customers shapes both the bills of existing customers and the economics of siting new facilities. Today's Louisiana item shows one alternative model: dedicated generation paid for by the large customer.",
+   "problem": "Who should pay for grid costs driven by rapid large-load growth? Shifting costs onto data centers may protect other ratepayers, but it could change where and whether large loads build in Texas. The specific mechanism and magnitude of this decision remain unverified.",
+   "where_why": "The problem arises at the transmission and distribution cost-allocation stage of state utility regulation. The friction is that network costs are shared and lumpy, while new large loads impose them unevenly. This creates cross-subsidy disputes and misaligned incentives between incumbent ratepayers, utilities and new entrants competing across jurisdictions.",
+   "stakeholders": [
+    {
+     "name": "Data center developers and operators",
+     "stake": "Higher grid charges could change the cost of siting in Texas versus other states."
+    },
+    {
+     "name": "Residential and small commercial customers",
+     "stake": "Potential relief from bearing costs driven by large-load growth."
+    },
+    {
+     "name": "Public Utility Commission of Texas",
+     "stake": "Designing cost allocation that is defensible and keeps the grid financeable."
+    },
+    {
+     "name": "Transmission and distribution utilities",
+     "stake": "Cost recovery for network expansion needed to connect large loads."
+    }
+   ],
+   "hints": [
+    "Once the rule and effective date are confirmed, a cost-allocation change in one state is a candidate policy shock for studying large-load siting across states.",
+    "Ramsey pricing and cost-causation principles offer contrasting benchmarks for how shared network costs 'should' fall on large loads."
+   ],
+   "data_leads": "PUC of Texas docket filings (state_puc) to identify the actual rule; ERCOT large-load interconnection reports to track data center requests before and after the decision.",
+   "keywords": [
+    "large-load tariffs",
+    "data center electricity demand",
+    "facility siting",
+    "interconnection policy"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "ercot_reports"
+   ],
+   "related": [
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 46,
+     "why": "Analyzes how utility tariff structures allocate costs across customer classes and how regulatory changes can drive firms to exit a market, relevant to whether shifting costs onto data centers alters their siting."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlZXRU0zaTgtc1AwMTRBR21NRnVKLUZ1Z25SdjBFYzdVU3ZzZUpjLV8tNlFTMEJYZHk5b1hpQlZZelJTWXVuQ2pXRC1uN1dMWWxlSERnazJ1bWh3LTdDSkczS2JBWVlyNXgwUGk4Z3lTMlVJcHY5bkRxNC1OWjhwb2ljazN2dW4wb2RVaUdkc1R0ZmFRRXlTQmZoNUtjZ3M3VFVsZW9HNjVGNXJoM280RFdrZkxvTTE00gHAAUFVX3lxTFBKQ3l4S21JZktkdE9iZEFSSTFNVXZDUHFqWDlUM1NXQ0NvRmRWMDNtd0tBSXZyekJoWlZVRFY4X1p4ZzUyQ3F5WnVxWHBhcTdGU2x5QXk0blVtMFBiZzRzbkdGOG9vZy04LUEyQUVxaW1pOFdQOWtsUlZiTF8yWGV5UmdWczFmNlhtZVhvRTQ4b0hMVG9qdS1RN25ueU9Pd0NjZkQ3eEtrSWtmVW5xTXk1enpncUxGR1lOcWhoSDBzbg?oc=5",
+   "follows": [
+    {
+     "id": "2026-12-14#1",
+     "label": "Dec 14 · Texas PUC weighs changing transmission cost formula to shift more grid costs ont"
+    }
+   ],
+   "source": "NBC 5 Dallas-Fort Worth",
+   "date": "Dec 17"
+  },
+  {
+   "candidate_id": 17,
+   "headline": "ESMA review of 86 CSRD reports: most net-zero targets and transition plans fall short of ESRS requirements",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/",
+   "summary": "The EU markets regulator ESMA published a fact-finding report on climate transition disclosures under ESRS E1, reviewing 2026 sustainability statements from 86 issuers (ESG Today, December 17, 2026). Some 60% reported a net-zero target, but only 40% of those used the term fully in line with the ESRS definition, and 33% showed significant deviations, such as omitting Scope 3 or relying on removals or credits beyond the 5–10% threshold. Also, 81% claimed a transition plan, but only 19% gave sufficient information on each required data point. Only 10% adequately disclosed financing for climate actions, while 44% gave no information at all.",
+   "background": "Under CSRD, firms report under the European Sustainability Reporting Standards, which were revised in 2026. The review covered only disclosures still required after the revision. Other findings: 87% claimed at least one science-based target, but only 24% of those properly explained the claim, and SBTi validation was often cited without methodological detail. Of firms reporting decarbonization levers, 54% fully linked them to actions and 39% fully quantified the expected emission cuts. ESMA says enforcers will 'take a particularly close look' at these areas when examining FY2026 statements.",
+   "problem": "Mandatory reporting is producing headline commitments, such as net zero, science-based targets and transition plans, without the substance needed to judge credibility: Scope 3 coverage, quantified levers, funding and assumptions. This raises the question of whether enforcement will close the gap or firms will retreat from making commitments, and how investors and buyers should read these disclosures in the meantime.",
+   "where_why": "The gap sits between target-setting and its operational backing, especially the Scope 3 and supply-chain levers that firms do not directly control. The frictions are information asymmetry between firms and users, weak verification of third-party labels such as SBTi, the cost of quantifying supplier-dependent abatement, and an enforcement regime that is only now beginning to examine content.",
+   "stakeholders": [
+    {
+     "name": "ESMA and national enforcers",
+     "stake": "Establishing consistent ESRS compliance and credible enforcement for FY2026 statements."
+    },
+    {
+     "name": "Reporting issuers",
+     "stake": "Compliance and reputational risk; the costs of quantifying levers and Scope 3, or the temptation to drop targets."
+    },
+    {
+     "name": "Investors and lenders",
+     "stake": "Decision-useful information to assess transition risk and greenwashing."
+    },
+    {
+     "name": "Suppliers in reporting firms' value chains",
+     "stake": "Growing data requests and decarbonization pressure as firms try to back Scope 3 claims."
+    },
+    {
+     "name": "SBTi and target validators",
+     "stake": "The value of their label depends on firms explaining methodology rather than just citing validation."
+    }
+   ],
+   "hints": [
+    "Announced 'closer look' enforcement is a natural before/after setting: watch for target backtracking versus disclosure improvement in FY2026 reports.",
+    "The gap between claiming a transition plan (81%) and adequately disclosing it (19%) invites a symbolic-versus-substantive disclosure lens; compare with evidence of ESG misreporting.",
+    "Firms whose net-zero targets exclude Scope 3 may differ systematically in supply-chain structure. Linking disclosures to supplier networks could show where operational dependence drives omission."
+   ],
+   "data_leads": "The ESMA fact-finding report PDF (ESMA32-846262651-6530) for aggregate benchmarks; CSRD sustainability statements hand-coded for E1 data points; CDP responses and the SBTi target dashboard to cross-check claimed targets.",
+   "keywords": [
+    "mandatory climate reporting",
+    "regulatory enforcement",
+    "scope 3 disclosure",
+    "greenwashing",
+    "target backtracking"
+   ],
+   "dataset_candidates": [
+    "ESMA report on corporate climate transition reporting (ESMA32-846262651-6530)"
+   ],
+   "datasets": [
+    "cdp",
+    "sbti"
+   ],
+   "related": [
+    {
+     "title": "Misreporting of Mandatory ESG Disclosures: Evidence from Gender Pay Gap Information",
+     "journal": "Management Science",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/mnsc.2024.05125",
+     "cites": 51,
+     "why": "Documents misreporting in a mandatory ESG disclosure regime (UK gender pay gap), offering methods to detect the kind of form-over-substance compliance ESMA flags."
+    },
+    {
+     "title": "Climate Regulation and Emissions Abatement: Theory and Evidence from Firms’ Disclosures",
+     "journal": "Management Science",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/mnsc.2021.00482",
+     "cites": 129,
+     "why": "Uses CDP disclosures to measure firms' abatement plans and beliefs about climate regulation, a template for linking stated transition plans to actual mitigation."
+    }
+   ],
+   "url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 17"
+  },
+  {
+   "candidate_id": 59,
+   "headline": "NYC Council passes Delivery Protection Act aimed at Amazon's last-mile model (details unverified)",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "summary": "According to a FreightWaves snippet, the New York City Council passed the Delivery Protection Act 'by a comfortable margin' on a Thursday, with Teamsters members watching from the gallery. The headline describes the law as 'Amazon-directed' and says implementation is likely to be rocky. The bill's requirements, vote count, effective date, the mayor's position and Amazon's response could not be verified.",
+   "background": "Amazon's urban last-mile delivery relies heavily on contracted delivery operations rather than direct employment. City-level labor rules aimed at delivery work could change the cost and structure of these networks in dense markets like New York. Organized labor's visible presence suggests the law is tied to union efforts around delivery work.",
+   "problem": "A municipal labor law aimed at one dominant firm's contracting model raises questions about compliance, enforcement and how the firm may restructure its network in response. The snippet already flags implementation as the hard part. The law's actual content remains to be confirmed.",
+   "where_why": "The problem arises in the final delivery stage, at the boundary between a platform/shipper and its contracted carriers. The frictions are misaligned incentives in outsourced labor arrangements, the limits of local jurisdiction over firms that can move facilities across city lines, and the difficulty of monitoring contractor working conditions.",
+   "stakeholders": [
+    {
+     "name": "Amazon",
+     "stake": "The cost and flexibility of its contracted last-mile network in NYC."
+    },
+    {
+     "name": "Delivery contractors and drivers",
+     "stake": "Working conditions and job security under the new rules."
+    },
+    {
+     "name": "Teamsters",
+     "stake": "Leverage in organizing delivery workers."
+    },
+    {
+     "name": "NYC government",
+     "stake": "Implementing and enforcing a law against a firm that can reconfigure operations."
+    }
+   ],
+   "hints": [
+    "Once the law's text and effective date are confirmed, look for changes in delivery station footprints just inside versus outside city limits.",
+    "Service-triad and outsourcing lenses help frame who bears regulatory risk when a buyer contracts last-mile labor."
+   ],
+   "data_leads": "NYC Council legislative records for the bill text and vote; Amazon facility openings and closures from local permitting and news (GDELT) to track network responses.",
+   "keywords": [
+    "labor disruption",
+    "collective bargaining",
+    "facility siting",
+    "middle-mile logistics"
+   ],
+   "dataset_candidates": [
+    "NYC Council Legistar legislation records"
+   ],
+   "datasets": [
+    "gdelt"
+   ],
+   "related": [
+    {
+     "title": "Innovations, Technologies, and the Economics of Last‐Mile Operations: A Call for Research in Operations Management",
+     "journal": "Journal of Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1002/joom.1355",
+     "cites": 22,
+     "why": "Sets out a research agenda on the economics of last-mile operations, including labor and cost structures that a city delivery law would reshape."
+    },
+    {
+     "title": "Strategic Workforce Planning in Crowdsourced Delivery With Hybrid Driver Fleets",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241268602",
+     "cites": 22,
+     "why": "Models workforce planning with mixed fixed and flexible driver fleets, relevant to how a delivery firm might rebalance its labor mix under new regulation."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 18"
+  },
+  {
+   "candidate_id": 25,
+   "headline": "First Solar reportedly raises panel prices though new US price floors on imported silicon panels don't apply to it (details unverified)",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+   "summary": "According to a Canary Media snippet, earlier this month the US government set price floors for imported silicon-based solar panels and their components. The headline says First Solar is not hit by the new tariffs but is raising its panel prices anyway. The legal basis and date of the measures, the size of First Solar's increase and any company comment were not verified.",
+   "background": "Price floors and tariffs on imported silicon-based modules raise the cost of competing supply. A domestic producer outside the scope of the measures can gain pricing power when import protection lifts rivals' prices.",
+   "problem": "Protection intended to support domestic manufacturing may also raise prices across the market, including from unaffected domestic producers. This shifts costs onto solar developers and buyers rather than only onto importers.",
+   "where_why": "The problem arises in the module procurement market, where import price floors change the competitive fringe. The friction is market power: with rivals' prices pushed up by policy, a protected supplier faces weaker competitive discipline. Supplier concentration in non-targeted products amplifies this.",
+   "stakeholders": [
+    {
+     "name": "First Solar",
+     "stake": "Higher margins from raising prices under an import price umbrella."
+    },
+    {
+     "name": "Solar developers and utilities",
+     "stake": "Higher module costs that affect project economics."
+    },
+    {
+     "name": "Importers of silicon-based panels",
+     "stake": "Reduced competitiveness under price floors."
+    },
+    {
+     "name": "US policymakers",
+     "stake": "Balancing domestic manufacturing goals against deployment costs."
+    }
+   ],
+   "hints": [
+    "Consider the umbrella-pricing effect: how unaffected domestic rivals price when policy raises importers' costs.",
+    "Compare pass-through by targeted importers with price moves by exempt domestic producers."
+   ],
+   "data_leads": "Federal Register for the price-floor action; USITC DataWeb for module import volumes and unit values; First Solar 10-Q filings and earnings calls (SEC EDGAR) for average selling prices.",
+   "keywords": [
+    "price floors",
+    "cost pass-through",
+    "industrial policy",
+    "supplier concentration"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usitc_dataweb",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12350",
+     "cites": 34,
+     "why": "Provides a theoretical framework and data sources for studying how the 2025 US tariff shocks propagate through supply chains, directly applicable to solar module pricing."
+    }
+   ],
+   "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+   "follows": [
+    {
+     "id": "2026-12-04#3",
+     "label": "Dec 4 · Worldwide Section 232 solar tariffs with price floors and a 15% duty take effect"
+    }
+   ],
+   "source": "Canary Media",
+   "date": "Dec 18"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 11,
+   "takeaway": "Using the staggered worldwide adoption of board gender diversity rules, the paper finds that regulated firms gain more customers and contracts. The effect is stronger when customers face more scrutiny, more supply chain disruption risk and higher contracting barriers, and where enforcement is stricter.",
+   "connection": "Like ESMA's CSRD review, it shows how governance and disclosure mandates can reach into buyer–supplier relationships, and its staggered-adoption design is a template for studying regulatory shocks.",
+   "title": "EXPRESS: Toward a World of Gender Equality: The Importance of Board Gender Diversity Regulation to Supply Chain Contracting",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261520106"
+  }
+ ],
+ "thread_to_pull": "The Louisiana and Texas items are two answers to the same question: who bears the cost and risk of AI-driven load growth, through dedicated customer-funded plants or reallocated shared grid charges. Comparing how each regime affects siting, contract terms and other customers' rates could prove fruitful once the Texas details are confirmed. ESMA's findings add a related angle: hyperscalers' net-zero claims will increasingly be judged on Scope 3 coverage and quantified levers, even as they anchor new gas fleets.",
+ "also": [
+  {
+   "title": "Over 60% Of Surveyed Cargo Owners Would Not Accept A Green Shipping Premium Above 15%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTa013aDk1bFRzSEFSSnpGcVJmRmpjeldNaXFoVVVsSm51SDB3NUxnTWVCZTBheUhkZC1mTzIzNkd1TkNHTXJqWThzaE5hYk5oZWRhNFJMYlhUVHlnQ1Rxb2ZOcmVwNnlNZFdMbVBDaUVSbjFP?oc=5",
+   "source": "Marine Insight",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "EU Circular Economy Act Targets 280,000 Tonnes of Critical Raw Materials",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lR2RRcHpnWWhsMEtYNmpsUjl3WnQyRjRqa2V6RFNZM2g5TGdSRExkZ0pKaXc3eVZ4Z0J5eTkyS0VhWENEWXIyRy1IVnBTRXFaUVBzbG84ckNXN0RwWGlCa21UeGxxeW9fcHEzcm16T1hndUJ6cFE?oc=5",
+   "source": "ESG News",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSV9jX2piblV4VzBYR2dDSk1jZEJjM0NpTml2cnhMUnNPM0ZqQ29MYl9YbGM3RU5mMWdzOU54TXlVY1FEM05CNGM2ZWUtLUVDelp2N0Yyb2VJWng4THJVOU1CWnMyVjhXVTBfOU42WHJ4NHphejRNZUlCazdnSkpHM2JkTTlZNmttNEhCSlRJQWVlTUJPWXFDWGxLVHg5WjhUSndZSllEZG1wdw?oc=5",
+   "source": "Mongabay",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Sysco closes $29B deal following 8-month FTC probe",
+   "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
+   "source": "FreightWaves",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Water bill passes House with recycling, compost, SWIFR grant provisions",
+   "url": "https://www.wastedive.com/news/water-bill-passes-house-recycling-compost-swifr-grant-provisions/886173/",
+   "source": "Waste Dive",
+   "theme": "Circular Economy"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Texas PUC overhaul of transmission cost allocation for data centers · Daily Clippings</title>
+<script>
+try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script><style>:root{--bg:#f4f3ef;--card:#ffffff;--ink:#1d1d1b;--ink2:#3a3935;--ink3:#2f2e2b;--muted:#6b6a65;--faint:#8f8d86;--line:#dcdad3;--box:#1d1d1b;--boxink:#f4f3ef;--gold:#d9c48f;--accent:#1f6f5c;--t0:#1f6f5c;--t1:#8a5a00;--t2:#2b5ea7;--t3:#7a3e8f;--t4:#a8402f;--t5:#4b6b1f;--toggle-bg:var(--card);--toggle-ink:var(--ink);--toggle-line:var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#20201e;--ink:#ecebe6;--ink2:#c9c7c0;--ink3:#d6d4cd;--muted:#9c9a93;--faint:#7d7b75;--line:#34332f;--box:#2b2a27;--boxink:#ecebe6;--gold:#d9c48f;--accent:#6fc2a8;--t0:#6fc2a8;--t1:#e0a845;--t2:#86aee8;--t3:#c493d6;--t4:#e8907c;--t5:#a3c873;--toggle-bg:var(--card);--toggle-ink:var(--ink);--toggle-line:var(--line)}}
+:root[data-theme="dark"]{--bg:#161615;--card:#20201e;--ink:#ecebe6;--ink2:#c9c7c0;--ink3:#d6d4cd;--muted:#9c9a93;--faint:#7d7b75;--line:#34332f;--box:#2b2a27;--boxink:#ecebe6;--gold:#d9c48f;--accent:#6fc2a8;--t0:#6fc2a8;--t1:#e0a845;--t2:#86aee8;--t3:#c493d6;--t4:#e8907c;--t5:#a3c873;--toggle-bg:var(--card);--toggle-ink:var(--ink);--toggle-line:var(--line)}
+
+.theme-toggle{position:fixed;top:12px;right:12px;z-index:50;display:flex;align-items:center;gap:6px;
+  border:1px solid var(--toggle-line);background:var(--toggle-bg);color:var(--toggle-ink);border-radius:999px;
+  padding:7px 13px;font:600 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;cursor:pointer;
+  box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.theme-toggle:hover{border-color:var(--toggle-ink)}
+.theme-toggle .ic{font-size:14px}
+
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+.back{font:13px Helvetica,Arial,sans-serif;color:var(--accent);text-decoration:none}
+.kicker{font:600 12px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+h1{font-size:30px;line-height:1.2;margin:4px 0 10px}
+.meta{font:13px Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:18px}
+.lede{font-size:18px;color:var(--ink2);margin:0 0 8px}
+h2{font:600 13px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:32px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+p{margin:0 0 10px;color:var(--ink2)}
+a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font:14px/1.5 Helvetica,Arial,sans-serif;color:var(--ink3)}
+td{padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:34%}
+.role{color:var(--muted);font-size:13px}
+ul{padding-left:20px;margin:0} li{margin:8px 0;color:var(--ink2)}
+.log,.tl{list-style:none;padding:0;font:14px/1.55 Helvetica,Arial,sans-serif}
+.log li,.tl li{padding:6px 0 6px 12px;border-left:3px solid var(--line)}
+.d{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.src{color:var(--muted);font-size:12px}
+.angle{background:var(--card);border-radius:10px;padding:14px 16px;margin:10px 0;font:14px/1.5 Helvetica,Arial,sans-serif;border-left:4px solid var(--gold)}
+.angle .q{font-weight:600;color:var(--ink);margin-bottom:6px}
+.kv{color:var(--ink3);margin:3px 0} .kv span{display:inline-block;min-width:110px;color:var(--muted)}
+.sources{font:12px/1.5 Helvetica,Arial,sans-serif;word-break:break-all}
+details{font:14px/1.5 Helvetica,Arial,sans-serif;margin:6px 0} summary{cursor:pointer;color:var(--ink2)}
+.note{font:12px/1.5 Helvetica,Arial,sans-serif;color:var(--faint);margin-top:28px}
+</style><script>(function(){
+  if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return;
+  try {
+    // same opt-out as GoatCounter's own script: Settings → "disable for this browser" opens #toggle-goatcounter
+    if (location.hash === '#toggle-goatcounter') {
+      var off = localStorage.getItem('skipgc') === 't';
+      off ? localStorage.removeItem('skipgc') : localStorage.setItem('skipgc', 't');
+      alert(off ? 'GoatCounter: counting this browser again.' : 'GoatCounter: visits from this browser will no longer be counted.');
+      history.replaceState(null, '', location.pathname);
+      return;
+    }
+    if (localStorage.getItem('skipgc') === 't') return;
+  } catch (e) {}
+  var q = new URLSearchParams({p: location.pathname, t: document.title, r: document.referrer, s: screen.width, rnd: Math.random()});
+  new Image().src = 'https://mjlee95-clippings.goatcounter.com/count?' + q;
+})();</script></head>
+<body><button class="theme-toggle" id="themeToggle" type="button"></button><div class="wrap">
+<a class="back" href="../index.html#tab=threads">&larr; Story threads</a>
+<div class="kicker">Story brief · 2 articles · Dec 14, 2026 → Dec 18, 2026</div>
+<h1>Texas PUC overhaul of transmission cost allocation for data centers</h1>
+<div class="meta">Last updated Dec 18, 2026 · first opened Dec 18, 2026</div>
+<p class="lede">Under a Senate Bill 6 mandate, the Public Utility Commission of Texas (PUC) is replacing ERCOT&#x27;s &#x27;4CP&#x27; transmission cost formula with &#x27;12CP&#x27; and adding a 20-year minimum bill for loads of 75 MW or more. The goal is to shift grid costs from households onto data centers and other large users. A Dec. 18, 2026 NBC 5 headline reports the plan was approved, but the vote, its date and the final terms are not yet confirmed in PUC records (Project No. 58000).</p>
+
+<h2>Background</h2><p>ERCOT has used 4CP for an estimated 20+ years. Under it, each class&#x27;s share of transmission costs depends on its demand in the single busiest 15 minutes of June, July, August and September. That lets large users who can cut back at those moments avoid much of the cost. In 2023, bitcoin miners earning millions by curtailing drew political anger. In 2025 the 89th Legislature passed SB 6. Section 6 orders the PUC to review 4CP and revise its rules by Dec. 31, 2026. SB 6 also sets a $100,000 study fee and interconnection standards for loads of 75 MW or more. Gov. Abbott reportedly issued a directive around June 10, 2026 that data centers &#x27;fully fund&#x27; infrastructure costs (not checked against the governor&#x27;s office). PUC staff filed a proposed 12CP rule with a large-load minimum bill on June 12, 2026. The rule was published in the Texas Register on July 24, 2026, amending 16 TAC §25.192 and §25.193 and adding §25.252. Comments were due Aug. 11. Staff revised the draft on Nov. 24 without reopening comment. A Dec. 3 vote was postponed. Staff filed a 210-page recommended final order on Dec. 10 as Item 19 for the Dec. 17 open meeting.</p>
+<h2>Why it is happening</h2><p>Several drivers are at work:</p>
+<ul><li><strong>Surging demand:</strong> Data centers are seeking very large amounts of power.</li><li><strong>Costly build-out:</strong> ERCOT is undertaking a large transmission expansion; one unverified secondary estimate puts its 765-kV network at about $33B.</li><li><strong>Equity concerns:</strong> A PUC report found households paid 47% of transmission costs in 2020–2024 while making up only 38% of peak demand measured daily, because households draw heavily at exactly the tight times.</li><li><strong>Design flaw:</strong> 4CP rewards strategic curtailment at a few summer intervals.</li><li><strong>Political pressure:</strong> The Legislature and governor want large loads to pay and households to be protected.</li><li><strong>Stranded-cost risk:</strong> Utilities could build for speculative loads that never materialize.</li></ul>
+<h2>Who is involved</h2><table><tr><td><b>Public Utility Commission of Texas and staff</b><div class='role'>Writes and adopts the 12CP/minimum-bill rule in Project 58000</div></td><td>Meet the SB 6 deadline of Dec. 31, 2026. Staff argue simpler rules leave less room for &#x27;gamesmanship&#x27; and rejected a separate data-center rate class as possibly discriminatory.</td></tr><tr><td><b>Texas Legislature and Gov. Abbott</b><div class='role'>Mandated the review through SB 6 and pushed for data centers to bear costs</div></td><td>Protect household bills while keeping Texas attractive to investment</td></tr><tr><td><b>Data Center Coalition and developers (e.g., Skybox)</b><div class='role'>Opposed a heavy minimum bill</div></td><td>Proposed lighter terms (75% for 13 years or 80% for 9 years) and warned projects could move to other states. Skybox objects to sharing the cost of the whole Batch Zero transmission plan.</td></tr><tr><td><b>Office of Public Utility Counsel and Sierra Club</b><div class='role'>Advocates for residential consumers</div></td><td>OPUC wanted the minimum to last 40–50 years, matching the life of transmission lines. Sierra Club backs staff&#x27;s plan and wants a lower 25 MW threshold.</td></tr><tr><td><b>Large industrials and utilities (TIEC, Oncor, AEP, NRG)</b><div class='role'>Proposed shorter or softer terms</div></td><td>TIEC proposed 5 years and Oncor at least 10. AEP wanted a 24-month deposit. NRG proposed stepping down to 25%. At stake for them are their cost exposure and how much stranded-asset risk they carry.</td></tr><tr><td><b>Flexibility providers and generators (Voltus, Antora, Texas Competitive Power Advocates)</b><div class='role'>Late filers seeking carve-outs</div></td><td>Voltus wants Oct–Dec 2026 peaks excluded as near-retroactive. Antora wants loads that accept binding curtailment exempted. TCPA wants co-located loads billed on net rather than gross use, and asked the PUC to release the modeling behind the 100% figure.</td></tr></table>
+<h2>Where things stand</h2><p>Staff&#x27;s recommended final order includes:</p>
+<ul><li><strong>Formula:</strong> 12CP, one 30-minute peak every month, replacing four summer peaks.</li><li><strong>Minimum bill for loads of 75 MW or more:</strong> billed on the highest of 100% of contracted peak demand, the highest demand in the 12 months ending Sept. 30, or 12CP demand.</li><li><strong>Term:</strong> 240 monthly payments (20 years), starting when ERCOT says delivery facilities are energized. A customer leaving early owes the remaining payments within 90 days.</li><li><strong>Security deposit:</strong> 60 months of charges.</li></ul>
+<p>NBC 5 reports approval, but the vote count, any changes from staff&#x27;s draft, and the docket order are unverified. No dollar estimates of the cost shift are available. Experts note total transmission spending is rising, so household bills may not fall.</p>
+<h2>What to watch</h2><ul><li>Final order text in PUC Project No. 58000: confirm the Dec. 17, 2026 vote and any changes to the 100%/20-year terms (SB 6 deadline is Dec. 31, 2026)</li><li>Utility compliance tariffs due within 30 days of adoption</li><li>Investor-owned utilities&#x27; applications to move retail transmission rates to 12CP, due by June 1, 2027</li><li>ERCOT&#x27;s first 12CP report, due Dec. 1, 2027, using Oct. 1, 2026 to Sept. 30, 2027 data</li></ul>
+<h2>Research angles</h2><div class='angle'><div class='q'>How does moving from 4CP to 12CP change large loads&#x27; incentives to curtail at peak, and what happens to system peak and demand-response participation?</div><div class='kv'><span>Shock / timing</span>Adoption of 12CP in Project 58000 (Dec. 2026), with ERCOT measurement starting Oct. 1, 2026</div><div class='kv'><span>Data</span>ERCOT 15- and 30-minute load data, demand-response and curtailment records, 4CP and 12CP reports from ERCOT and the PUC</div></div><div class='angle'><div class='q'>Do long take-or-pay minimum bills (100% of contracted demand for 20 years) deter or relocate data-center siting? How should a capacity contract be designed to trade off stranded-asset risk against attracting investment?</div><div class='kv'><span>Shock / timing</span>SB 6 (2025) and the 75 MW minimum-bill rule (Dec. 2026)</div><div class='kv'><span>Data</span>ERCOT large-load interconnection queue and Batch Zero filings, data-center announcements in Texas versus other states, PUC comment filings with the parties&#x27; proposed terms</div></div><div class='angle'><div class='q'>How do different transmission cost-allocation rules redistribute costs across customer classes as transmission investment grows?</div><div class='kv'><span>Shock / timing</span>Switch from 4CP to 12CP</div><div class='kv'><span>Data</span>PUC report in Project 58484 (47% vs. 38% finding), utility rate cases and compliance tariffs, ERCOT transmission plans</div></div>
+<h2>Update log</h2><ul class="log"><li><span class='d'>Dec 18, 2026</span>New thread. It opened with the Texas Tribune&#x27;s Dec. 14, 2026 preview of the PUC vote on replacing 4CP. NBC 5&#x27;s Dec. 18 headline reports the plan was approved, but the vote, its date and the final terms remain unverified pending the final order.<br><a href='../issues/2026-12-14.html#item-1'>Texas PUC weighs changing transmission cost formula to shift more grid costs onto data centers and other large users</a><br><a href='../issues/2026-12-18.html#item-2'>Texas PUC reportedly approves plan to shift more grid costs onto data centers (details unverified)</a></li></ul>
+<h2>Articles in this thread</h2><ul class="tl"><li><span class='d'>Dec 14, 2026</span><a href='../issues/2026-12-14.html#item-1'>Texas PUC weighs changing transmission cost formula to shift more grid costs onto data centers and other large users</a> <span class='src'>· The Texas Tribune</span></li><li><span class='d'>Dec 18, 2026</span><a href='../issues/2026-12-18.html#item-2'>Texas PUC reportedly approves plan to shift more grid costs onto data centers (details unverified)</a> <span class='src'>· NBC 5 Dallas-Fort Worth</span></li></ul>
+<h2>Sources</h2><ul class="sources"><li><a href='https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/' target='_blank' rel='noopener'>https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/</a></li><li><a href='https://interchange.puc.texas.gov/Documents/58484_14_1537328.PDF' target='_blank' rel='noopener'>https://interchange.puc.texas.gov/Documents/58484_14_1537328.PDF</a></li><li><a href='https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm' target='_blank' rel='noopener'>https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm</a></li><li><a href='https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html' target='_blank' rel='noopener'>https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html</a></li><li><a href='https://loadfactornews.com/readings/2026/12/12/texas-puc-58000-adoption-order-december-17-voltus-antora-tcpa-late-filings/' target='_blank' rel='noopener'>https://loadfactornews.com/readings/2026/12/12/texas-puc-58000-adoption-order-december-17-voltus-antora-tcpa-late-filings/</a></li><li><a href='https://www.texaspowercost.com/news/texas-transmission-cost-allocation-4cp-overhaul-2026.php' target='_blank' rel='noopener'>https://www.texaspowercost.com/news/texas-transmission-cost-allocation-4cp-overhaul-2026.php</a></li><li><a href='https://www.texaspowercost.com/news/ercot-batch-zero-data-center-interconnection-2026.php' target='_blank' rel='noopener'>https://www.texaspowercost.com/news/ercot-batch-zero-data-center-interconnection-2026.php</a></li><li><a href='https://www.energychoicematters.com/stories/20260612a.html' target='_blank' rel='noopener'>https://www.energychoicematters.com/stories/20260612a.html</a></li></ul>
+
+<p class="note">Written by Claude from the linked articles and web sources, and rewritten when new articles join the thread. Check the sources before citing.</p>
+</div><script>
+(() => {
+  const btn = document.getElementById('themeToggle');
+  const ORDER = ['system', 'light', 'dark'];
+  const LABEL = {system: ['◐', 'System'], light: ['☀︎', 'Light'], dark: ['☾', 'Dark']};
+  let mode = 'system';
+  try { mode = localStorage.getItem('theme') || 'system'; } catch (e) {}
+  if (!ORDER.includes(mode)) mode = 'system';
+  const apply = () => {
+    if (mode === 'system') delete document.documentElement.dataset.theme;
+    else document.documentElement.dataset.theme = mode;
+    const [ic, label] = LABEL[mode];
+    btn.innerHTML = `<span class="ic">${ic}</span>${label}`;
+    btn.title = `Theme: ${label} (click to change)`;
+    btn.setAttribute('aria-label', `Color theme: ${label}. Click to change.`);
+  };
+  btn.onclick = () => {
+    mode = ORDER[(ORDER.indexOf(mode) + 1) % ORDER.length];
+    try { mode === 'system' ? localStorage.removeItem('theme') : localStorage.setItem('theme', mode); } catch (e) {}
+    apply();
+  };
+  apply();
+})();
+</script></body></html>
