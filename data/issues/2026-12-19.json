@@ -1,0 +1,363 @@
+{
+ "intro": "Today's issue covers five policy and operational shocks: GM reportedly scaling back supplier stockpiles of Chinese parts over carrying costs, an EPA rule that loosens most of the 2027 heavy-duty truck engine requirements, the first US certification step toward commercial deep-sea mining, a six-month slip in ERCOT's large-load interconnection study, and a Montana ruling that strikes down the state's preemption of local plastics rules.",
+ "items": [
+  {
+   "candidate_id": 66,
+   "headline": "GM reportedly eases its China-decoupling push and asks some suppliers to pause stockpiling Chinese parts over warehousing costs",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.autonews.com/general-motors/an-gm-slows-china-supply-chain-shift-1218/",
+   "summary": "According to three anonymous sources cited by Automotive News, and first reported by Reuters, General Motors is slowing its effort to get suppliers to move production away from China. It has also told some vendors to pause stockpiling Chinese-sourced parts. The sources point to steep warehousing costs and fears of retaliation, and one supplier executive said storing more than two years of parts would have cost millions of dollars. GM reportedly still works with select vendors on shifting production, but the slower pace puts pressure on its earlier 2027 targets.",
+   "background": "GM had told thousands of suppliers to find alternatives to China for parts and raw materials going into North American vehicle assembly. It also asked them to stockpile surplus Chinese components, from bulky wiring harnesses to small electronics, as a multi-year buffer while they transitioned. Reports disagree on when the push began. One says late 2024, with a 2027 deadline to cut exposure to China, Venezuela and Iran. Another says November 2025. GM has not commented, and it is unclear how many suppliers are affected or whether the 2027 deadline has formally changed.",
+   "problem": "A transition buffer meant to bridge a sourcing switch proved expensive to hold. The OEM required it, but suppliers carried much of the cost. GM now has to weigh lower geopolitical exposure against holding costs, warehouse space, retaliation risk and the risk of missing its own diversification deadline.",
+   "where_why": "The friction sits at the OEM–tier-1 link. The buyer set both the resilience policy (diversify and build buffers) and the deadline, while suppliers bore the warehousing and capital costs. That split creates misaligned incentives and cost-shifting. Uncertainty over how long the transition will take, and over how China might retaliate, makes the right buffer size hard to pin down. Bulky, low-value-density parts such as wiring harnesses make holding costs especially punishing.",
+   "stakeholders": [
+    {
+     "name": "General Motors",
+     "stake": "Wants lower exposure to China in North American production without excessive cost or retaliation; its 2027 targets are now under pressure"
+    },
+    {
+     "name": "Tier-1 and lower-tier auto suppliers",
+     "stake": "Carry inventory and relocation costs (millions of dollars to hold two-plus years of parts) and face uncertain OEM requirements"
+    },
+    {
+     "name": "Chinese component makers",
+     "stake": "Could lose volume if diversification proceeds; the slowdown buys them time"
+    },
+    {
+     "name": "Alternative-region suppliers (e.g., North America)",
+     "stake": "Gain or lose expected new business depending on how fast GM moves"
+    }
+   ],
+   "hints": [
+    "Treat the stockpile as a transition buffer: think of finite-horizon inventory models where supply-regime switching dates are uncertain, and ask who should hold the buffer under different contracts.",
+    "Puzzle: what makes an announced decoupling mandate credible? A decoupling reversal driven by holding costs echoes the post-shock inventory build-ups and retreats documented after earlier disruptions.",
+    "Compare suppliers by part bulk and value density to see where holding costs bite hardest."
+   ],
+   "data_leads": "Compustat inventory days for GM and its listed suppliers (identified via Compustat customer segments or FactSet Revere); Census/USITC import data on HS chapters for wiring harnesses and auto electronics from China; earnings call transcripts mentioning stockpiling.",
+   "keywords": [
+    "strategic stockpiling",
+    "supplier diversification",
+    "inventory management",
+    "supplier region risk",
+    "reshoring"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "compustat_segments",
+    "usitc_dataweb"
+   ],
+   "related": [
+    {
+     "title": "Patterns in firms’ inventories and flexibility levels after a low‐probability, high‐impact disruption event: Empirical evidence from the Great East Japan Earthquake",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13935",
+     "cites": 26,
+     "why": "Documents how manufacturers adjusted raw-material inventories and flexibility over the years after a major disruption, a direct empirical comparison for GM's buffer build-up and pullback."
+    },
+    {
+     "title": "Supply Chain Risk and Resolution: An Empirical Study of Stock Market Reactions",
+     "journal": "Production and Operations Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1177/10591478261420550",
+     "cites": 4,
+     "why": "Builds NLP measures of supply chain risk and resolution from earnings calls, a method that could track how automakers and suppliers talk about China exposure and stockpiles."
+    }
+   ],
+   "url": "https://www.autonews.com/general-motors/an-gm-slows-china-supply-chain-shift-1218/",
+   "follows": [],
+   "source": "Automotive News",
+   "date": "Dec 18"
+  },
+  {
+   "candidate_id": 177,
+   "headline": "EPA final rule keeps the 2027 heavy-duty NOx cut but slashes warranty, useful-life and derate requirements",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/",
+   "summary": "On Dec. 18, 2026, EPA finalized a rule that rolls back much of the 2023 heavy-duty engine standard, effective Jan. 1. It keeps the roughly 80% cut in the NOx limit for model-year 2027 engines. But it cuts mandatory emissions warranties from up to 450,000 miles to 100,000 miles, delays the 650,000-mile useful-life requirement to MY2031, and ends mandatory derates when diesel exhaust fluid systems fail. It also caps penalties for non-compliant engines at $7,722 for heavy heavy-duty and $5,932 for medium heavy-duty engines. EPA says the rule saves the industry $18 billion and up to $6,000 per new truck while keeping nearly 90% of projected emission reductions at half the cost.",
+   "background": "The 2023 rule had been expected to raise the price of MY2027 trucks sharply, which usually triggers pre-buying of older-standard trucks. Paccar now plans to sell both compliant engines and engines certified to the current 200-milligram standard, with buyers of the latter paying the per-engine penalty. FTR data show truck orders cooled in October amid regulatory uncertainty and then surged in November. The savings figures are EPA's own; the agency raised its estimate from $12 billion to $18 billion on the day of the final rule. No reaction from environmental groups or legal challenges had been reported.",
+   "problem": "The rule creates a market for paying to emit. Because the penalty is capped, manufacturers and fleets can choose between a cleaner, costlier engine and a dirtier one plus a fee. The warranty and useful-life cuts shift the cost of keeping emissions controls working from manufacturers to truck owners. Ending DEF derates removes the main enforcement mechanism in the field, so actual NOx outcomes may differ from certified ones.",
+   "where_why": "The issue arises where engine certification meets truck purchasing and in-use maintenance. A capped penalty works like a price on non-compliance, so the result depends on how the penalty compares with the cost of compliance and on how fleets' total-cost-of-ownership calculations shift. Regulatory uncertainty in late 2026 distorted the timing of orders. Weaker durability and enforcement requirements create moral hazard in maintaining aftertreatment systems.",
+   "stakeholders": [
+    {
+     "name": "Engine and truck makers (e.g., Paccar)",
+     "stake": "Lower compliance and warranty costs; product-line choice between compliant and penalty-paying engines"
+    },
+    {
+     "name": "Trucking fleets and owner-operators",
+     "stake": "Cheaper new trucks (up to $6,000 by EPA estimate) but more out-of-warranty repair risk"
+    },
+    {
+     "name": "EPA",
+     "stake": "Claims most of the emission benefits at half the cost; must defend the rule if challenged"
+    },
+    {
+     "name": "Communities near freight corridors",
+     "stake": "Exposure to NOx if real-world emissions exceed certified levels"
+    }
+   ],
+   "hints": [
+    "Model the penalty cap as a price on non-compliance and think about how a manufacturer chooses its product mix when buyers differ in duty cycle and how long they keep trucks.",
+    "Natural experiment: order timing around the October–November 2026 uncertainty and the final rule, set against earlier pre-buy episodes before emissions deadlines.",
+    "Warranty length as a lever on maintenance incentives: who maintains aftertreatment once coverage drops to 100,000 miles?"
+   ],
+   "data_leads": "FTR or ACT Class 8 order data (commercial; public alternative: Census M3 shipments); EPA engine certification data; Federal Register docket for the rule; FHWA vehicle registration statistics for fleet turnover.",
+   "keywords": [
+    "emissions standards",
+    "pre-buy behavior",
+    "fleet turnover",
+    "regulatory uncertainty",
+    "air pollution externalities"
+   ],
+   "dataset_candidates": [
+    "EPA annual certification data for vehicles and engines"
+   ],
+   "datasets": [
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Accelerating vehicle fleet turnover to achieve sustainable mobility goals",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1173",
+     "cites": 76,
+     "why": "Studies policies to speed vehicle fleet turnover for emission goals, a framework for how penalty and warranty changes affect replacement of older trucks."
+    },
+    {
+     "title": "Climate Policy Risk and Corporate Financial Decisions: Evidence from the NO x Budget Trading Program",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4617",
+     "cites": 126,
+     "why": "Shows that a NOx regulation shifted firms' financial decisions through cost shocks, a template for tracing how a NOx rule change reaches firm behavior."
+    }
+   ],
+   "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/",
+   "follows": [],
+   "source": "Trucking Dive",
+   "date": "Dec 18"
+  },
+  {
+   "candidate_id": 46,
+   "headline": "NOAA certifies The Metals Company's deep-sea nodule mining plan, a first for US commercial recovery",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "summary": "The Metals Company said on Tuesday, Dec. 15, 2026, that NOAA had certified its exploration and commercial recovery plan under the Deep Seabed Hard Mineral Resources Act (DSHMRA). That moves the application into environmental review, though it does not authorize operations. The application covers about 65,000 km² (about 25,000 square miles) of the Pacific's Clarion-Clipperton Zone between Hawaii and Mexico. The area holds an estimated 619 million tonnes of polymetallic nodules rich in copper, nickel, cobalt and manganese. Inside Climate News says it is the first commercial nodule-recovery application to reach this stage under US rules.",
+   "background": "TMC USA filed the application in January 2026 and says it has spent more than $750 million on studies. It is also seeking a separate exploration license for a larger area, USA-B. Before deciding whether to issue an exploration license and commercial recovery permit, NOAA must prepare an environmental impact statement and gather public and interagency comments. No timeline has been given.",
+   "problem": "Seabed nodules could become a new non-terrestrial source of battery and grid metals, but the environmental effects are poorly understood and contested. NRDC argues that DSHMRA requires withholding certification when significant adverse effects cannot be avoided through reasonable restrictions. Regulators have to decide under deep scientific uncertainty, while the firm faces a long, uncertain permitting path before it can earn revenue.",
+   "where_why": "The friction is in permitting at the very start of the minerals supply chain. Irreversible environmental impacts and limited baseline science make the trade-off hard to value. Long permitting timelines, combined with volatile nickel and cobalt prices, make the investment hard to time. Separately, the US route bypasses the International Seabed Authority process, though these notes do not cover that dispute.",
+   "stakeholders": [
+    {
+     "name": "The Metals Company (TMC USA)",
+     "stake": "Needs a permit to monetize more than $750M in study spending and the nodule resource"
+    },
+    {
+     "name": "NOAA",
+     "stake": "Must complete an EIS and make a defensible licensing decision under DSHMRA"
+    },
+    {
+     "name": "Environmental groups (e.g., NRDC)",
+     "stake": "Seek to block or tightly restrict mining over unavoidable ecosystem harm"
+    },
+    {
+     "name": "Battery and EV supply chains",
+     "stake": "A possible new, non-Chinese-processed source of nickel, cobalt, copper and manganese"
+    }
+   ],
+   "hints": [
+    "Real options lens: staged permitting (certification, EIS, license, permit) means each stage carries an option value, and that value depends on metal price volatility.",
+    "Compare with how terrestrial nickel and cobalt supply responded to price spikes. Would seabed supply cap prices, and how would downstream buyers weigh traceability claims?"
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries for nickel, cobalt, manganese and copper; NOAA DSHMRA docket and forthcoming EIS in the Federal Register; TMC SEC filings for cost and timeline disclosures.",
+   "keywords": [
+    "raw material security",
+    "nickel supply chain",
+    "biodiversity risk",
+    "permitting reform",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usgs_minerals",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Blockchain for Supply Chain Traceability: Business Requirements and Critical Success Factors",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13147",
+     "cites": 1194,
+     "why": "Uses cobalt mining as a motivating case for supply chain traceability requirements, relevant if seabed-sourced metals compete on provenance claims."
+    }
+   ],
+   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "follows": [],
+   "source": "Inside Climate News",
+   "date": "Dec 18"
+  },
+  {
+   "candidate_id": 36,
+   "headline": "ERCOT delays 'Batch Zero' large-load interconnection study results to Oct. 8, 2027",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+   "summary": "At a Dec. 17 open meeting with the Public Utility Commission of Texas, ERCOT said it will run its Batch Zero study from April to October 2027 and publish results on Oct. 8, 2027, six months later than planned. Batch Zero is the first group review for loads of 75MW or more seeking a grid connection. After a review that disqualified 18 projects (11.2GW) and approved 234 (155.6GW), 344 large loads totaling 180.1GW qualify for the batch, counting 110 already-energized projects. Developers must make financial commitments by Dec. 7, 2027, to keep allocated capacity, and a final transmission plan is due in March 2028.",
+   "background": "Regulators approved the batch approach in June 2026. It was paused when Gov. Greg Abbott ordered a review of whether data center projects were legitimate. At that point ERCOT was tracking about 474GW of large-load requests, 90% of them data centers or crypto mining. ERCOT projects data center peak demand of 184GW by 2032, about twice its 91GW record from July 2026. It expects to seek a regulatory exemption in February to extend an existing April 9 deadline; that exemption has not yet been sought or granted.",
+   "problem": "Speculative and duplicate requests swamp the queue, so the grid operator has to screen projects before it can study them. That screening delays every project. Developers lose up to a year of certainty on siting and capacity just as AI compute demand is moving quickly. Meanwhile the grid has to plan transmission for a load forecast that could be badly inflated.",
+   "where_why": "The bottleneck is the interconnection study stage between large-load developers and the system operator. Information asymmetry about which projects are real, plus low-cost options to file speculative requests, creates queue congestion. The sequential batch design and political intervention then add delay. The financial-commitment deadline is the mechanism meant to separate serious projects from the rest.",
+   "stakeholders": [
+    {
+     "name": "Data center and crypto developers",
+     "stake": "Delayed certainty on power delivery; must post financial commitments by Dec. 7, 2027 to keep capacity"
+    },
+    {
+     "name": "ERCOT",
+     "stake": "Must plan transmission for up to 180GW of qualifying load without overbuilding for phantom demand"
+    },
+    {
+     "name": "PUCT and the Texas governor's office",
+     "stake": "Balance economic development against grid reliability and screening project legitimacy"
+    },
+    {
+     "name": "Texas ratepayers",
+     "stake": "Exposure to transmission costs and reliability risk from forecast errors"
+    }
+   ],
+   "hints": [
+    "Mechanism design lens: batch studies plus commitment deposits as a screening device. How big must the deposit be to separate real projects from speculative ones?",
+    "Compare large-load queue attrition with the generation-queue attrition documented for PJM and other regions.",
+    "Puzzle: does study delay push siting to other markets or toward on-site generation?"
+   ],
+   "data_leads": "ERCOT large-load interconnection reports and PUCT dockets; LBNL Queued Up for comparison with generation queues; EIA-930 for ERCOT peak demand trends.",
+   "keywords": [
+    "interconnection queues",
+    "data center electricity demand",
+    "load forecasting",
+    "facility siting",
+    "capacity investment under uncertainty"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [],
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+   "follows": [
+    {
+     "id": "2026-12-11#1",
+     "label": "Dec 11 · ERCOT disqualifies 18 large-load projects (11.2 GW) from its first batch interco"
+    }
+   ],
+   "source": "DatacenterDynamics",
+   "date": "Dec 18"
+  },
+  {
+   "candidate_id": 10,
+   "headline": "Montana court strikes down state law blocking local plastic bag and cup rules on constitutional grounds",
+   "theme": "Circular Economy",
+   "original_url": "https://www.packagingdive.com/news/montana-jury-overturns-state-preemption-law-regulating-plastics/886195/",
+   "summary": "A Helena jury found that HB 407 (2021) violated Montanans' constitutional right to a clean and healthful environment, siding with plaintiffs on all four questions it considered. HB 407 barred local governments from regulating 'auxiliary containers' such as bags and cups. Lewis and Clark County District Judge Michael McMahon then struck the law down 'effective immediately'. Reports date the order to Dec. 15 or Dec. 16, 2026. Lawyers call it the first time a US court has found a state preemption of local single-use plastics rules unconstitutional.",
+   "background": "The Cottonwood Environmental Law Center and eight Montana residents filed the case in 2023. Estimates of how many states effectively restrict local plastics rules range from about 20 states to about 40% of states. Montana Free Press notes the decision left one key question unresolved. It is not yet known whether the state will appeal to the Montana Supreme Court. A Montana district court ruling does not bind other states.",
+   "problem": "State preemption laws have kept packaging rules uniform statewide, which simplifies compliance for retailers and packaging suppliers. With the ban gone, Montana cities could adopt a patchwork of bag and cup rules. Whether that happens, and whether it cuts waste or simply shifts it to other materials, is open, and an appeal could reverse the ruling.",
+   "where_why": "The conflict lies in federal-state-local jurisdiction over packaging policy. Industry pushes for uniform rules to avoid fragmented compliance and coordination costs. Localities want policy tailored to local waste and litter conditions. Montana's constitutional environmental right is unusual, which is why the ruling's reach beyond the state is limited.",
+   "stakeholders": [
+    {
+     "name": "Montana municipalities",
+     "stake": "Regain authority to restrict bags and cups if the ruling survives appeal"
+    },
+    {
+     "name": "Retailers and food-service operators",
+     "stake": "Face possible city-by-city compliance requirements and packaging substitution costs"
+    },
+    {
+     "name": "Plastic packaging producers",
+     "stake": "Possible loss of demand and a risk of similar constitutional challenges elsewhere"
+    },
+    {
+     "name": "State of Montana",
+     "stake": "Decide whether to appeal and defend its preemption law"
+    },
+    {
+     "name": "Environmental plaintiffs (Cottonwood and residents)",
+     "stake": "Establish a constitutional basis for local plastics regulation"
+    }
+   ],
+   "hints": [
+    "If cities act, staggered local ordinances could support a staggered difference-in-differences design, with attention to spillovers into neighboring jurisdictions.",
+    "Look at how firms respond to a regulatory patchwork: do multi-site retailers adopt the strictest local standard everywhere, the so-called California effect at city scale?"
+   ],
+   "data_leads": "Montana municipal ordinance records and council minutes; EPA materials and waste figures; Mintel GNPD for packaging format shifts; state court docket for the appeal.",
+   "keywords": [
+    "packaging regulation",
+    "federal-state jurisdiction",
+    "state environmental policy",
+    "litigation risk"
+   ],
+   "dataset_candidates": [
+    "Lewis and Clark County District Court docket for Cottonwood Environmental Law Center v. Montana (HB 407 case)"
+   ],
+   "datasets": [
+    "epa_msw"
+   ],
+   "related": [
+    {
+     "title": "Do E‐Waste Laws Create Behavioral Spillovers? Quasi‐Experimental Evidence from California",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13182",
+     "cites": 51,
+     "why": "Uses a quasi-experimental design on California e-waste laws to find behavioral spillovers, a ready template for studying local packaging rules if Montana cities act."
+    }
+   ],
+   "url": "https://www.packagingdive.com/news/montana-jury-overturns-state-preemption-law-regulating-plastics/886195/",
+   "follows": [],
+   "source": "Packaging Dive",
+   "date": "Dec 18"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 11,
+   "takeaway": "The paper proposes autonomous meal-delivery vehicles that act as mobile lockers, with customers walking to designated meeting points to collect their orders. It formalizes the joint optimization of vehicle routes and customer movements as the Autonomous Vehicle-Customer Coordination Delivery Problem.",
+   "connection": "Offers an urban last-mile counterpart to today's heavy-duty truck rule: shifting some travel to customers is another lever on delivery cost and emissions.",
+   "title": "EXPRESS: Meals on Autonomous Wheels: Delivery with Vehicle-Customer Coordination",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261520446"
+  }
+ ],
+ "thread_to_pull": "Three of today's stories are about who pays to hold something in reserve. GM's suppliers carry stockpile costs, ERCOT developers must post financial commitments to keep grid capacity, and truck makers can pay a capped penalty instead of meeting the NOx limit. In each case a price on flexibility or non-compliance is meant to filter behavior. Comparing how these mechanisms allocate risk between a dominant party and many smaller ones could be a fruitful lens across supply chains, grids and regulation.",
+ "also": [
+  {
+   "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+   "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+   "source": "Utility Dive",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Trump Administration Warns EUDR Puts $3.4 Billion of US Wood Products at Risk",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhajBId2p2TmZTcE1SZ3VVUGxFckpvOVgxa1dyT054TUt0Q0NkQjY5NUp4NFljcjFGVW5IdHNKZmtJaU5YUkNuUklwbHhscWMwb09oTWZnWFUxcFE1UlNMMC14Qks2dw?oc=5",
+   "source": "Wood Central",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Congressman Langworthy & Senator Gallego Introduce Bipartisan Legislation to Bring Transparency to AI Datacenter Energy & Water Use",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUVMxTHM2cjhXSURiYlY3VkUxQmxHZWVpSHpYUUZ3V0EyVFpUVUQ2SFU5UWl6Zk1ZYXRLTkdRelY4RkxvdTBGNTNzMzVGT1pfc0JpSUoxV05YRi1XeGtnOXNTR1lEcC02T1dmRW1vTXdoMkpoQld4Z0pNWnpDWXYxNzZMemV1LW45VHEzNXFIVnpfWG5wak9RSGxQVi1vTXZqTVVQWVF4ekd6VFFGTzZva1ZIQ21XXzBOT01sV294TFpzLWZtX1FJZjFiNnQzbHVmVGcwWmVKUFY2QVphREdNb2ZXWnJEWGFScTVvRnNCZTlWUzYxOGRFZU4tdndHUEk?oc=5",
+   "source": "the wellsville sun",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "source": "Supply Chain Dive",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Port of Los Angeles passes 10 million TEUs in 11 months for the first time",
+   "url": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  }
+ ]
+}
