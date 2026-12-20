@@ -1,0 +1,238 @@
+{
+ "overview": "This week regulators across many jurisdictions changed how the grid prices and screens AI data-center load. Texas approved a 15-year, 85% take-or-pay transmission charge and moved its cost allocation from 4CP to 12CP. Colorado, Georgia, Louisiana and Malaysia each adopted their own version of making large loads pay, and PJM warned it may curtail data centers next summer ahead of its Dec. 22 auction results. Running alongside: EU and US rules creating regulatory uncertainty about deadlines (EUDR, the forced-labour database, ETS reform, Section 232 on batteries, unspecified tariff deals) that is already distorting forward procurement and buffers, and evidence that mandatory ESG disclosure is producing headline commitments with thin substance behind them.",
+ "patterns": [
+  {
+   "title": "Pricing and screening speculative large-load demand",
+   "explanation": "Within one week, at least six jurisdictions adopted different instruments for the same problem: developers hold cheap options on grid capacity and know more than the utility about whether their projects are real. The instruments include Texas's take-or-pay minimum bill and its switch from 4CP to 12CP allocation, ERCOT's batch study with commitment deposits, Colorado's 15-year contracts and lower 25 MW threshold, Malaysia's proof-of-customer rule, Georgia's fuel-clause reallocation, and Louisiana's dedicated plants paid for by Meta. Behind-the-meter co-location (AWS at Comanche Peak) is emerging as a way around all of them. This variation across jurisdictions is a ready-made setting for contract-design and siting research.",
+   "item_ids": [
+    "2026-12-14#1",
+    "2026-12-14#2",
+    "2026-12-15#2",
+    "2026-12-15#3",
+    "2026-12-16#3",
+    "2026-12-17#1",
+    "2026-12-17#2",
+    "2026-12-18#1",
+    "2026-12-19#4",
+    "2026-12-20#1"
+   ]
+  },
+  {
+   "title": "Regulatory uncertainty about deadlines distorts procurement and buffers",
+   "explanation": "Several rules have uncertain timing or missing infrastructure. The EUDR has been postponed twice. The EU Forced Labour Risk Database is six months late. Post-2030 ETS reform has slipped into the new year. The Section 232 battery probe and the US–Vietnam and US–India deals leave scope and rates unknown. Firms respond by withholding forward offers (no Q2 2027 soybean meal offers), pre-buying, or building buffers and then abandoning them because holding costs bite (GM's paused stockpiling of Chinese parts). These are observable tests of real-options and inventory models under policy regime switching.",
+   "item_ids": [
+    "2026-12-20#5",
+    "2026-12-14#3",
+    "2026-12-15#5",
+    "2026-12-14#4",
+    "2026-12-16#4",
+    "2026-12-19#1"
+   ]
+  },
+  {
+   "title": "Disclosure incidence vs. substance",
+   "explanation": "Disclosure rates are high but the content behind them is weak. KPMG finds 76% of G250 firms disclose Scope 3, yet ESMA finds only 19% of CSRD transition plans are adequately specified and 44% give no information on how climate actions are financed. Similar measurement problems appear in SEBI's lighter regime for ESG raters, Texas's falling self-reported malfunction emissions (real improvement or less reporting?), EPR eco-modulation that depends on verifiable product attributes, and the disputed Giant remediation figure. For OM research the open question is whether supply-chain dependence explains where substance is missing.",
+   "item_ids": [
+    "2026-12-17#4",
+    "2026-12-18#3",
+    "2026-12-16#5",
+    "2026-12-20#2",
+    "2026-12-16#1",
+    "2026-12-17#5"
+   ]
+  },
+  {
+   "title": "Flexibility and rollbacks weaken environmental price signals, while sunk assets may lock behavior in",
+   "explanation": "More than 90% of ships met FuelEU via pooling and surplus prices fell after the deadline. EPA's capped NOx penalties turn compliance into a price on emitting. The Commission's proposed post-2030 ETS path slows the cap's decline. Against these softer signals, California shipping says it will keep at-berth controls despite losing the waiver, which suggests sunk capability can sustain compliance after a mandate ends. Together these items contrast compliance flexibility with incentives to invest in abatement.",
+   "item_ids": [
+    "2026-12-14#5",
+    "2026-12-19#2",
+    "2026-12-15#5",
+    "2026-12-20#4"
+   ]
+  }
+ ],
+ "developing": [
+  {
+   "title": "Texas large-load rule: from proposal to Project 58000",
+   "update": "The PUC moved from considering a new transmission cost formula to reportedly approving (5-0, Dec. 17) a 15-year, 85% take-or-pay charge and a switch from 4CP to 12CP allocation. Separately, ERCOT pushed Batch Zero results to Oct. 8, 2027, with financial commitments due Dec. 7, 2027. Next: confirm the effective date (reported as Jan. 6) and watch large-load request withdrawals and possible 2027 legislative revisions.",
+   "item_ids": [
+    "2026-12-14#1",
+    "2026-12-18#2",
+    "2026-12-20#1",
+    "2026-12-19#4"
+   ]
+  },
+  {
+   "title": "PJM capacity auction and data-center curtailment",
+   "update": "FERC let the 2029–30 auction proceed despite advocates' challenges to the load forecasts. Results are due Dec. 22, with prices expected at the cap and $5–10B in added costs. PJM has also warned it may curtail data centers in the D.C. region next summer, and a multi-state coalition led by Gov. Shapiro has filed a complaint at FERC. Watch the zonal results and how FERC handles the complaint.",
+   "item_ids": [
+    "2026-12-14#2",
+    "2026-12-17#1"
+   ]
+  },
+  {
+   "title": "EU supply-chain due diligence rules: EUDR and the forced-labour ban",
+   "update": "The EUDR applies to large and medium operators from Dec. 30, 2026, and feed makers report no soybean meal offers for Q2 2027. The Forced Labour Risk Database that underpins the 2027 product ban is six months late. Watch for last-minute changes to the EUDR date, early import data, and whether the database is published.",
+   "item_ids": [
+    "2026-12-20#5",
+    "2026-12-14#3"
+   ]
+  },
+  {
+   "title": "Freight capacity and reliability squeeze",
+   "update": "Truckload linehaul rates rose 11.8% year over year (contract renewals about +13%), and global container on-time arrivals fell to 22% as the network resynchronises after the return to Suez routing. Watch December Cass and Xeneta releases and the effects of the Gemini network overhaul.",
+   "item_ids": [
+    "2026-12-15#4",
+    "2026-12-16#2"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Take-or-pay as a screen: do minimum-bill large-load tariffs reduce phantom data-center demand or push siting elsewhere?",
+   "question": "Do long-term minimum-bill (take-or-pay) large-load tariffs and commitment deposits reduce speculative interconnection requests without deterring real projects? Do they shift data-center siting toward jurisdictions without such terms, or toward behind-the-meter co-location?",
+   "why_now": "Within one week, Texas (15-year, 85% of contracted peak, 75 MW threshold) and Colorado (15-year contracts, 25 MW threshold, higher demand charge) adopted sharply different contract terms. Malaysia added a proof-of-customer rule, and ERCOT disclosed the composition of its screened queue (18 projects disqualified, 344 qualifying, 180.1 GW). Neighboring PJM is fighting over the same forecasts with no screening contract. These staggered, documented policy dates give variation across jurisdictions and over time.",
+   "data": "ERCOT monthly large-load interconnection status reports (requests, withdrawals, energizations by size); PUCT Project No. 58000 and Colorado docket 26AL-0137E; PJM load forecast reports and capacity auction results; LBNL Queued Up for generation-queue comparison; announced data-center projects hand-coded with MW and location; EIA-861 sales by class.",
+   "identification": "Two parts. First, difference-in-differences on request and withdrawal rates in ERCOT before and after the July proposal and the Dec. 17 vote, against PJM, SPP and MISO, with Colorado as a second treated unit. Second, bunching tests just below the 75 MW (Texas) and 25 MW (Colorado) thresholds, where tariff terms change discontinuously. A stylized screening model can derive the minimum-take share needed to separate serious from speculative developers. Main threat: anticipation and confounding demand shocks. AI capex cycles and the ERCOT Batch Zero screening happened at the same time as the tariff, so withdrawals may reflect queue administration rather than tariff terms. Behind-the-meter deals such as AWS at Comanche Peak also offer an unobserved way out.",
+   "literature": "Supplier Competition with Option Contracts for Discrete Blocks of Capacity gives the reservation-contract structure. Strategic Communication for Capacity Alignment with Pricing in a Supply Chain models costless forecast overstatement, which is the PJM complaint. Capacity Investment Timing by Start-ups and Established Firms in New Markets speaks to how commitment terms differ for incumbent hyperscalers versus speculative developers. That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar frames the cross-subsidy question.",
+   "item_ids": [
+    "2026-12-20#1",
+    "2026-12-19#4",
+    "2026-12-16#3",
+    "2026-12-15#2",
+    "2026-12-14#2",
+    "2026-12-15#3",
+    "2026-12-14#1"
+   ]
+  },
+  {
+   "title": "Forward-market gaps under a compliance deadline: EUDR and soybean meal",
+   "question": "How does uncertainty about whether a traceability mandate will actually bind change forward contracting, import timing and origin mix for covered commodities, compared with uncovered substitutes? Do these effects grow with the number of supply-chain tiers between farm and buyer?",
+   "why_now": "The EUDR has been postponed twice and now applies Dec. 30, 2026. Feed makers report no Q2 2027 soybean meal offers. Each postponement announcement and the final application date are discrete events. Comparable uncertainty around the Section 232 battery probe and GM's reversal on stockpiling Chinese parts shows the same mechanism in other industries, which helps external validity.",
+   "data": "Eurostat Comext monthly imports by origin for covered products (soybean meal HS 2304, soybeans HS 1201) and uncovered substitutes (rapeseed/sunflower meal HS 2306); UN Comtrade export data for Brazil, Argentina and the US; FEFAC feed production; EUDR information system registrations; dated postponement announcements from the Official Journal.",
+   "identification": "Event study and triple difference: covered vs. uncovered protein meals, before vs. after each postponement or the application date, and high- vs. low-deforestation-risk origins. Pre-buying shows up as front-loaded imports before Dec. 30 and a Q1–Q2 2027 trough. A newsvendor model with a probabilistic regime switch generates predictions about buffer size. Main threat: soy-market fundamentals (South American harvest, US–China trade flows, freight disruption) move covered and uncovered meals differently. Substitution toward uncovered meals is also part of the treatment effect, which contaminates the control group.",
+   "literature": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier motivates why traceability costs rise with tier depth, as crushers and traders act as intermediaries. Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty provides the sourcing-response framing that this setting can test in an environmental-regulation context.",
+   "item_ids": [
+    "2026-12-20#5",
+    "2026-12-14#3",
+    "2026-12-14#4",
+    "2026-12-19#1",
+    "2026-12-16#4"
+   ]
+  },
+  {
+   "title": "Scope 3 dependence and the substance gap in CSRD transition plans",
+   "question": "Under mandatory ESRS E1 reporting, are firms whose emissions and abatement levers sit mostly with suppliers more likely to claim net-zero targets and transition plans without the required substance (Scope 3 coverage, quantified levers, financing)? After ESMA's enforcement review, do they fill the gaps or drop their commitments?",
+   "why_now": "ESMA's review of 86 issuers publishes explicit adequacy criteria: 81% claim a transition plan but only 19% are adequate, and 44% give no financing information. That gives a ready coding protocol and a dated enforcement signal before FY2026 reports. KPMG shows the US–EU gap in Scope 3 disclosure incidence, so incidence and quality can be separated.",
+   "data": "Hand-coded CSRD sustainability statements using the ESMA E1 data-point checklist (report ESMA32-846262651-6530); CDP climate and supply-chain responses for Scope 3 category shares; FactSet Revere supplier links for supplier geography and concentration; SBTi target dashboard; KPMG country-level disclosure rates.",
+   "identification": "Cross-sectional: regress adequacy scores on the Scope 3 share of total emissions and on supplier-network characteristics (share of suppliers outside CSRD scope, tier depth). Panel: compare FY2025 and FY2026 statements around ESMA's announced enforcement focus, using variation in how strict national enforcers are. Main threat: selection and scope changes. The Omnibus revisions to CSRD scope and timing may change who reports and what is required, and Scope 3 share is partly determined by industry, so industry fixed effects absorb much of the variation.",
+   "literature": "Misreporting of Mandatory ESG Disclosures: Evidence from Gender Pay Gap Information offers the misreporting lens under mandates. Climate Regulation and Emissions Abatement: Theory and Evidence from Firms’ Disclosures links disclosure to actual abatement. Supply Chain Carbon Footprinting and Climate Change Disclosures of Global Firms grounds the supplier-dependence channel. Are Firms Voluntarily Disclosing Emissions Greener? speaks to the comparison between voluntary US and mandatory EU disclosure.",
+   "item_ids": [
+    "2026-12-18#3",
+    "2026-12-17#4"
+   ]
+  }
+ ],
+ "watch": [
+  "Dec. 22: PJM 2029–30 capacity auction results, by zone, against shares of forecast data-center load, plus any FERC action on the multi-state complaint.",
+  "Dec. 30: EUDR applies to large and medium operators. Watch for last-minute EU changes and early signs in soybean meal and wood import flows.",
+  "Jan. 1–6: EPA heavy-duty NOx rollback takes effect (Jan. 1); Section 232 battery/ESS comments due (Jan. 6); Texas large-load 85% take-or-pay rule reportedly starts (Jan. 6, unconfirmed).",
+  "EU Circular Economy Act: compare the published text with the leaked drafts on scrap export powers and binding EPR eco-modulation, the basis for any later natural-experiment design."
+ ],
+ "items": {
+  "2026-12-14#1": "Texas PUC weighs changing transmission cost formula to shift more grid costs onto data centers and other large users",
+  "2026-12-14#2": "FERC lets PJM's 2029–30 capacity auction proceed despite seven states' advocates challenging data-center load forecasts",
+  "2026-12-14#3": "European Commission six months late on Forced Labour Risk Database that underpins EU forced-labour product ban",
+  "2026-12-14#4": "US Section 232 probe into batteries and storage systems puts Korean makers' US plants at risk through imported materials",
+  "2026-12-14#5": "Pooling dominates first-year FuelEU Maritime compliance as surplus prices fall after the pooling deadline",
+  "2026-12-15#1": "EU Commission to propose Circular Economy Act with single market for secondary raw materials, common EPR rules and scrap export powers",
+  "2026-12-15#2": "Malaysia raises grid connection charges and requires data centers to prove customers or lose power allocations",
+  "2026-12-15#3": "Texas PUC approves AWS behind-the-meter purchase of up to 1.2 GW from Vistra's Comanche Peak nuclear plant",
+  "2026-12-15#4": "Cass truckload linehaul index rises 11.8% year over year in November, the largest gain in a 23-month streak",
+  "2026-12-15#5": "EU member states fail to agree a position on post-2030 ETS reform; talks pushed into the new year",
+  "2026-12-16#1": "EU Circular Economy Act proposal moves toward harmonised, binding EPR fee eco-modulation across seven product streams",
+  "2026-12-16#2": "Container ship on-time arrivals fall to 22% in November 2026, sixth straight monthly decline",
+  "2026-12-16#3": "Colorado PUC adopts large-load tariff framework requiring data centers to cover their costs and 90% clean new generation",
+  "2026-12-16#4": "US signs joint statements with Vietnam and India on tariff deals, but tariff schedules and US concessions remain unclear",
+  "2026-12-16#5": "SEBI proposes a lighter, standalone regulatory framework for India's ESG rating providers",
+  "2026-12-17#1": "PJM says cutting power to data centers may be needed to avoid summer rolling outages in the D.C. region",
+  "2026-12-17#2": "Georgia PSC makes large-load customers such as data centers pay more of the fuel costs they cause",
+  "2026-12-17#3": "Stellantis to idle all 11 North American assembly plants (9 sites) intermittently through Q1 2027",
+  "2026-12-17#4": "KPMG: 76% of the world's largest firms disclose Scope 3, but US lags at 70% of top 100",
+  "2026-12-17#5": "CBP lifts forced-labor import ban on Giant bicycles after remediation; $112M+ repayment figure's attribution unclear",
+  "2026-12-18#1": "Louisiana regulators approve seven Entergy gas plants (about 5.2 GW, about $15bn) dedicated to Meta's Hyperion data center campus",
+  "2026-12-18#2": "Texas PUC reportedly approves plan to shift more grid costs onto data centers (details unverified)",
+  "2026-12-18#3": "ESMA review of 86 CSRD reports: most net-zero targets and transition plans fall short of ESRS requirements",
+  "2026-12-18#4": "NYC Council passes Delivery Protection Act aimed at Amazon's last-mile model (details unverified)",
+  "2026-12-18#5": "First Solar reportedly raises panel prices though new US price floors on imported silicon panels don't apply to it (details unverified)",
+  "2026-12-19#1": "GM reportedly eases its China-decoupling push and asks some suppliers to pause stockpiling Chinese parts over warehousing costs",
+  "2026-12-19#2": "EPA final rule keeps the 2027 heavy-duty NOx cut but slashes warranty, useful-life and derate requirements",
+  "2026-12-19#3": "NOAA certifies The Metals Company's deep-sea nodule mining plan, a first for US commercial recovery",
+  "2026-12-19#4": "ERCOT delays 'Batch Zero' large-load interconnection study results to Oct. 8, 2027",
+  "2026-12-19#5": "Montana court strikes down state law blocking local plastic bag and cup rules on constitutional grounds",
+  "2026-12-20#1": "Texas PUC requires large loads to pay for 85% of contracted peak capacity for 15 years",
+  "2026-12-20#2": "Self-reported malfunction emissions at Texas industrial plants fall for the first time in a decade",
+  "2026-12-20#3": "Korea Zinc signs 10-year zinc concentrate supply deal with Peru's Simsa",
+  "2026-12-20#4": "California ports and shipping signal they will keep at-berth emissions controls as Congress votes to overturn the state's waiver",
+  "2026-12-20#5": "EU feed makers warn of soybean meal gaps as EUDR application date of 30 December 2026 nears"
+ },
+ "dataset_candidates": [
+  {
+   "name": "Eurostat Comext trade database",
+   "mentions": 5
+  },
+  {
+   "name": "Global Forest Watch tree cover loss data",
+   "mentions": 4
+  },
+  {
+   "name": "Trase supply chain data",
+   "mentions": 4
+  },
+  {
+   "name": "NESO Transmission Entry Capacity (TEC) Register",
+   "mentions": 3
+  },
+  {
+   "name": "Eurostat packaging waste statistics (env_waspac)",
+   "mentions": 3
+  },
+  {
+   "name": "CISA ICS security advisories",
+   "mentions": 2
+  },
+  {
+   "name": "EIA weekly retail on-highway diesel prices",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat Comext monthly trade data",
+   "mentions": 2
+  },
+  {
+   "name": "PJM annual Load Forecast Report",
+   "mentions": 2
+  },
+  {
+   "name": "Net Zero Tracker company target database",
+   "mentions": 2
+  },
+  {
+   "name": "PJM Independent Market Monitor State of the Market reports",
+   "mentions": 2
+  },
+  {
+   "name": "IMO Data Collection System (DCS) fuel consumption reports",
+   "mentions": 2
+  },
+  {
+   "name": "Drewry World Container Index",
+   "mentions": 2
+  },
+  {
+   "name": "Shanghai Containerized Freight Index (SCFI)",
+   "mentions": 2
+  }
+ ]
+}
