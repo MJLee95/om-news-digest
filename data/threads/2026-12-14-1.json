@@ -9,84 +9,157 @@
     "2026-12-18#2"
    ],
    "note": "New thread. It opened with the Texas Tribune's Dec. 14, 2026 preview of the PUC vote on replacing 4CP. NBC 5's Dec. 18 headline reports the plan was approved, but the vote, its date and the final terms remain unverified pending the final order."
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    "2026-12-20#1"
+   ],
+   "note": "The new MLQ.ai report (citing T&D World and NBC 5) says the Dec. 17 rule was approved with softer terms than staff's draft: 85% of contracted peak for 15 years instead of 100% for 20 years. It adds that billing starts at grid-upgrade energization, upgrades must be paid in cash, and forfeits are credited back to customers. It also reports ERCOT's Dec. 16 Batch Zero delay; the 5-0 vote remains unconfirmed."
   }
  ],
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "brief": {
+    "title": "Texas PUC overhaul of transmission cost allocation for data centers",
+    "summary": "Under a Senate Bill 6 mandate, the Public Utility Commission of Texas (PUC) is replacing ERCOT's '4CP' transmission cost formula with '12CP' and adding a 20-year minimum bill for loads of 75 MW or more. The goal is to shift grid costs from households onto data centers and other large users. A Dec. 18, 2026 NBC 5 headline reports the plan was approved, but the vote, its date and the final terms are not yet confirmed in PUC records (Project No. 58000).",
+    "origin": "ERCOT has used 4CP for an estimated 20+ years. Under it, each class's share of transmission costs depends on its demand in the single busiest 15 minutes of June, July, August and September. That lets large users who can cut back at those moments avoid much of the cost. In 2023, bitcoin miners earning millions by curtailing drew political anger. In 2025 the 89th Legislature passed SB 6. Section 6 orders the PUC to review 4CP and revise its rules by Dec. 31, 2026. SB 6 also sets a $100,000 study fee and interconnection standards for loads of 75 MW or more. Gov. Abbott reportedly issued a directive around June 10, 2026 that data centers 'fully fund' infrastructure costs (not checked against the governor's office). PUC staff filed a proposed 12CP rule with a large-load minimum bill on June 12, 2026. The rule was published in the Texas Register on July 24, 2026, amending 16 TAC §25.192 and §25.193 and adding §25.252. Comments were due Aug. 11. Staff revised the draft on Nov. 24 without reopening comment. A Dec. 3 vote was postponed. Staff filed a 210-page recommended final order on Dec. 10 as Item 19 for the Dec. 17 open meeting.",
+    "causes": "Several drivers are at work:\n- **Surging demand:** Data centers are seeking very large amounts of power.\n- **Costly build-out:** ERCOT is undertaking a large transmission expansion; one unverified secondary estimate puts its 765-kV network at about $33B.\n- **Equity concerns:** A PUC report found households paid 47% of transmission costs in 2020–2024 while making up only 38% of peak demand measured daily, because households draw heavily at exactly the tight times.\n- **Design flaw:** 4CP rewards strategic curtailment at a few summer intervals.\n- **Political pressure:** The Legislature and governor want large loads to pay and households to be protected.\n- **Stranded-cost risk:** Utilities could build for speculative loads that never materialize.",
+    "actors": [
+     {
+      "name": "Public Utility Commission of Texas and staff",
+      "role": "Writes and adopts the 12CP/minimum-bill rule in Project 58000",
+      "stake": "Meet the SB 6 deadline of Dec. 31, 2026. Staff argue simpler rules leave less room for 'gamesmanship' and rejected a separate data-center rate class as possibly discriminatory."
+     },
+     {
+      "name": "Texas Legislature and Gov. Abbott",
+      "role": "Mandated the review through SB 6 and pushed for data centers to bear costs",
+      "stake": "Protect household bills while keeping Texas attractive to investment"
+     },
+     {
+      "name": "Data Center Coalition and developers (e.g., Skybox)",
+      "role": "Opposed a heavy minimum bill",
+      "stake": "Proposed lighter terms (75% for 13 years or 80% for 9 years) and warned projects could move to other states. Skybox objects to sharing the cost of the whole Batch Zero transmission plan."
+     },
+     {
+      "name": "Office of Public Utility Counsel and Sierra Club",
+      "role": "Advocates for residential consumers",
+      "stake": "OPUC wanted the minimum to last 40–50 years, matching the life of transmission lines. Sierra Club backs staff's plan and wants a lower 25 MW threshold."
+     },
+     {
+      "name": "Large industrials and utilities (TIEC, Oncor, AEP, NRG)",
+      "role": "Proposed shorter or softer terms",
+      "stake": "TIEC proposed 5 years and Oncor at least 10. AEP wanted a 24-month deposit. NRG proposed stepping down to 25%. At stake for them are their cost exposure and how much stranded-asset risk they carry."
+     },
+     {
+      "name": "Flexibility providers and generators (Voltus, Antora, Texas Competitive Power Advocates)",
+      "role": "Late filers seeking carve-outs",
+      "stake": "Voltus wants Oct–Dec 2026 peaks excluded as near-retroactive. Antora wants loads that accept binding curtailment exempted. TCPA wants co-located loads billed on net rather than gross use, and asked the PUC to release the modeling behind the 100% figure."
+     }
+    ],
+    "status": "Staff's recommended final order includes:\n- **Formula:** 12CP, one 30-minute peak every month, replacing four summer peaks.\n- **Minimum bill for loads of 75 MW or more:** billed on the highest of 100% of contracted peak demand, the highest demand in the 12 months ending Sept. 30, or 12CP demand.\n- **Term:** 240 monthly payments (20 years), starting when ERCOT says delivery facilities are energized. A customer leaving early owes the remaining payments within 90 days.\n- **Security deposit:** 60 months of charges.\n\nNBC 5 reports approval, but the vote count, any changes from staff's draft, and the docket order are unverified. No dollar estimates of the cost shift are available. Experts note total transmission spending is rising, so household bills may not fall.",
+    "watch": [
+     "Final order text in PUC Project No. 58000: confirm the Dec. 17, 2026 vote and any changes to the 100%/20-year terms (SB 6 deadline is Dec. 31, 2026)",
+     "Utility compliance tariffs due within 30 days of adoption",
+     "Investor-owned utilities' applications to move retail transmission rates to 12CP, due by June 1, 2027",
+     "ERCOT's first 12CP report, due Dec. 1, 2027, using Oct. 1, 2026 to Sept. 30, 2027 data"
+    ],
+    "research": [
+     {
+      "question": "How does moving from 4CP to 12CP change large loads' incentives to curtail at peak, and what happens to system peak and demand-response participation?",
+      "shock": "Adoption of 12CP in Project 58000 (Dec. 2026), with ERCOT measurement starting Oct. 1, 2026",
+      "data": "ERCOT 15- and 30-minute load data, demand-response and curtailment records, 4CP and 12CP reports from ERCOT and the PUC"
+     },
+     {
+      "question": "Do long take-or-pay minimum bills (100% of contracted demand for 20 years) deter or relocate data-center siting? How should a capacity contract be designed to trade off stranded-asset risk against attracting investment?",
+      "shock": "SB 6 (2025) and the 75 MW minimum-bill rule (Dec. 2026)",
+      "data": "ERCOT large-load interconnection queue and Batch Zero filings, data-center announcements in Texas versus other states, PUC comment filings with the parties' proposed terms"
+     },
+     {
+      "question": "How do different transmission cost-allocation rules redistribute costs across customer classes as transmission investment grows?",
+      "shock": "Switch from 4CP to 12CP",
+      "data": "PUC report in Project 58484 (47% vs. 38% finding), utility rate cases and compliance tariffs, ERCOT transmission plans"
+     }
+    ]
+   }
+  }
+ ],
  "brief": {
   "title": "Texas PUC overhaul of transmission cost allocation for data centers",
-  "summary": "Under a Senate Bill 6 mandate, the Public Utility Commission of Texas (PUC) is replacing ERCOT's '4CP' transmission cost formula with '12CP' and adding a 20-year minimum bill for loads of 75 MW or more. The goal is to shift grid costs from households onto data centers and other large users. A Dec. 18, 2026 NBC 5 headline reports the plan was approved, but the vote, its date and the final terms are not yet confirmed in PUC records (Project No. 58000).",
-  "origin": "ERCOT has used 4CP for an estimated 20+ years. Under it, each class's share of transmission costs depends on its demand in the single busiest 15 minutes of June, July, August and September. That lets large users who can cut back at those moments avoid much of the cost. In 2023, bitcoin miners earning millions by curtailing drew political anger. In 2025 the 89th Legislature passed SB 6. Section 6 orders the PUC to review 4CP and revise its rules by Dec. 31, 2026. SB 6 also sets a $100,000 study fee and interconnection standards for loads of 75 MW or more. Gov. Abbott reportedly issued a directive around June 10, 2026 that data centers 'fully fund' infrastructure costs (not checked against the governor's office). PUC staff filed a proposed 12CP rule with a large-load minimum bill on June 12, 2026. The rule was published in the Texas Register on July 24, 2026, amending 16 TAC §25.192 and §25.193 and adding §25.252. Comments were due Aug. 11. Staff revised the draft on Nov. 24 without reopening comment. A Dec. 3 vote was postponed. Staff filed a 210-page recommended final order on Dec. 10 as Item 19 for the Dec. 17 open meeting.",
-  "causes": "Several drivers are at work:\n- **Surging demand:** Data centers are seeking very large amounts of power.\n- **Costly build-out:** ERCOT is undertaking a large transmission expansion; one unverified secondary estimate puts its 765-kV network at about $33B.\n- **Equity concerns:** A PUC report found households paid 47% of transmission costs in 2020–2024 while making up only 38% of peak demand measured daily, because households draw heavily at exactly the tight times.\n- **Design flaw:** 4CP rewards strategic curtailment at a few summer intervals.\n- **Political pressure:** The Legislature and governor want large loads to pay and households to be protected.\n- **Stranded-cost risk:** Utilities could build for speculative loads that never materialize.",
+  "summary": "On Dec. 17, 2026 the Public Utility Commission of Texas (PUC) approved Project No. 58000, implementing Senate Bill 6. The rule replaces ERCOT's summer-only 4CP transmission cost formula with year-round 12CP. It also requires loads of 75 MW or more to pay at least 85% of contracted peak demand for 15 years, which is softer than staff's draft of 100% for 20 years. The terms come from news reports and are not yet confirmed against the adopted text in PUC records.",
+  "origin": "ERCOT has long used 4CP. Each customer class's share of transmission costs depends on its demand in the peak 15-minute interval of June, July, August and September. Large users who curtail at those moments avoid much of the cost. In 2023, bitcoin miners earning millions by curtailing during tight periods drew political anger. In 2025 the Legislature passed SB 6, which ordered the PUC to revise the formula by Dec. 31, 2026 and to write rules for large loads of 75 MW or more. A PUC review in Project 58484 found that households paid 47% of transmission costs in 2020–2024 while making up 38% of peak demand measured daily.\n\nKey dates for Project 58000:\n- **July 9, 2026:** first proposed, with a 20-year payment term.\n- **July 24, 2026:** published in the Texas Register.\n- **Nov. 24, 2026:** staff revised the draft.\n- **Dec. 3, 2026:** scheduled vote postponed.\n- **Dec. 10, 2026:** staff filed a recommended final order setting the minimum bill at 100% of contracted demand for 240 months, with a 60-month security deposit.\n- **Dec. 16, 2026:** ERCOT filed a revised schedule delaying its first large-load study batch ('Batch Zero').\n- **Dec. 17, 2026:** the PUC approved the rule.",
+  "causes": "- **Demand surge:** ERCOT says proposed data centers could triple Texas peak demand within six years if all were built. An ERCOT survey found 286 of 429 projects have no customer yet.\n- **Unfair cost split:** 4CP let large users avoid costs by curtailing at a few summer peaks, shifting costs onto households.\n- **Stranded-cost risk:** regulators want to avoid households paying for lines built for data centers that never materialize or later leave.\n- **Political pressure:** the Legislature and the governor want large loads to pay.\n- **Rising spending:** total transmission spending is growing, so household bills may not fall even with a smaller share.",
   "actors": [
    {
-    "name": "Public Utility Commission of Texas and staff",
-    "role": "Writes and adopts the 12CP/minimum-bill rule in Project 58000",
-    "stake": "Meet the SB 6 deadline of Dec. 31, 2026. Staff argue simpler rules leave less room for 'gamesmanship' and rejected a separate data-center rate class as possibly discriminatory."
+    "name": "Public Utility Commission of Texas (Chairman Thomas Gleeson)",
+    "role": "Adopted the 12CP formula and large-load minimum bill in Project 58000",
+    "stake": "Keep data-center investment coming while 'protecting ratepayers from bearing all of the costs', and meet the SB 6 deadline"
    },
    {
-    "name": "Texas Legislature and Gov. Abbott",
-    "role": "Mandated the review through SB 6 and pushed for data centers to bear costs",
+    "name": "ERCOT",
+    "role": "Grid operator managing a queue of more than 400 data-center requests and the Batch Zero studies",
+    "stake": "Plan transmission under uncertain demand. Batch Zero was delayed on Dec. 16, and about 160 requesters agreed to release survey answers in February."
+   },
+   {
+    "name": "Data Center Coalition and developers",
+    "role": "Opposed heavy minimum bills earlier in the docket",
+    "stake": "Had sought lighter terms such as 75% for 13 years. They face 15-year take-or-pay exposure starting at energization, and worry about the security and competitive risks of disclosure."
+   },
+   {
+    "name": "Flexible loads (bitcoin miners, demand-response and district-energy advocates)",
+    "role": "Lose the 4CP incentive to curtail at summer peaks",
+    "stake": "Revenue from peak avoidance. The International District Energy Association's Rob Thornton argues the rule should reward facilities designed to be flexible."
+   },
+   {
+    "name": "Residential advocates (Office of Public Utility Counsel, Sierra Club)",
+    "role": "Pushed for long minimum terms and a bigger large-load share",
+    "stake": "Lower household cost share. The Sierra Club's Cyrus Reed says households' 'share of the pie is a little bit less'."
+   },
+   {
+    "name": "Texas Legislature and Governor-elect Gina Hinojosa",
+    "role": "Wrote the SB 6 mandate; discussing new protections for the 2027 session",
     "stake": "Protect household bills while keeping Texas attractive to investment"
-   },
-   {
-    "name": "Data Center Coalition and developers (e.g., Skybox)",
-    "role": "Opposed a heavy minimum bill",
-    "stake": "Proposed lighter terms (75% for 13 years or 80% for 9 years) and warned projects could move to other states. Skybox objects to sharing the cost of the whole Batch Zero transmission plan."
-   },
-   {
-    "name": "Office of Public Utility Counsel and Sierra Club",
-    "role": "Advocates for residential consumers",
-    "stake": "OPUC wanted the minimum to last 40–50 years, matching the life of transmission lines. Sierra Club backs staff's plan and wants a lower 25 MW threshold."
-   },
-   {
-    "name": "Large industrials and utilities (TIEC, Oncor, AEP, NRG)",
-    "role": "Proposed shorter or softer terms",
-    "stake": "TIEC proposed 5 years and Oncor at least 10. AEP wanted a 24-month deposit. NRG proposed stepping down to 25%. At stake for them are their cost exposure and how much stranded-asset risk they carry."
-   },
-   {
-    "name": "Flexibility providers and generators (Voltus, Antora, Texas Competitive Power Advocates)",
-    "role": "Late filers seeking carve-outs",
-    "stake": "Voltus wants Oct–Dec 2026 peaks excluded as near-retroactive. Antora wants loads that accept binding curtailment exempted. TCPA wants co-located loads billed on net rather than gross use, and asked the PUC to release the modeling behind the 100% figure."
    }
   ],
-  "status": "Staff's recommended final order includes:\n- **Formula:** 12CP, one 30-minute peak every month, replacing four summer peaks.\n- **Minimum bill for loads of 75 MW or more:** billed on the highest of 100% of contracted peak demand, the highest demand in the 12 months ending Sept. 30, or 12CP demand.\n- **Term:** 240 monthly payments (20 years), starting when ERCOT says delivery facilities are energized. A customer leaving early owes the remaining payments within 90 days.\n- **Security deposit:** 60 months of charges.\n\nNBC 5 reports approval, but the vote count, any changes from staff's draft, and the docket order are unverified. No dollar estimates of the cost shift are available. Experts note total transmission spending is rising, so household bills may not fall.",
+  "status": "Reported adopted terms (Dec. 17, 2026), per NBC 5 and MLQ.ai citing T&D World:\n- **Formula:** 12CP, each month's single highest 30-minute interval, replaces summer 4CP.\n- **Minimum bill for loads of 75 MW or more:** 180 monthly transmission payments (15 years), based on the higher of 85% of contracted peak demand or 12CP demand. Payments are owed even if the customer uses less or shuts down.\n- **Billing start:** when the grid upgrades serving the customer are energized, even if the facility is not yet running.\n- **Upgrade costs:** paid in cash, with no utility allowance, plus financial security.\n- **Forfeits:** forfeited deposits and termination fees return to customers as a rate credit within 60 days.\n\nStill unverified or open:\n- The 5-0 vote.\n- Whether the formula change and the 85% rule are one rule or two separate actions.\n- The final adopted text, effective date and Texas Register publication.\n- Any motions for rehearing or court appeals.\n- Dollar estimates of the cost shift.",
   "watch": [
-   "Final order text in PUC Project No. 58000: confirm the Dec. 17, 2026 vote and any changes to the 100%/20-year terms (SB 6 deadline is Dec. 31, 2026)",
-   "Utility compliance tariffs due within 30 days of adoption",
-   "Investor-owned utilities' applications to move retail transmission rates to 12CP, due by June 1, 2027",
-   "ERCOT's first 12CP report, due Dec. 1, 2027, using Oct. 1, 2026 to Sept. 30, 2027 data"
+   "Final order and Texas Register publication for Project No. 58000. Confirm the vote, the 85%/180-month terms and the effective date; also check for any rehearing motions.",
+   "February 2027: public release of survey answers from about 160 ERCOT data-center requesters (water use, noise, etc.), alongside ERCOT's revised Batch Zero schedule.",
+   "2027 Texas legislative session: possible new large-load ratepayer protections.",
+   "Utility compliance tariffs (reportedly within 30 days of adoption), investor-owned utility 12CP retail filings (reportedly by June 1, 2027), and ERCOT's first 12CP report (reportedly Dec. 1, 2027)."
   ],
   "research": [
    {
-    "question": "How does moving from 4CP to 12CP change large loads' incentives to curtail at peak, and what happens to system peak and demand-response participation?",
-    "shock": "Adoption of 12CP in Project 58000 (Dec. 2026), with ERCOT measurement starting Oct. 1, 2026",
-    "data": "ERCOT 15- and 30-minute load data, demand-response and curtailment records, 4CP and 12CP reports from ERCOT and the PUC"
+    "question": "How does moving from summer 4CP to year-round monthly 12CP change large loads' peak curtailment behavior, demand-response participation and system peaks?",
+    "shock": "PUC adoption of 12CP on Dec. 17, 2026",
+    "data": "ERCOT interval load data, 4CP/12CP interval reports, demand-response and curtailment records, load data for bitcoin-mining sites"
    },
    {
-    "question": "Do long take-or-pay minimum bills (100% of contracted demand for 20 years) deter or relocate data-center siting? How should a capacity contract be designed to trade off stranded-asset risk against attracting investment?",
-    "shock": "SB 6 (2025) and the 75 MW minimum-bill rule (Dec. 2026)",
-    "data": "ERCOT large-load interconnection queue and Batch Zero filings, data-center announcements in Texas versus other states, PUC comment filings with the parties' proposed terms"
+    "question": "Do long take-or-pay minimum bills (85% of contracted peak for 15 years, billed from energization) cause speculative projects to exit the queue or relocate? What contract terms balance stranded-asset risk against attracting investment?",
+    "shock": "Dec. 17, 2026 minimum-bill rule plus the Batch Zero delay; compare staff's 100%/20-year proposal with the adopted 85%/15-year terms",
+    "data": "ERCOT large-load queue and survey answers (286 of 429 projects without a customer), Batch Zero filings, data-center siting announcements in Texas versus other states, the parties' proposed terms in the PUC docket"
    },
    {
-    "question": "How do different transmission cost-allocation rules redistribute costs across customer classes as transmission investment grows?",
+    "question": "How do cost-allocation rules redistribute rising transmission costs across customer classes, and do household bills actually fall?",
     "shock": "Switch from 4CP to 12CP",
-    "data": "PUC report in Project 58484 (47% vs. 38% finding), utility rate cases and compliance tariffs, ERCOT transmission plans"
+    "data": "PUC Project 58484 report (47% vs. 38%), utility compliance tariffs and rate cases, ERCOT transmission plans"
    }
   ]
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "items": [
   "2026-12-14#1",
-  "2026-12-18#2"
+  "2026-12-18#2",
+  "2026-12-20#1"
  ],
  "sources": [
   "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/",
-  "https://interchange.puc.texas.gov/Documents/58484_14_1537328.PDF",
-  "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+  "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/",
+  "https://mlq.ai/news/texas-makes-data-centers-pay-for-85-of-reserved-grid-capacity-for-15-years/",
   "https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html",
-  "https://loadfactornews.com/readings/2026/12/12/texas-puc-58000-adoption-order-december-17-voltus-antora-tcpa-late-filings/",
-  "https://www.texaspowercost.com/news/texas-transmission-cost-allocation-4cp-overhaul-2026.php",
-  "https://www.texaspowercost.com/news/ercot-batch-zero-data-center-interconnection-2026.php",
-  "https://www.energychoicematters.com/stories/20260612a.html"
+  "https://interchange.puc.texas.gov/Documents/58484_14_1537328.PDF",
+  "https://capitol.texas.gov/tlodocs/89R/handouts/C4502026042310001/3a7e8e69-0a51-4ddc-ab4b-232202b0cba5.PDF",
+  "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge"
  ]
 }

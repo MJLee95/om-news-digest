@@ -1,0 +1,388 @@
+{
+ "intro": "Today's issue spans two Texas stories, a new large-load grid tariff and a drop in self-reported malfunction emissions, plus three supply-side stories: a Korean smelter locking in Peruvian zinc for a decade, California ports facing a federal rollback of at-berth rules, and EU feed makers bracing for the deforestation regulation. Two of the stories ([73], [53]) rest on background reporting because the original articles could not be opened.",
+ "items": [
+  {
+   "candidate_id": 38,
+   "headline": "Texas PUC requires large loads to pay for 85% of contracted peak capacity for 15 years",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://mlq.ai/news/texas-makes-data-centers-pay-for-85-of-reserved-grid-capacity-for-15-years/",
+   "summary": "On Dec. 17 the Public Utility Commission of Texas approved Project No. 58000, reportedly 5-0. Loads of 75 MW or more, such as data centers, must make 180 monthly transmission payments based on 85% of contracted peak demand or on their 12CP demand. Billing starts when the grid upgrades serving the customer are energized, even if the facility is not yet running. The rule also replaces the summer-only 4CP cost allocation with year-round 12CP measured in 30-minute intervals.",
+   "background": "ERCOT has found that peak demand could triple within six years if every proposed data center were built, though not all are expected to be. Developers can file interconnection requests cheaply, which inflates queues and complicates transmission planning. The July 9 proposal used a 20-year term, which was cut to 15. Large users must now pay for interconnection upgrades in cash and post financial security. Forfeited security and termination fees flow back to the grid as a wholesale rate credit, filed within 60 days. Commissioner Hjaltman noted that 85% is on the aggressive end compared with other states, where most commitment terms run 12 to 15 years.",
+   "problem": "The rule is a take-or-pay capacity reservation contract between the grid and large loads. It aims to stop other ratepayers from absorbing stranded transmission costs and to screen out speculative requests. The tension is that it may raise the cost of entry for real projects. Moving from 4CP to 12CP also weakens the strong incentive large users, including bitcoin miners, had to curtail at summer peaks, which could reduce demand flexibility when the grid is strained.",
+   "where_why": "The friction sits at the interconnection and transmission cost-allocation stage. It stems from information asymmetry: developers know which projects are real, while the utility and the PUC do not. Transmission must be built before load materializes, so capacity investment is lumpy and uncertain. Cost allocation rules then decide who bears the risk of stranded assets. Implementation and oversight remain open questions, the start date (reported as Jan. 6) is unconfirmed, and the Legislature may revisit the rule in 2027.",
+   "stakeholders": [
+    {
+     "name": "Data center developers and the Data Center Coalition",
+     "stake": "Accept paying for reserved capacity in principle, but face higher fixed commitments and cash and collateral needs before they earn revenue."
+    },
+    {
+     "name": "Residential and small commercial ratepayers",
+     "stake": "Protection from bearing the transmission costs of large-load growth that may never show up."
+    },
+    {
+     "name": "ERCOT and transmission utilities",
+     "stake": "Cleaner demand signals for planning and lower risk of stranded upgrades."
+    },
+    {
+     "name": "Bitcoin miners and other flexible loads",
+     "stake": "Lose some of the value of curtailing at the four summer peaks under the switch to 12CP."
+    },
+    {
+     "name": "PUCT and the Texas Legislature",
+     "stake": "Balance affordability, reliability and economic development, with possible legislative changes in 2027."
+    }
+   ],
+   "hints": [
+    "Treat the tariff as a capacity option or reservation contract: the 85% minimum-take and 15-year term act as screening devices against speculative requests. Ask how they shift the separating equilibrium between serious and speculative developers.",
+    "Compare large-load request volumes and withdrawals in ERCOT before and after the July proposal and the December vote. Contrast with states that use 12-15 year terms or lower minimum-bill percentages.",
+    "Puzzle: 12CP spreads peak-coincident charges across all months. Does that reduce or simply relocate the flexible-load response that 4CP concentrated in summer?"
+   ],
+   "data_leads": "ERCOT large-load interconnection status reports and monthly 12CP/4CP data; PUCT Project No. 58000 docket filings; LBNL queue data and EIA-930 hourly demand for comparison.",
+   "keywords": [
+    "large-load tariffs",
+    "interconnection queues",
+    "data center electricity demand",
+    "demand response",
+    "collateral requirements"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "state_puc"
+   ],
+   "related": [
+    {
+     "title": "Supplier Competition with Option Contracts for Discrete Blocks of Capacity",
+     "journal": "Operations Research",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/opre.2017.1593",
+     "cites": 47,
+     "why": "Models competition over reservation and execution prices for discrete capacity blocks, a close analogue to a minimum-take capacity commitment for large loads."
+    },
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 48,
+     "why": "Studies how utility tariff design shifts costs among customer classes and can drive firms to exit a market, the same fairness and siting trade-off this rule faces."
+    }
+   ],
+   "url": "https://mlq.ai/news/texas-makes-data-centers-pay-for-85-of-reserved-grid-capacity-for-15-years/",
+   "follows": [
+    {
+     "id": "2026-12-14#1",
+     "label": "Dec 14 · Texas PUC weighs changing transmission cost formula to shift more grid costs ont"
+    },
+    {
+     "id": "2026-12-18#2",
+     "label": "Dec 18 · Texas PUC reportedly approves plan to shift more grid costs onto data centers (d"
+    }
+   ],
+   "source": "MLQ.ai",
+   "date": "Dec 19"
+  },
+  {
+   "candidate_id": 3,
+   "headline": "Self-reported malfunction emissions at Texas industrial plants fall for the first time in a decade",
+   "theme": "Sustainable Operations",
+   "original_url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "summary": "An Environment Texas report finds that oil and gas companies and other industrial operators reported far fewer unpermitted emissions events from equipment malfunctions or system failures between FY2023 and FY2025. Almost 1,800 incidents were reported in the latest fiscal year, less than half the 3,400 reported in 2015. It is the first decline the group has logged in its ten years of tracking.",
+   "background": "Texas facilities self-report emissions events, meaning releases outside their permits caused by upsets, malfunctions, startups or shutdowns, to the state regulator TCEQ. According to TCEQ data compiled by Future Heist, more than half of recent reports came from Permian Basin oilfields and about 30% from Gulf Coast refineries, chemical plants and export terminals. The largest single event was the startup of Train 7 at Cheniere's Corpus Christi LNG plant. It lasted a year and released 10 million lbs of pollutants, including 8 million lbs of carbon monoxide and 2 million lbs of nitrogen oxides.",
+   "problem": "It is unclear whether the decline reflects better maintenance and reliability, deterrence from citizen lawsuits (the Sierra Club and Environment Texas won settlements against two Permian gas plants), better state oversight, or simply less reporting. Advocates say many releases go unreported, and permitted emissions remain very large. The report itself says unauthorized pollution 'remains a serious problem.'",
+   "where_why": "The problem arises at the plant operations and maintenance stage and at the self-reporting interface with the regulator. The underlying friction is information asymmetry: the operator observes malfunctions, while the regulator and the public depend on self-reports. Enforcement intensity and litigation risk shape both actual reliability investment and the incentive to report.",
+   "stakeholders": [
+    {
+     "name": "Oil, gas, petrochemical and LNG operators",
+     "stake": "Avoid penalties and lawsuits while managing the cost of maintenance and startup practices."
+    },
+    {
+     "name": "TCEQ",
+     "stake": "Credibility of oversight that relies on self-reported events."
+    },
+    {
+     "name": "Environmental NGOs (Environment Texas, Sierra Club)",
+     "stake": "Use citizen suits and public pressure to cut releases and need credible data to show impact."
+    },
+    {
+     "name": "Fenceline communities in the Permian and Gulf Coast",
+     "stake": "Exposure to carbon monoxide, nitrogen oxides and other releases from upsets."
+    }
+   ],
+   "hints": [
+    "Separate a real reduction from a reporting effect: compare self-reported events with independent measures such as satellite or monitor data around the same facilities.",
+    "Use the timing of citizen-suit settlements as a shock and look for spillovers to nearby or peer facilities. This is a general deterrence lens.",
+    "Startups of new units, such as LNG trains, are a distinct operational risk. Look at the link between capacity expansion and malfunction emissions."
+   ],
+   "data_leads": "TCEQ Air Emission Event Reports (facility-level, with event type and duration); EPA GHGRP and TRI for permitted-emission baselines; court dockets for citizen-suit settlements.",
+   "keywords": [
+    "regulatory enforcement",
+    "emissions monitoring",
+    "maintenance scheduling",
+    "air pollution externalities",
+    "litigation risk"
+   ],
+   "dataset_candidates": [
+    "TCEQ Air Emission Event Reports database"
+   ],
+   "datasets": [
+    "epa_ghgrp",
+    "epa_tri"
+   ],
+   "related": [
+    {
+     "title": "Innovating Green: Competition Meets Regulation",
+     "journal": "Management Science",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/mnsc.2023.00600",
+     "cites": 54,
+     "why": "Uses county nonattainment status as exogenous regulatory pressure to study environmental responses, a template for identifying enforcement effects."
+    }
+   ],
+   "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "follows": [],
+   "source": "Inside Climate News",
+   "date": "Dec 20"
+  },
+  {
+   "candidate_id": 46,
+   "headline": "Korea Zinc signs 10-year zinc concentrate supply deal with Peru's Simsa",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.koreaherald.com/article/10974161",
+   "summary": "On Dec. 17 in Lima, during President Lee Jae-myung's state visit, Korea Zinc chair Choi Yun-beom signed a 10-year deal to buy zinc concentrate from Peruvian miner Simsa (San Ignacio de Morococha). Supply starts in 2027. Korea Zinc disclosed no volume or price; outside industry estimates put the deal at $500-800 million over its life.",
+   "background": "Coverage appears to stem from a company announcement. The two firms have worked together since 2012, when Choi helped arrange a first long-term contract while running the Peruvian subsidiary ICM Pachapaqui. Simsa then supplied about 250,000 tons over 11 years. Simsa has produced up to 130,000 tons of concentrate in a year. Growing smelting capacity, especially in China, has increased competition for concentrate, and treatment charges have fallen below zero for some materials. The firms also discussed working together on gallium, germanium and rare earths.",
+   "problem": "Smelters face an upstream squeeze: concentrate is scarce relative to smelting capacity, so processing margins (treatment charges) collapse. A long-term offtake secures feedstock but locks in terms for a decade under price and geopolitical uncertainty. The parties must decide how much supply to commit long-term rather than buy on the spot market, and how to price it.",
+   "where_why": "The friction sits at the mine-to-smelter link. Smelting capacity has outgrown mine supply, which shifts bargaining power to miners. Relationship-specific trust built since 2012 and government-to-government backing at a state visit help both sides overcome contracting hazards in a geopolitically contested market.",
+   "stakeholders": [
+    {
+     "name": "Korea Zinc",
+     "stake": "Secure feedstock and protect smelter utilization amid negative treatment charges and Chinese competition."
+    },
+    {
+     "name": "Simsa",
+     "stake": "Gain a stable long-term buyer and possible cooperation on by-product metals."
+    },
+    {
+     "name": "Chinese smelters",
+     "stake": "Compete for the same concentrate pool."
+    },
+    {
+     "name": "Korean and Peruvian governments",
+     "stake": "Strengthen critical-mineral supply ties through state diplomacy."
+    }
+   ],
+   "hints": [
+    "A long-term versus spot procurement portfolio model, where treatment charges are the price of processing capacity, fits this setting. Ask when the negative-charge regime favors locking in supply.",
+    "Relational contracting: a 14-year repeated relationship may substitute for detailed contract terms. Compare with deals between firms with no prior relationship.",
+    "Look at clustering of offtake deals around state visits as a form of government-brokered supply security."
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries (zinc mine and smelter capacity); UN Comtrade Peru-to-Korea zinc ore flows (HS 2608); Korea Zinc DART disclosures; benchmark zinc treatment charge series.",
+   "keywords": [
+    "long-term supply contracts",
+    "raw material security",
+    "capacity utilization",
+    "supplier diversification"
+   ],
+   "dataset_candidates": [
+    "Korea DART corporate disclosure system"
+   ],
+   "datasets": [
+    "usgs_minerals",
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Integrating Long-Term and Short-Term Contracting in Beef Supply Chains",
+     "journal": "Management Science",
+     "year": 2011,
+     "url": "https://doi.org/10.1287/mnsc.1110.1362",
+     "cites": 132,
+     "why": "Models how a processor combines contract-market and spot procurement of an input, directly analogous to a smelter splitting concentrate between long-term offtake and spot purchases."
+    }
+   ],
+   "url": "https://www.koreaherald.com/article/10974161",
+   "follows": [],
+   "source": "매일경제",
+   "date": "Dec 20"
+  },
+  {
+   "candidate_id": 73,
+   "headline": "California ports and shipping signal they will keep at-berth emissions controls as Congress votes to overturn the state's waiver",
+   "theme": "Logistics Decarbonization",
+   "original_url": "",
+   "summary": "On Dec. 3 the Senate voted 52-46 to approve a resolution overturning the federal waiver that lets California regulate emissions from ocean-going ships docked at its ports. The House passed it in September, and the White House had signalled the president would sign it along with a resolution rejecting harbour craft engine requirements. A TradeWinds headline reports that shipping will keep emissions measures in place regardless, but the article itself could not be verified.",
+   "background": "California's at-berth rule requires ships to use shore power or capture-and-control systems while docked. Sen. Padilla said 3,400 vessels used shore power and 1,200 used capture-and-control systems at California ports last year. California's finance department estimated compliance costs of $2.3B through 2032 against $2.64B in health benefits. SFGATE reports ports are unlikely to change course. Port of Long Beach CEO Noel Hacegaba described how the industry has had to cope with regulations being switched on and off.",
+   "problem": "Once ships and terminals have sunk capital into shore power and capture systems, a federal rollback may not reverse behavior. That raises questions about why compliance persists without a mandate and who pays to keep it going. Legal uncertainty adds to this: a federal judge reportedly ruled in September that the EPA lacked authority to ask Congress to overturn rules already in effect, which points to likely litigation. It is unconfirmed whether the president has signed.",
+   "where_why": "The friction is at the port and berth interface. Regulatory uncertainty across federal and state jurisdiction meets sunk, asset-specific investments in shore power, vessel retrofits and capture barges. Contracts, terminal leases and cargo-owner expectations may lock in practices even after the legal requirement is gone.",
+   "stakeholders": [
+    {
+     "name": "Ocean carriers and vessel operators",
+     "stake": "Already invested in shore-power capability and want regulatory stability rather than on-off switching."
+    },
+    {
+     "name": "Ports of Long Beach, Los Angeles and other California ports",
+     "stake": "Protect investments and community relations and handle continuing policy swings."
+    },
+    {
+     "name": "California (CARB and the state government)",
+     "stake": "Preserve the projected $2.64B in health benefits and its regulatory authority."
+    },
+    {
+     "name": "Federal government",
+     "stake": "Reduce state-imposed costs on shipping and assert federal preemption."
+    },
+    {
+     "name": "Port-adjacent communities",
+     "stake": "Exposure to emissions from docked vessels if controls lapse."
+    }
+   ],
+   "hints": [
+    "Hysteresis and sunk-cost lock-in: once capability exists, the marginal cost of complying is low. Look at which vessel types or carriers might quietly drop compliance.",
+    "Use AIS berth-time data to test whether shore-power-capable vessels shift calls or behavior after the waiver is revoked. Compare California ports with other US West Coast ports.",
+    "Litigation over congressional review authority creates staggered uncertainty that could be useful for event-style analysis."
+   ],
+   "data_leads": "NOAA MarineCadastre AIS vessel tracks for California berths; CARB at-berth regulation compliance and reporting data; Federal Register and congressional record for the waiver resolution.",
+   "keywords": [
+    "federal-state jurisdiction",
+    "regulatory uncertainty",
+    "maritime policy",
+    "emissions standards",
+    "state environmental policy"
+   ],
+   "dataset_candidates": [
+    "CARB At-Berth Regulation compliance reports"
+   ],
+   "datasets": [
+    "noaa_ais",
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Mitigating the financial risk behind emission cap compliance: A case in maritime transportation",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13837",
+     "cites": 22,
+     "why": "Analyzes carrier investment and financial risk when complying with an emission cap (IMO 2020), relevant to why sunk compliance investments may persist after rules are rolled back."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2kxMEJOOVNkY28zREJZbk5iMGZJb2kxdjlvS2Naam9EUERVcjNGU2dwNjlCZllhQzcwc3VPSmQtQWNTWWh5d3IxZFlOR1dCOGhQUTJTclFycUVpUXluUTJuem9zbGdTX3RJUnV1NGVOM3lKb1NiaV9LOXZIMnU2eG5lRU5JcGZCRkZqTkxaSnJpYldWdWR1cld0TVhTUDg5bVQxcGFGaEl3SGk3WDBZUndwamhPZ1U2eTlPdzhkV0M1QWk1WkxGSTdUdmVjaWo5UXB3OVZfaDRqQUlzMlUxQXdSYjFFdw?oc=5",
+   "follows": [],
+   "source": "TradeWinds News",
+   "date": "Dec 19"
+  },
+  {
+   "candidate_id": 53,
+   "headline": "EU feed makers warn of soybean meal gaps as EUDR application date of 30 December 2026 nears",
+   "theme": "Food & Agriculture",
+   "original_url": "",
+   "summary": "The EU Deforestation Regulation is due to apply to large and medium operators on 30 December 2026, after two one-year postponements. Five European livestock and feed organisations warned of possible soybean meal shortages, higher feed costs and supply disruption. When they wrote their letter, there were few offers for Q1 2027 and none for Q2 2027. The original Demócrata article and any quotes in it could not be verified.",
+   "background": "The EUDR entered into force in June 2023. It covers cattle, cocoa, coffee, palm oil, rubber, soy and wood, and requires that products placed on the EU market be deforestation-free and traceable. Compound feed makers usually buy soybean meal six to eight months ahead, so uncertainty about the application date hits their purchasing window directly. This is the third consecutive year the sector has faced uncertainty about when the rule applies.",
+   "problem": "Repeated delays leave buyers unsure whether cargoes arriving in 2027 must be compliant, so sellers withhold forward offers. This creates a forward-market gap and the risk of shortages and price spikes. Firms must choose between pre-buying, paying for verified supply, or waiting. It is also unclear whether there have been last-minute EU changes to the date.",
+   "where_why": "The friction arises at the import and procurement stage of soy-dependent feed chains. Two forces drive it. First, regulatory uncertainty interacts with long procurement lead times. Second, multi-tier traceability is costly: the plot-level origin of soy blended through crushers and traders is hard to verify. The result is coordination failure, because suppliers will not price compliant volumes until the rule is certain.",
+   "stakeholders": [
+    {
+     "name": "EU compound feed manufacturers",
+     "stake": "Secure soybean meal for 2027 at manageable cost without compliance risk."
+    },
+    {
+     "name": "Livestock producers",
+     "stake": "Face higher feed costs and possible supply disruption."
+    },
+    {
+     "name": "Soy traders and crushers in exporting countries",
+     "stake": "Bear traceability costs and decide whether to segregate EUDR-compliant volumes."
+    },
+    {
+     "name": "European Commission",
+     "stake": "Deliver deforestation goals after repeated postponements without disrupting food supply."
+    }
+   ],
+   "hints": [
+    "Read the missing Q2 2027 offers as a regulatory-uncertainty effect on forward contracting. A real-options or newsvendor-with-regime-switch lens may help.",
+    "Use the repeated postponement announcements as quasi-experiments for pre-buy and inventory behavior, observable in monthly import and stock data.",
+    "Traceability cost depends on how many tiers sit between farm and feed mill. Compare segregated and mass-balance supply arrangements."
+   ],
+   "data_leads": "Eurostat Comext monthly soybean meal imports (HS 2304) by origin; UN Comtrade for Brazil, Argentina and US export shifts; FEFAC feed production statistics; EU EUDR information system registrations.",
+   "keywords": [
+    "deforestation",
+    "multi-tier traceability",
+    "regulatory uncertainty",
+    "pre-buy behavior",
+    "mandatory due diligence"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext trade database",
+    "FEFAC Feed & Food statistical yearbook"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier",
+     "journal": "Journal of Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.jom.2015.11.001",
+     "cites": 748,
+     "why": "Explains when first-tier suppliers act as agents for a lead firm's sustainability compliance in multi-tier chains, central to who carries EUDR traceability burdens."
+    },
+    {
+     "title": "“I Am Because We Are”: The Role of Sub‐Saharan Africa's Collectivist Culture in Achieving Traceability and Global Supply Chain Resilience",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1111/jscm.12330",
+     "cites": 57,
+     "why": "Studies how traceability is achieved across upstream agri-food actors and how it supports resilience, relevant to verifying soy origin."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFJhZUVQNTJSYkZfVjZaM3Rta1JWQ3RjZ19wRTdlOWxWYXYtbmZ6Yk9uQ0Q4WTJoVmdENGVNWjFZdndyaE5ubWpqUjZvZjNZcS1sbzkzdFZ1RWVhWU9reHhoSWxxTGRpRURTWTAtYmozbnZVQzNQT0RWX1pkM09JUEpTa1pSeWR1ck9iVXZjSTg1Uy1NMk8xQkhiZUhBeXphbFJENUFBR2RMbmE5R2FnekFZem16dTUxS1hhUnp5ZmVGYVZfVUdn0gHMAUFVX3lxTE5vWmRyeTU2WDkwX0NnOEUxSnNiekM1WDZjNUthNU5DVFYxMm9ZeU9JT3hGSVREdkFyX0FLaXZadzNtZzZyRFRoLWRFMGV0YS1VU1AzMHBCUXlJd2NKWEVLTEZHY2gzQkFiWVcwMVpwbktBd2NoRWpHak16MzJDeWdTQVFfdmN5M0t3RElac1VCbDBwdWc1SVd0SzRVSldnb21Fay1jLTRzRi1IT1RtVVR3a2ZpLXNmTHg4NDEtNEZKdkJRVEFSSFpQSjhYMQ?oc=5",
+   "follows": [
+    {
+     "id": "2026-11-30#2",
+     "label": "Nov 30 · Argentina positions soymeal for EU market as deforestation rules threaten Brazil"
+    },
+    {
+     "id": "2026-12-13#5",
+     "label": "Dec 13 · US ambassador urges the EU to exempt or simplify deforestation rules for low-ris"
+    }
+   ],
+   "source": "Demócrata",
+   "date": "Dec 20"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Three of today's stories show sunk commitments under policy uncertainty from different angles. Texas forces large loads into 15-year take-or-pay capacity commitments, EU feed buyers cannot sign forward soy contracts while the EUDR date keeps moving, and California shipping may keep at-berth controls because the investment is already made. Comparing how commitment length and regulatory reversibility shape forward contracting and capacity investment across these settings could yield a unified lens on policy uncertainty in operations.",
+ "also": [
+  {
+   "title": "AI Data Center Power Surge Pushes 13 Governors To Challenge PJM Grid Authority At FERC",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeG1Pd2F0UEc3Q1FpUl9WR29tcEVMV0dHdUZSNkRPYkN1MFhzZDFwQU5qVWpyVm5jNHcyS0FxYURCVFRJUHpiZHFQWXk1OVd0bkctZDMzYWxTVnVscFlpdk1FWFY3V3VucWp3LVc3amZ1a0IxY1VSUnZ2QTZSTmVLTm1WZk9wc19NWVdIeGtHczc4RHFTOUUyMGhKTFRyNEVwOVY0TFlnWmNqT3RaQTRJUUJ1QU5pSHdhUzZMODNoQXVYSnJ6cE5rWVR5ZF9WZGgz?oc=5",
+   "source": "Foreign Policy Journal",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Why truckload capacity didn’t recover in 2026",
+   "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Coupang to Eliminate 900,000 Pieces of Cushioning Material for Strawberry Shipments Each Year, Expects to Cut Annual Greenhouse Gas Emissions by About 140 Tons",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11VjctY3JmWXB5eUU4YXZ2OU9wbkYxd08tWlk4UkFKT2hMTDk1eER1THc0R1RwWERZWS1PTWZLSkJBcUQ3YUNucmRlQmxVbHhkZVl1T2FFcjk?oc=5",
+   "source": "파이낸셜뉴스",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY19GUFBMWDN6ZWdEcVRCa0RiWm5yNGEwWkF4MTdlbWNNcndVcmY2TVktaFFDLVdsYjJjZUx0T3pHUUZyazZuT0JXNWZ4Q284Z2l4SVJZQlctRjdCbUpibHotM1pZU1R3SThQTDVvQm9qT3VuTkcxQWpzc3BXTldpbDZLN3Mzb2xsNnpYaWJYU05vNVJwaEdWU05tVEdzMUwzYzFVdkZncmxJcFYtTVZhWi1Fd1Q2Mktjc0tSUlNfbFhQcXA1a2dIY04zYmF6ejE5LUFJVEdUWEZOb2ZjUk5PLTdxT1RvVXhNdzFBMGRHcXRiQdIB9wFBVV95cUxQU1o2eVRHMnRfVzhRVWFTYXZiV0RiYlZmM0VHZVZDRVVFek9ka25ZenpfTW9mNHlKdG0wYm5KdHdMNDgyQmE3Nl9Oems1R1pZRUE4UFB5dEJJQ2ZFejZrWl94ajcxU0NhM3dQcFoxUWxoWE5nMFFaZFVRTlNmcTFvVm9sOWxLcm0tQUxTbnN5aWktOGllVGNWOU1OeEJzc19GMXB4ajB5eDI4ZFZjSi1YaEdmTk9DcUs1cUJXLVlZZVQxNGpkdV8wblBKcV80TGVPUk9ZeDFlQmxIMzRHM29NX0h2NmI0R2p0M3lCdm1qdzBQb3g4Yi1N?oc=5",
+   "source": "Business Today",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "‘Knocking at the Door’: Indonesia Warns Timber Firms Before the EUDR",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cbk1jM1E4X08yV1hONE1QUnlFcGhuTmlNQXRSWlZ5S1oxVHVkcm9rN0oxNkk1RzJESGd1MXpzU1ExTERGZFJ3V3dDdFoxbVNYRGlYeHlrSkJQOUJLUGxjb202NEZydw?oc=5",
+   "source": "Wood Central",
+   "theme": "Trade & Industrial Policy"
+  }
+ ]
+}
