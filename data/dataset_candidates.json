@@ -2637,5 +2637,45 @@
    "2026-12-20#5"
   ],
   "last_seen": "2026-12-20"
+ },
+ "nrc advanced reactor pre-application and licensing dockets": {
+  "name": "NRC advanced reactor pre-application and licensing dockets",
+  "first_seen": "2026-12-21",
+  "items": [
+   "2026-12-21#1"
+  ],
+  "last_seen": "2026-12-21"
+ },
+ "rggi co2 allowance tracking system (coats) and auction results": {
+  "name": "RGGI CO2 Allowance Tracking System (COATS) and auction results",
+  "first_seen": "2026-12-21",
+  "items": [
+   "2026-12-21#2"
+  ],
+  "last_seen": "2026-12-21"
+ },
+ "virginia deq air permit database for data-center generators": {
+  "name": "Virginia DEQ air permit database for data-center generators",
+  "first_seen": "2026-12-21",
+  "items": [
+   "2026-12-21#2"
+  ],
+  "last_seen": "2026-12-21"
+ },
+ "imf portwatch chokepoint transit data": {
+  "name": "IMF PortWatch chokepoint transit data",
+  "first_seen": "2026-12-21",
+  "items": [
+   "2026-12-21#3"
+  ],
+  "last_seen": "2026-12-21"
+ },
+ "hapag-lloyd quarterly financial reports": {
+  "name": "Hapag-Lloyd quarterly financial reports",
+  "first_seen": "2026-12-21",
+  "items": [
+   "2026-12-21#3"
+  ],
+  "last_seen": "2026-12-21"
  }
 }
