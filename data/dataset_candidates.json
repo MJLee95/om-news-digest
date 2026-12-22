@@ -2677,5 +2677,53 @@
    "2026-12-21#3"
   ],
   "last_seen": "2026-12-21"
+ },
+ "cbp cape refund processing notices (csms messages)": {
+  "name": "CBP CAPE refund processing notices (CSMS messages)",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#1"
+  ],
+  "last_seen": "2026-12-22"
+ },
+ "ontario superior court filings (oakmount holdings v. uniuni)": {
+  "name": "Ontario Superior Court filings (Oakmount Holdings v. UniUni)",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#2"
+  ],
+  "last_seen": "2026-12-22"
+ },
+ "pitney bowes parcel shipping index": {
+  "name": "Pitney Bowes Parcel Shipping Index",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#2"
+  ],
+  "last_seen": "2026-12-22"
+ },
+ "textile exchange materials market report": {
+  "name": "Textile Exchange Materials Market Report",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#4"
+  ],
+  "last_seen": "2026-12-22"
+ },
+ "h&m group annual and sustainability disclosure": {
+  "name": "H&M Group annual and sustainability disclosure",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#4"
+  ],
+  "last_seen": "2026-12-22"
+ },
+ "sabin center climate change litigation databases": {
+  "name": "Sabin Center Climate Change Litigation Databases",
+  "first_seen": "2026-12-22",
+  "items": [
+   "2026-12-22#5"
+  ],
+  "last_seen": "2026-12-22"
  }
 }

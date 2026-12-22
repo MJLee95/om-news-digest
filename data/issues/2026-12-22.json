@@ -1,0 +1,397 @@
+{
+ "intro": "Today's issue covers five stories. A trade court has opened IEEPA tariff refunds to importers who never sued. A low-cost parcel carrier has collapsed in peak season. PJM warns of possible data-center-driven load shedding as states challenge its governance at FERC. H&M has pulled out of a $600M recycled-polyester offtake. Dutch Supreme Court advisors have weighed in on whether courts can set Shell an emissions target.",
+ "items": [
+  {
+   "candidate_id": 70,
+   "headline": "Trade court orders CBP to extend IEEPA tariff refunds to importers that never sued, potentially unlocking $30B+",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+   "summary": "On Dec. 18, 2026, Judge Richard Eaton of the U.S. Court of International Trade ruled in the class action Freestyle World, Inc. v. CBP. He ordered CBP to expand Phase 3 of its CAPE refund system to class members whose entries were liquidated more than 80 days ago. Without the order, Eaton wrote, these importers would be 'permanently barred' from recovery. FreightWaves says the order could clear the way for more than $30 billion in additional refunds. CBP has 60 days to update CAPE, and implementation is expected in March.",
+   "background": "The Supreme Court had already found the IEEPA tariffs unlawful. The open question was who could recover duties already paid, especially on entries Customs had liquidated (finalized). Eaton certified a class around Oct. 9, 2026. It covers all importers of record except those that filed their own IEEPA refund suits. He issued a similar order in April 2026, which DOJ appealed in June, calling it a 'universal injunction.' On Dec. 9, 2026, the government itself proposed a CAPE-based order for class-wide refunds, but it reserved the right to appeal class certification.",
+   "problem": "Tens of thousands of importers may now receive refunds of duties they had treated as sunk costs. Two things remain unsettled: whether the money arrives, and when. A DOJ appeal 'appears likely,' per Thompson Hine. Nobody has publicly explained how the $30B figure was calculated. Firms must decide how to book and use this contingent cash, and whether to revisit pricing or sourcing changes made while tariffs were in force.",
+   "where_why": "The friction sits at the customs-administration stage. Refunds run through CBP's CAPE system and require confirmation by the importer or its original customs broker. That creates administrative and information frictions: broker relationships may have ended, and records may be incomplete. Legal uncertainty about appeals adds timing risk. Tariff costs were also partly passed downstream, so refund incidence is misaligned with who actually bore the tariff.",
+   "stakeholders": [
+    {
+     "name": "Importers of record (class members)",
+     "stake": "Recover duties paid. Smaller firms that couldn't afford to sue gain the most."
+    },
+    {
+     "name": "U.S. Customs and Border Protection",
+     "stake": "Must rebuild CAPE within 60 days and process a large volume of claims."
+    },
+    {
+     "name": "Department of Justice / federal government",
+     "stake": "Up to $30B+ in fiscal outlays. Wants to preserve its appeal over class certification."
+    },
+    {
+     "name": "Customs brokers",
+     "stake": "Must confirm claims and carry administrative workload and liability."
+    },
+    {
+     "name": "Downstream customers and consumers",
+     "stake": "Paid passed-through tariff costs but are unlikely to see refunds."
+    }
+   ],
+   "hints": [
+    "Cost pass-through asymmetry: tariff increases were passed on, but will refund windfalls be passed back? Look for differential price responses by firms that receive refunds versus those that don't.",
+    "Refunds hit firms that sued earlier versus class members at different times. That staggered timing is a source of variation for studying liquidity effects on inventory and sourcing.",
+    "Puzzle: if firms expect future tariff policy to be volatile, a refund may not reverse earlier supplier diversification. Policy-uncertainty sourcing models apply here."
+   ],
+   "data_leads": "USITC DataWeb and Census USA Trade Online for duties paid by HTS line and country; SEC EDGAR 10-K/10-Q disclosures of tariff refund receivables; bill-of-lading data (Panjiva) to identify importers of record; CIT docket for Freestyle World.",
+   "keywords": [
+    "tariff refunds",
+    "cost pass-through",
+    "regulatory uncertainty",
+    "customs compliance",
+    "litigation risk"
+   ],
+   "dataset_candidates": [
+    "CBP CAPE refund processing notices (CSMS messages)"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12350",
+     "cites": 37,
+     "why": "Lays out a theoretical framework and data sources for studying 2025 tariffs and tariff uncertainty as an exogenous shock to supply chains, which is exactly the setting these refunds unwind."
+    },
+    {
+     "title": "Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12336",
+     "cites": 75,
+     "why": "Studies empirically whether firms diversify or concentrate sourcing under policy uncertainty, which is useful for asking whether refunds reverse tariff-era sourcing shifts."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 21"
+  },
+  {
+   "candidate_id": 72,
+   "headline": "Parcel carrier UniUni halts U.S. pickups in peak season, stranding an estimated 1M+ packages",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "summary": "Low-cost startup carrier UniUni stopped U.S. pickups on Dec. 16, 2026, 'until further notice.' It is reportedly seeking working capital from creditors to deliver parcels already in its network, and it may shut U.S. operations, which generate 80% of its revenue. Lero CEO Eli Coen estimates more than 1 million packages could be stuck. Ridge alone has about 20,000 orders in locked UniUni warehouses and about 10,000 more at subcontractor Gofo. Shipium customers have about 100,000 shipments stranded.",
+   "background": "UniUni marketed itself as a low-cost last-mile alternative and said it handled 1 million parcels a day in December 2025. From October it shifted volume to another startup carrier, Gofo, and by November Gofo was handling most packages. Gofo has since terminated that contract, and UniUni's creditors reportedly warned Gofo not to move UniUni parcels. A secondary source reports that investor Oakmount Holdings sued UniUni in Ontario in October 2026 over a US$15M note. Canadian operations are running normally.",
+   "problem": "Shippers chose a cheap carrier and are now exposed to its default at the worst possible time. Parcels are physically locked in warehouses, and creditor claims may complicate recovery. Some parcels were received but never scanned, so tracking may show them as never handed over. Delivery subcontractors such as Pure Commercial Services report withheld payments and closed facilities.",
+   "where_why": "The failure is in the last-mile carrier layer, in a multi-tier chain of shipper, platform (Shipium, Lero), carrier (UniUni) and subcontractors (Gofo, local delivery firms). The core friction is information asymmetry about carrier financial health. Price-driven carrier selection compounds it. So does hidden subcontracting, which concentrates risk at a tier shippers can't see. Creditor rights over physical inventory add a coordination problem in recovering goods.",
+   "stakeholders": [
+    {
+     "name": "E-commerce shippers (e.g., Ridge, Good Co.)",
+     "stake": "Holiday orders undelivered, refunds owed, and customer goodwill lost."
+    },
+    {
+     "name": "UniUni and its creditors",
+     "stake": "Creditors are deciding whether to fund deliveries of in-network parcels or liquidate."
+    },
+    {
+     "name": "Gofo and local delivery subcontractors",
+     "stake": "Unpaid work, terminated contracts, and legal risk from moving parcels."
+    },
+    {
+     "name": "Shipping platforms (Shipium, Lero)",
+     "stake": "Reputational exposure from routing volume to a failed carrier. Pressure to strengthen carrier vetting."
+    },
+    {
+     "name": "End consumers",
+     "stake": "Lost or delayed gifts, and tracking that misrepresents the status of their parcels."
+    }
+   ],
+   "hints": [
+    "Supplier-default diversification models (Stackelberg competition between risky suppliers) apply here with carriers in the role of suppliers. When is single-sourcing a cheap carrier rational?",
+    "Multi-carrier fulfillment optimization usually treats carrier reliability as delivery-time noise. Consider what changes when carriers face a correlated default risk at peak season.",
+    "Natural comparison: shippers that routed through multi-carrier platforms versus those contracted directly with UniUni. Did the platforms actually provide diversification?"
+   ],
+   "data_leads": "Shipping-platform carrier mix data (if obtainable from Shipium/Lero partners); court records from the Ontario Oakmount suit; customer complaint data (CFPB/BBB); public LinkedIn/X shipper reports for a case dataset.",
+   "keywords": [
+    "carrier vetting",
+    "supplier diversification",
+    "cascading disruptions",
+    "middle-mile logistics",
+    "supplier switching"
+   ],
+   "dataset_candidates": [
+    "Ontario Superior Court filings (Oakmount Holdings v. UniUni)",
+    "Pitney Bowes Parcel Shipping Index"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Competition and Diversification Effects in Supply Chains with Supplier Default Risk",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2007,
+     "url": "https://doi.org/10.1287/msom.1060.0122",
+     "cites": 450,
+     "why": "Models a retailer sourcing from competing suppliers that may default, which maps directly onto picking cheap but fragile last-mile carriers."
+    },
+    {
+     "title": "Contextual Stochastic Optimization for Omnichannel Multicourier Order Fulfillment Under Delivery Time Uncertainty",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/msom.2024.1328",
+     "cites": 19,
+     "why": "Optimizes multi-courier fulfillment under delivery-time uncertainty, a baseline that could be extended to include carrier failure risk."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 21"
+  },
+  {
+   "candidate_id": 145,
+   "headline": "PJM warns data-center load could force controlled outages from summer 2027 as all 13 states and D.C. file FERC complaint over its governance",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control",
+   "summary": "On Dec. 16, 2026, PJM said temporary, controlled customer outages could begin as early as summer 2027. It cited round-the-clock data-center demand, plus permitting and equipment supply-chain delays, and said the region is 'not building transmission or generation fast enough.' The same day, all 13 PJM states plus D.C., in a bipartisan coalition led by Pennsylvania Gov. Josh Shapiro, filed a FERC complaint seeking an overhaul of PJM governance and more state say.",
+   "background": "PJM serves 67 million people. Its 2027/28 capacity auction came up about 6.5 GW short of the reliability target. About 400 projects (roughly 47 GW, mostly solar) have signed interconnection agreements but are not yet operating. On Oct. 9, FERC rejected PJM's proposal to let large loads connect without matching new supply if they accepted emergency curtailment. One secondary source says FERC found that deciding which retail customers lose power is a state matter. Risk is highest in the BGE, Pepco and Dominion zones (Maryland, D.C., Northern Virginia). Consumer advocates estimate the latest auction adds $5–10B to bills (secondary source).",
+   "problem": "Demand from data centers is outrunning new supply. PJM wants authority to curtail new large loads, or order them onto backup generation, rather than impose rolling blackouts on everyone. Two questions are contested: who decides which load gets cut, and who governs the RTO. The complaint argues PJM fails FERC Order 2000 independence standards, citing member control over board composition and the stakeholder process.",
+   "where_why": "The problem arises at the interconnection and resource-adequacy stage. Load connects faster than generation and transmission can be built. Several frictions compound it: capacity shortfall; permitting and equipment lead times; the mismatch between solar-heavy queues and 24/7 load; and a federal-state jurisdiction split over retail curtailment. The states also allege that PJM's member-driven governance misaligns incentives.",
+   "stakeholders": [
+    {
+     "name": "PJM Interconnection",
+     "stake": "Wants to maintain reliability, gain curtailment tools for large loads, and defend its governance."
+    },
+    {
+     "name": "PJM states and D.C.",
+     "stake": "Want control over resource adequacy and affordability, and say over which customers bear outages."
+    },
+    {
+     "name": "Data-center developers and hyperscalers",
+     "stake": "Interconnection speed versus curtailability or backup-generation obligations."
+    },
+    {
+     "name": "Residential and commercial ratepayers",
+     "stake": "Possible outages and $5–10B in higher bills."
+    },
+    {
+     "name": "Generation developers (incl. ~47 GW queued)",
+     "stake": "Want faster commissioning and price signals that favor firm capacity."
+    }
+   ],
+   "hints": [
+    "Interruptible-load contract design: what curtailment priority or price makes a data center accept being cut first? Compare this with the connect-without-supply proposal FERC rejected.",
+    "Zonal heterogeneity (BGE/Pepco/Dominion versus the rest of PJM) offers variation for studying how local data-center clustering maps onto capacity prices and reliability margins.",
+    "Puzzle: 47 GW is signed but not built. Disentangle permitting, equipment supply chain, and financing as the binding constraint on queue completion."
+   ],
+   "data_leads": "PJM Data Miner and capacity auction results; LBNL 'Queued Up' interconnection data; EIA-860 planned generators; FERC eLibrary for the states' complaint and the Oct. 9 order; state PUC large-load tariff dockets (MD, VA).",
+   "keywords": [
+    "data center electricity demand",
+    "interruptible load",
+    "capacity markets",
+    "federal-state jurisdiction",
+    "interconnection queues"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "pjm_data",
+    "ferc_elibrary"
+   ],
+   "related": [
+    {
+     "title": "Modeling the Impact of Market Interventions on the Strategic Evolution of Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2008,
+     "url": "https://doi.org/10.1287/opre.1080.0565",
+     "cites": 34,
+     "why": "Models how market interventions shape the long-run evolution of generation portfolios in electricity markets, relevant to whether capacity-market redesign can close PJM's shortfall."
+    }
+   ],
+   "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control",
+   "follows": [
+    {
+     "id": "2026-12-17#1",
+     "label": "Dec 17 · PJM says cutting power to data centers may be needed to avoid summer rolling out"
+    },
+    {
+     "id": "2026-12-14#2",
+     "label": "Dec 14 · FERC lets PJM's 2029–30 capacity auction proceed despite seven states' advocates"
+    }
+   ],
+   "source": "TD World",
+   "date": "Dec 21"
+  },
+  {
+   "candidate_id": 13,
+   "headline": "H&M sells its stake in textile recycler Syre and terminates $600M recycled-polyester offtake deal",
+   "theme": "Circular Economy",
+   "original_url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/",
+   "summary": "H&M Group is exiting Syre Impact AB, which it co-founded with Vargas in 2024. It is ending the commercial partnership, including a $600M, reportedly seven-year agreement to buy recycled polyester, citing diverged views on Syre's strategic direction. Syre CEO Tim King says the whole agreement is terminated. Syre says it is in 'advanced discussions' with partners for its next scaling step, and that existing investors including TPG Rise Climate have increased their holdings.",
+   "background": "Syre targets large-scale textile-to-textile polyester recycling. Polyester accounts for up to 40% of textile-sector emissions, per ESG Today. Syre raised $100M in a round led by TPG Rise Climate, with more money from H&M. In 2025 it announced plans for a first gigascale plant in Vietnam. Earlier in 2026 it said secured offtake was nearing $900M, with deals from Gap, Target and Nike as well as H&M. Founding CEO Dennis Nobelius was succeeded by COO Tim King in October 2026. H&M says its sustainability goals are unchanged and that it invested SEK 2.8B in decarbonization and material innovation in 2025.",
+   "problem": "Anchor offtake agreements are meant to de-risk first-of-a-kind recycling plants. Losing the anchor buyer, which held about two-thirds of reported offtake, raises questions about Syre's project finance and the Vietnam plant timeline. It also raises a broader question: how credible are brand commitments to secure recycled feedstock? The buyer of H&M's stake, the price, and the nature of the disagreement are undisclosed.",
+   "where_why": "The friction is in the contracting link between a brand and an upstream circular-materials supplier at the scale-up stage. Long-term offtakes are incomplete contracts, and their exit options weaken their de-risking value. The brand's dual role as investor and customer can create conflicts. Uncertainty about recycled-polyester cost versus virgin also limits buyers' willingness to commit.",
+   "stakeholders": [
+    {
+     "name": "H&M Group",
+     "stake": "Wants flexibility in sourcing and strategy. Risks credibility of its recycled-material targets."
+    },
+    {
+     "name": "Syre",
+     "stake": "Must replace roughly $600M of offtake and secure financing for the Vietnam plant."
+    },
+    {
+     "name": "TPG Rise Climate and other investors",
+     "stake": "Have raised their holdings and are betting the remaining offtake (Gap, Target, Nike) and new partners suffice."
+    },
+    {
+     "name": "Other brand offtakers",
+     "stake": "Feedstock availability and price depend on Syre reaching scale."
+    }
+   ],
+   "hints": [
+    "Offtake contracts as signals: compare announced versus realized offtakes across circular-materials startups to measure how much commitments de-risk financing.",
+    "Lens: incomplete contracting and the hold-up problem when a buyer is also an equity holder in its supplier.",
+    "Puzzle: brands keep sustainability targets 'unchanged' while exiting supply. Check whether recycled-content claims shift toward cheaper mechanical or bottle-based polyester."
+   ],
+   "data_leads": "Brand sustainability reports (recycled polyester share), Textile Exchange Materials Market Report, PitchBook/Crunchbase for recycling startup funding and offtake announcements, CDP supply chain responses.",
+   "keywords": [
+    "long-term supply contracts",
+    "recycled content",
+    "secondary materials",
+    "closed-loop supply chain",
+    "demand signaling"
+   ],
+   "dataset_candidates": [
+    "Textile Exchange Materials Market Report",
+    "H&M Group annual and sustainability disclosure"
+   ],
+   "datasets": [
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Closed loop supply chains in apparel: Current state and future directions",
+     "journal": "Journal of Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1002/joom.1274",
+     "cites": 59,
+     "why": "Reviews closed-loop supply chains in apparel and their barriers, which frames why textile-to-textile recycling scale-ups struggle."
+    },
+    {
+     "title": "Trust, Incomplete Contracting, and Corporate Innovation",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2021.4055",
+     "cites": 125,
+     "why": "Shows how trust substitutes for incomplete contracts in innovation, relevant to fragile brand-startup offtake partnerships."
+    }
+   ],
+   "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 22"
+  },
+  {
+   "candidate_id": 16,
+   "headline": "Dutch Supreme Court advisors back overturning court-imposed emissions-cut target for Shell",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell/",
+   "summary": "The Advocates-General to the Dutch Supreme Court issued an advisory opinion supporting the 2024 appeals ruling that struck down a court-ordered emissions-cut target for Shell. They said a reduction order could in principle be lawful, but that there is currently not enough scientific basis to set a specific percentage for Shell. The opinion is non-binding, and the Supreme Court is expected to rule in July 2027.",
+   "background": "Milieudefensie won a 2021 order requiring Shell to cut Scope 1, 2 and 3 emissions 45% by 2030 from 2019 levels. Scope 3 is more than 95% of Shell's footprint, and about three-quarters of that comes from customers' use of its products. In 2024 the appeals court reversed the order for lack of scientific support for a specific target. It still affirmed that firms like Shell have an obligation to limit CO2. It also accepted Shell's argument that forcing cuts in customers' emissions would be ineffective because buyers would switch to other suppliers.",
+   "problem": "The case asks whether courts can translate a general duty of care into a firm-specific numeric Scope 3 target. The Advocates-General rejected the 'ineffectiveness' (supplier substitution) argument but still found no basis for a number. Firms are left with legal obligations but no quantified benchmark. Milieudefensie sees room to attach a percentage. Shell argues progress should come from 'Government policymaking and customer demand, not piecemeal litigation.'",
+   "where_why": "The friction lies in allocating responsibility for downstream (Scope 3) emissions across a value chain. Carbon-leakage and substitution logic (customers switching suppliers) conflicts with firm-level accountability. Scientific uncertainty over how to allocate a carbon budget to individual firms is the binding constraint. Litigation is filling a regulatory gap.",
+   "stakeholders": [
+    {
+     "name": "Shell",
+     "stake": "Avoid a binding numeric target on Scope 3 and limit precedent for climate litigation."
+    },
+    {
+     "name": "Milieudefensie",
+     "stake": "Establish an enforceable, quantified corporate reduction obligation."
+    },
+    {
+     "name": "Other high-emitting firms",
+     "stake": "Litigation exposure shapes how ambitious or specific their disclosed targets are."
+    },
+    {
+     "name": "Investors and policymakers",
+     "stake": "Want clarity on whether courts or regulation will set firm-level decarbonization paths."
+    }
+   ],
+   "hints": [
+    "Event study around the 2021, 2024 and advisory-opinion dates for European oil majors and other high-Scope-3 firms, using US Supreme Court climate rulings as a comparison.",
+    "The rejected 'ineffectiveness' argument is a carbon-leakage claim. Supply-side competition models can ask when a single supplier's output cut actually reduces total emissions.",
+    "Puzzle: does litigation risk push firms toward vaguer targets (target backtracking) or toward more scientifically anchored ones (SBTi validation)?"
+   ],
+   "data_leads": "CDP climate responses and SBTi target dashboard for targets of oil & gas peers; CRSP/Compustat (or public stock data) for event-study returns; Sabin Center Climate Change Litigation database for case coverage.",
+   "keywords": [
+    "litigation risk",
+    "scope 3 disclosure",
+    "carbon leakage",
+    "target backtracking"
+   ],
+   "dataset_candidates": [
+    "Sabin Center Climate Change Litigation Databases"
+   ],
+   "datasets": [
+    "sbti",
+    "cdp"
+   ],
+   "related": [
+    {
+     "title": "Do Carbon Emissions Affect Stock Returns? Causal Evidence from a Supreme Court Ruling",
+     "journal": "Management Science",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/mnsc.2024.06732",
+     "cites": 6,
+     "why": "Uses a US Supreme Court climate ruling as a natural experiment for carbon-risk pricing, a template for studying this Dutch ruling."
+    },
+    {
+     "title": "Firm Commitments",
+     "journal": "Management Science",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/mnsc.2024.07298",
+     "cites": 51,
+     "why": "Documents who makes emissions-reduction commitments and their limited aggregate effect, relevant to whether court-imposed targets differ from voluntary ones."
+    }
+   ],
+   "url": "https://www.esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell/",
+   "follows": [],
+   "source": "ESG Today",
+   "date": "Dec 21"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Three of today's stories turn on commitments that bind one party while others can walk away. Syre lost an anchor offtake. Shippers bet on a cheap carrier that failed. PJM wants data centers to accept curtailment in exchange for fast interconnection. Contract-design and default-risk models from supplier-diversification work could connect these settings: when do long-term commitments actually transfer risk, and when do they just hide it until a peak or scale-up moment?",
+ "also": [
+  {
+   "title": "EU builds up substantial soybean stocks amid EUDR uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHB4LXh4bUROTk1FUjRNQkYzUmdZcjU1Ukp0akx4UENaTU9fVlJSVkZxdUh2dE9UREp4MEJmN0ZiMlB1U0ozVUN3X18wZlYxbE10eFJ4dWlzSHE0VVdCak4zaXVsWTFReXFxdHRfbEtGeVE3QUdRbXgwNVdGcWVrN0xSd1o3cUFpTkUybzh1TE1nTEtzcW0xNkZTdTdQUQ?oc=5",
+   "source": "УкрАгроКонсалт",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+   "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+   "source": "Canary Media",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "EU, Britain pause EV trade rules for two years to avoid 10% tariffs",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWtzNlR1Snptc20yTUhrdk90bXo2QjZEU0o3cFhIc0xBQUpyZkhhdjBRazhXLVh3Mnl1VTJzbnlpYV85c0dDV0QwcExzc2NtN2Z1TUtiTTdOek9zMWlpdVJRSFk4WWFWaXJEYnlXUDNUbDhtc1Z2Y1U4bm43MTdoNWVheEJMdFBhT1VXU1ZnNUhBRVcyVy1XNE5XRDQyMk5UWXdoZDdxZGJVOXdZZHc?oc=5",
+   "source": "Reuters",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "EU ETS: Shipping emissions decline but fossil fuel dependence persists",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTdVUGRSby1hSTJKYm9FUUNDOERDbF83ZnBZQUNYdUpGNUQtMldoZ3ZWZWVaZE45S3dabWh0bWkzQjM3elM5bUNTTnR4RW1HNHZvQXFJRE56bkhMZ2txWld3TGg2d0pfWEZWd0tYWXF1RGRybUJXZGV4cUh5MzZPQnlGamN0Um5qLU9JN0NieVZIVUlKTzV0bQ?oc=5",
+   "source": "safety4sea",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Hyundai Glovis, SK On team up to build North American battery supply chain",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDRDY1BSX0x0emNKbmx4SEc2ZGpCQ1M3ejVhc0U2Sy1ZREZ2MzZCdU9CNU1jZ2h3eVJnTV9UbnRfZzBSc2xOZEI1Z2JGUmg5a0p6X3kxYmJYaUZSWHRtUVE3SWtDYmVaTE9adjFfZ2o4WkNzQkU3OGVFVlpyeGZsZmI1ZHJSLUc5Mkt4dmNJaWFEMF9YRXNvclptUnhKRGZNLUxkcTU5ckxPUzhLODNLaU0zaWJuQmtFc3ByNXVrcVNDeUhGLXNaaGl30gHPAUFVX3lxTE9FWHIyc2o5N0ZiUFN5SktLY1FzOUFQWnE3Z2hHN0JxaGZGS0h5MU5QSVhZTTFXSmNPSnNOY2lDTHk4QkpNRFdiRzdhZllkbXVsUmtENnlib3lqUDlGV0pyblhfM2c3b3k0SkdWNnE2S2U4czM3alFsT1lBM1M0RVZuaThrMHJyb2EzT1NkTFZQY1NkQnpnMkV3N09EY2tZQWhielJNblJlbl9wTTRjTVhUVVlMUF9OVXNRSnZzM1A0MHAyaFhNOF9LanlnbTUycw?oc=5",
+   "source": "The Korea Times",
+   "theme": "Supply Chain Resilience"
+  }
+ ]
+}
