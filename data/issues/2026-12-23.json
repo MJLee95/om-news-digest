@@ -1,0 +1,413 @@
+{
+ "intro": "Today's issue is dominated by binding constraints. PJM's market monitor wants new data-center hookups halted after a 16.3 GW capacity shortfall, and a Johns Hopkins study projects grid-equipment and copper bottlenecks by 2027–2030. Also covered: the EU Deforestation Regulation's application date, escalating strikes on Black Sea shipping, and a new US chip export-control bill awaiting signature.",
+ "items": [
+  {
+   "candidate_id": 116,
+   "headline": "PJM's independent market monitor calls for halt to new data-center connections after 16.3 GW capacity shortfall",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+   "summary": "Bloomberg reported on Dec. 22, 2026 that Monitoring Analytics, the independent market monitor for PJM Interconnection, called for a halt to new data-center connections. The call followed a PJM capacity auction that fell about 16.3 GW short of expected peak demand for the delivery year starting June 2029. PJM serves more than 67 million people from Chicago to Washington, D.C., and secondary outlets name Northern Virginia and Maryland as most at risk. (Bloomberg's full text could not be accessed; these details come from its search summary and outlets that quoted it.)",
+   "background": "PJM procures resource adequacy through forward capacity auctions that commit supply several years ahead of delivery. Large data-center loads have been connecting faster than new generation can be procured. The market monitor, Joseph Bowring, called the shortfall 'a predictable self-inflicted wound': in his view, PJM connected large data centers without enough capacity to serve them reliably. He proposes that new data centers bring their own new generation. Those that don't would go through a separate backstop auction producing contracts between data centers and generators, so other customers bear none of the risk.",
+   "problem": "The open question is who bears the cost and the reliability risk of rapid large-load growth. One option is to ration interconnection, effectively a moratorium on new large loads. Another is to require self-supply (bring-your-own-generation). A third is to socialize the risk across all ratepayers through the regular capacity market. Each choice shifts siting incentives, project timelines and cost allocation differently. How far the monitor's call actually goes is unclear: earlier filings may describe a fast-track queue for self-supplied data centers rather than an outright ban.",
+   "where_why": "The friction sits where the load-interconnection process meets the forward capacity market. Large loads can connect on timelines that are short relative to generation build times. The capacity auction then reveals the gap only years later, for 2029/30. This creates a timing mismatch and a cost externality: data centers gain from fast hookups while incremental scarcity costs spread to all customers. Governance is also unsettled. The monitor cannot order a halt, and the decision path (PJM, FERC) has not been confirmed. No PJM response had been reported.",
+   "stakeholders": [
+    {
+     "name": "Data-center developers and hyperscalers",
+     "stake": "Want fast, predictable interconnection in established hubs like Northern Virginia; face higher costs or delays if forced to self-supply generation"
+    },
+    {
+     "name": "PJM Interconnection",
+     "stake": "Must meet reliability obligations for 2029 onward and defend its market design and interconnection rules"
+    },
+    {
+     "name": "Monitoring Analytics (market monitor)",
+     "stake": "Seeks to protect existing customers from bearing the capacity risk created by large-load additions"
+    },
+    {
+     "name": "Residential and commercial ratepayers",
+     "stake": "Exposed to higher capacity prices and reliability risk if large-load costs are socialized"
+    },
+    {
+     "name": "FERC and state regulators",
+     "stake": "Likely arbiters of any rationing or self-supply requirement; must balance economic development against reliability and affordability"
+    }
+   ],
+   "hints": [
+    "Frame the self-supply-plus-backstop-auction proposal as a mechanism-design problem: compare it with uniform capacity procurement in terms of who internalizes scarcity.",
+    "If a hookup restriction or self-supply rule is adopted in PJM but not in neighboring markets such as ERCOT, the contrast could serve as a natural experiment for data-center siting shifts.",
+    "Puzzle: capacity shortfalls surface through a forward auction years after connection decisions are made. Consider what capacity-investment-with-learning models imply for the timing of that signal."
+   ],
+   "data_leads": "PJM capacity auction results and Data Miner load data; LBNL 'Queued Up' queue data; FERC eLibrary filings by the market monitor; ERCOT large-load interconnection reports as a comparison market.",
+   "keywords": [
+    "interconnection queues",
+    "capacity markets",
+    "data center electricity demand",
+    "interconnection policy",
+    "siting moratorium"
+   ],
+   "dataset_candidates": [
+    "Monitoring Analytics State of the Market reports for PJM"
+   ],
+   "datasets": [
+    "pjm_data",
+    "lbnl_queues"
+   ],
+   "related": [
+    {
+     "title": "Capacity Investment with Demand Learning",
+     "journal": "Operations Research",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/opre.2016.1561",
+     "cites": 37,
+     "why": "Models capacity adjustment under demand learning with costly adjustments, a useful lens on how slowly forward capacity procurement responds to fast large-load growth."
+    },
+    {
+     "title": "Transmission Capacity Allocation in Zonal Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/opre.2020.2082",
+     "cites": 31,
+     "why": "An OR treatment of capacity allocation in zonal electricity markets, relevant to how scarce grid capacity gets rationed across locations and users."
+    }
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+   "follows": [
+    {
+     "id": "2026-12-22#3",
+     "label": "Dec 22 · PJM warns data-center load could force controlled outages from summer 2027 as al"
+    },
+    {
+     "id": "2026-12-17#1",
+     "label": "Dec 17 · PJM says cutting power to data centers may be needed to avoid summer rolling out"
+    },
+    {
+     "id": "2026-12-14#2",
+     "label": "Dec 14 · FERC lets PJM's 2029–30 capacity auction proceed despite seven states' advocates"
+    }
+   ],
+   "source": "Bloomberg",
+   "date": "Dec 22"
+  },
+  {
+   "candidate_id": 16,
+   "headline": "Johns Hopkins study projects US grid-equipment shortfall of up to ~30% by 2030, with copper running short in 2027",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+   "summary": "A Johns Hopkins study in Cell Reports Sustainability (November 2026) projects mineral bottlenecks in US grid-equipment supply, with copper short in 2027 and steel and nickel the next-tightest by 2030. Under modest demand growth, overall grid equipment is about 16% short in 2030 while transformers are sufficient. Under high growth, transformers are nearly 15% short and equipment overall almost 30% short. Transformer lead times are already up to two years, four times pre-2022 levels.",
+   "background": "The study covers bulk and data-center transformers, solar inverters, wind turbine converters, battery storage power conversion systems and data-center uninterruptible power supplies. It traces demand for five minerals (copper, steel, nickel, aluminum, manganese), all of which the US imports in whole or part. An EPRI analysis cited in the study puts data centers at 9–17% of US electricity use by 2030. Secondary sources report that data centers could account for up to two-thirds of the shortfall and that the study assumes a 21% rise in US electricity use by 2030. The figures are model projections, not certain forecasts.",
+   "problem": "Utilities and data-center developers are competing for the same constrained equipment. Lead author Yury Dvorkin: 'Utilities will compete for transformers with the data center industry.' Expanding domestic manufacturing does not remove import dependence on materials. Hitachi Energy's Travis Edmonds said that even with 10–20 more US transformer factories, materials would still be imported, and 'our margin doesn't support a 50% tariff,' referring to Section 232 tariffs. Industrial policy aimed at reshoring may therefore raise costs at exactly the stage that is short.",
+   "where_why": "The bottleneck runs from upstream raw materials (copper, steel, nickel) through component manufacturing to long-lead power equipment such as transformers. Three frictions compound each other: long capacity lead times for both factories and mines, import dependence exposed to tariffs, and demand uncertainty driven by data-center growth. Under that uncertainty, suppliers hesitate to add capacity while buyers pre-order. Hitachi reports about 30% compound annual growth over four years and $1.5B invested with suppliers, plus $2B more invested by its direct suppliers. That pattern suggests capacity is being added, but possibly not fast enough.",
+   "stakeholders": [
+    {
+     "name": "Electric utilities",
+     "stake": "Need transformers and equipment for reliability and interconnection; face delays and cost increases when outbid by data centers"
+    },
+    {
+     "name": "Data-center developers",
+     "stake": "Need transformers and UPS equipment for their own sites and compete with utilities for the same supply"
+    },
+    {
+     "name": "Equipment makers (e.g., Hitachi Energy)",
+     "stake": "Expanding capacity under demand uncertainty while tariffs on imported materials squeeze margins"
+    },
+    {
+     "name": "US trade policymakers",
+     "stake": "Section 232 tariffs aim to support domestic industry but may raise costs for import-dependent grid buildout"
+    }
+   ],
+   "hints": [
+    "Treat this as a multi-echelon capacity-expansion problem under demand uncertainty: mineral supply, component plants and transformer output each carry different lead times.",
+    "Lens: competitive allocation of a scarce long-lead input between regulated buyers (utilities) and unregulated buyers (data centers). Who wins depends on contracting and pre-buy behavior.",
+    "Compare tariff exposure by mineral and equipment type to see where reshoring actually reduces risk and where it only shifts cost."
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries for import reliance; USITC DataWeb and Census trade data for transformer and copper imports by tariff line; equipment-maker earnings call transcripts for lead times and capex.",
+   "keywords": [
+    "raw material security",
+    "capacity investment under uncertainty",
+    "pre-buy behavior",
+    "data center electricity demand",
+    "industrial policy"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usgs_minerals",
+    "usitc_dataweb"
+   ],
+   "related": [
+    {
+     "title": "All along the asset life cycle: Research opportunities for operations and supply chain management",
+     "journal": "Journal of Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1002/joom.1326",
+     "cites": 12,
+     "why": "Sets out an OM research agenda for utility asset life cycles, the context in which transformer and equipment shortfalls constrain grid buildout."
+    },
+    {
+     "title": "Frontiers in Operations: News Event-Driven Forecasting of Commodity Prices",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/msom.2022.0641",
+     "cites": 19,
+     "why": "Event-driven commodity price forecasting for procurement, relevant to buyers hedging copper and steel price risk amid projected shortages."
+    }
+   ],
+   "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+   "follows": [],
+   "source": "Utility Dive",
+   "date": "Dec 22"
+  },
+  {
+   "candidate_id": 151,
+   "headline": "EU Deforestation Regulation set to apply to large and medium firms from Dec. 30, 2026 after two delays",
+   "theme": "Food & Agriculture",
+   "original_url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+   "summary": "According to Mongabay, the EU Deforestation Regulation (EUDR) takes effect Dec. 30, 2026 for large and medium-sized companies, with small companies delayed to June 2027. The law bans imports of beef, soy, cocoa, coffee, timber, palm oil and rubber from land deforested after Dec. 31, 2020. Caution: the source URL suggests the article may have been withdrawn, and it was published before the date it describes, so the application date should be confirmed.",
+   "background": "The EUDR was approved in 2023, then delayed two years in a row and watered down. Mongabay reports that the European Commission removed leather from the scope in July 2026 after industry lobbying; this was not independently verified. Producer countries have already adapted: at least 25 have launched more than 60 related initiatives. Colombia now requires cattle traceability. Uganda has registered over 1.9 million farmers and aims for 4 million by June 2027. Côte d'Ivoire, which grows about 36% of the world's cocoa, made an electronic producer card mandatory for every sale.",
+   "problem": "The law requires plot-level traceability for commodities sourced from millions of smallholders. Firms can respond by investing in traceability, by excluding hard-to-trace smallholders, or by redirecting non-compliant supply to other markets. Definitional choices can also change measured performance without changing practice. Cargill adopted the 2020 cutoff instead of 2008, which lets it label 99% of its soy 'deforestation-free' instead of 94% with no real change. WRI's Tina Schneider said she had never seen one policy 'drive so much change so quickly,' while Fern's Nicole Polsterer said US corporate lobbyists and others campaigned to 'sabotage the law.'",
+   "where_why": "The friction sits at the upstream origin stage, at farm and plot level, where information asymmetry is greatest and smallholders lack documentation. Traders and EU importers carry the due-diligence liability but depend on intermediaries and state registries for data. Because only EU-bound flows are regulated, firms have an incentive to segregate supply: compliant volumes go to the EU and the rest to other buyers. That creates scope for trade diversion rather than less deforestation. Repeated delays and scope changes also created regulatory uncertainty about whether investments would pay off.",
+   "stakeholders": [
+    {
+     "name": "EU importers and traders (e.g., Cargill)",
+     "stake": "Bear due-diligence liability; want low-cost compliance and flexible definitions"
+    },
+    {
+     "name": "Smallholder farmers in producer countries",
+     "stake": "Risk exclusion from EU supply chains if they cannot document plot origin"
+    },
+    {
+     "name": "Producer-country governments (Côte d'Ivoire, Uganda, Colombia)",
+     "stake": "Building registries and traceability systems to protect market access"
+    },
+    {
+     "name": "Environmental NGOs (WRI, Fern)",
+     "stake": "Want strong enforcement and resistance to further dilution"
+    },
+    {
+     "name": "Industry lobbies (including leather and US corporate interests)",
+     "stake": "Seek narrower scope, delays or weaker requirements"
+    }
+   ],
+   "hints": [
+    "Staggered application (large and medium firms now, small firms June 2027) and the removal of leather from scope create comparison groups for a difference-in-differences design.",
+    "Lens: traceability as a fixed-cost investment that may push buyers to consolidate around larger or registered suppliers. Look for smallholder exclusion versus inclusion.",
+    "Puzzle: a change in baseline year (2008 vs. 2020) moves reported deforestation-free shares. Consider what that implies for verifying compliance and for greenwashing."
+   ],
+   "data_leads": "UN Comtrade bilateral flows of covered commodities (EU vs. non-EU destinations); Trase commodity supply-chain mapping; Global Forest Watch tree-cover-loss data; company sustainability reports for cutoff-date disclosures.",
+   "keywords": [
+    "deforestation",
+    "multi-tier traceability",
+    "smallholder inclusion",
+    "mandatory due diligence",
+    "trade diversion"
+   ],
+   "dataset_candidates": [
+    "Trase supply chain data",
+    "Global Forest Watch tree cover loss"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "“I Am Because We Are”: The Role of Sub‐Saharan Africa's Collectivist Culture in Achieving Traceability and Global Supply Chain Resilience",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1111/jscm.12330",
+     "cites": 57,
+     "why": "Studies how upstream traceability is achieved in Ghanaian agri-food chains with scarce resources, directly relevant to EUDR smallholder traceability."
+    },
+    {
+     "title": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier",
+     "journal": "Journal of Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.jom.2015.11.001",
+     "cites": 749,
+     "why": "Examines first-tier suppliers acting as agents for lead firms' sustainability compliance, the role traders and intermediaries play under the EUDR."
+    }
+   ],
+   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+   "follows": [
+    {
+     "id": "2026-12-20#5",
+     "label": "Dec 20 · EU feed makers warn of soybean meal gaps as EUDR application date of 30 December"
+    },
+    {
+     "id": "2026-12-13#5",
+     "label": "Dec 13 · US ambassador urges the EU to exempt or simplify deforestation rules for low-ris"
+    },
+    {
+     "id": "2026-12-05#5",
+     "label": "Dec 5 · Sri Trang's EUDR-compliant rubber sales rise 2.75x quarter-on-quarter to 47,348 "
+    }
+   ],
+   "source": "Mongabay",
+   "date": "Dec 23"
+  },
+  {
+   "candidate_id": 62,
+   "headline": "Drone strikes on merchant ships near Romania escalate risk to the Black Sea grain corridor",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+   "summary": "Romania's president said Russia was 'without a doubt' behind drone strikes on three merchant ships in or near Romanian waters on Dec. 18, launched from Crimea. One of them, the Panama-flagged tanker Oris Sofi, caught fire off Sulina. Russia denies targeting merchant ships, and attribution remains disputed. Russia and Ukraine have traded about 600 attacks on each other's ships and ports this year; bulk-carrier transits in October were half their June levels.",
+   "background": "Ukraine ships about 90% of its exports through its Black Sea ports. More than a dozen merchant ships were hit by drones off Romania and Bulgaria in October and November, leaving dozens of seafarers dead or missing. Two Russia-bound ships were hit on Dec. 6–7 in attacks attributed to Ukraine. Russia says Kyiv uses the grain corridor to move military cargo, and both sides have attacked ships on that basis. Foreign ministers of eight countries, including the UK, France and Germany, called for an immediate ceasefire on grain shipping.",
+   "problem": "Shipowners, charterers and grain traders must decide whether to keep calling at Black Sea ports, at what price, and with what insurance. War-risk premiums for calls at Ukrainian ports reached about 15% or more of a ship's value in late October. Falling transits cut Ukraine's export capacity and reshape global grain sourcing; the article's photo caption suggests US exporters could benefit.",
+   "where_why": "The disruption hits a maritime chokepoint at the sea-transport and insurance stage. Physical risk is hard to price because of uncertainty and disputed attribution, so war-risk premiums jump and some carriers withdraw. Ukraine has few alternative export routes for bulk grain, given its reliance on sea ports. Strikes near NATO-member Romania's waters also widen the risk zone beyond Ukraine's own ports.",
+   "stakeholders": [
+    {
+     "name": "Ukrainian grain exporters and farmers",
+     "stake": "Lose export capacity and revenue as transits fall and freight and insurance costs rise"
+    },
+    {
+     "name": "Shipowners and seafarers",
+     "stake": "Face physical danger, crew casualties and vessel losses"
+    },
+    {
+     "name": "Marine war-risk insurers",
+     "stake": "Must price highly uncertain risk; premiums may reach prohibitive levels"
+    },
+    {
+     "name": "Grain importers and competing exporters (e.g., US)",
+     "stake": "Importers face supply and price risk; rival exporters may gain market share"
+    },
+    {
+     "name": "Romania and Bulgaria",
+     "stake": "Ports and territorial waters exposed to spillover attacks"
+    }
+   ],
+   "hints": [
+    "Use attack dates as event shocks: compare vessel transits, freight rates and war-risk premiums before and after each strike wave.",
+    "Lens: insurance as a market-clearing mechanism for disruption risk. Ask when premiums shut down a route versus merely reprice it.",
+    "Trace where displaced grain demand goes (US, EU and other origins) as a trade-diversion question."
+   ],
+   "data_leads": "Global Fishing Watch AIS vessel tracks for Black Sea bulk-carrier transits; UN Comtrade grain export flows by origin; USDA AMS grain shipment data for US export response.",
+   "keywords": [
+    "chokepoint disruption",
+    "war-risk insurance",
+    "freight rates",
+    "trade diversion",
+    "maritime policy"
+   ],
+   "dataset_candidates": [
+    "Global Fishing Watch AIS vessel tracks"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "usda_ams"
+   ],
+   "related": [],
+   "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 22"
+  },
+  {
+   "candidate_id": 7,
+   "headline": "Congress passes Export Controls Modernization Act tightening AI chip exports; bill awaits presidential decision",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+   "summary": "The Senate passed the Export Controls Modernization Act of 2026 by unanimous consent, and the House followed 331-0 on Dec. 21, 2026, sending it to President Trump. The bill creates 'restricted' and 'covered' license tiers for AI chip exports to countries of concern, requires location verification on exported AI chips, and doubles civil penalties to 4x the transaction value. The White House has not said whether Trump will sign it; earlier this month he said the administration was 'studying' the chip export bills.",
+   "background": "The chip provisions were taken out of the defense bill (NDAA), which failed in the Senate the week before. The act combines five bills: the Overwatch, Remote Access Security, Chip Security, MATCH and BLADE Acts. Requests for advanced chips such as Nvidia Blackwell would be denied under the 'restricted' tier, while less powerful chips are exempt under the 'covered' tier. Congress gets to review covered license applications before Commerce approves them. Commerce must report yearly on chipmaking equipment going to China and quarterly on license processing. The statute of limitations rises from 5 to 10 years.",
+   "problem": "The bill tightens supply-side controls in several ways at once. Chipmakers must show adequate US supply before some exports are approved. Location verification adds a compliance and design burden. The MATCH Act threatens unilateral US controls if allies don't match US equipment controls within 150 days. These provisions raise compliance costs and could shift demand and production capacity across countries. Industry is split: the Semiconductor Industry Association says 'concerns remain' about the Chip Security and Overwatch Acts, while Micron reportedly lobbied for the MATCH Act. Whether the bill becomes law is itself uncertain.",
+   "where_why": "The friction sits at the export and licensing stage of the semiconductor supply chain and at allied equipment suppliers. Smuggling and diversion are hard to observe (Rep. Moolenaar cited 'the Megaspeed scandal'), so the law adds monitoring through location verification, reporting and heavier penalties. The MATCH Act addresses a coordination problem among allied toolmakers. Unilateral controls can shift sales to foreign competitors unless allies match them.",
+   "stakeholders": [
+    {
+     "name": "US chip designers (e.g., Nvidia)",
+     "stake": "Lose access to restricted markets for advanced chips and face new verification and supply-adequacy requirements"
+    },
+    {
+     "name": "US memory and equipment makers (e.g., Micron)",
+     "stake": "Some favor matching requirements on allied toolmakers to level competition"
+    },
+    {
+     "name": "Allied chip-equipment suppliers",
+     "stake": "Face pressure to adopt matching controls within 150 days or be hit by US measures"
+    },
+    {
+     "name": "Commerce Department and Congress",
+     "stake": "Gain oversight and reporting obligations and take on heavier licensing workloads"
+    },
+    {
+     "name": "Chinese buyers and intermediaries",
+     "stake": "Face tighter access to advanced chips and higher penalties for diversion"
+    }
+   ],
+   "hints": [
+    "Treat this as a sequence of policy shocks (bill passage, possible signature, the 150-day MATCH window) and study firms' supplier-diversification and inventory responses around each date.",
+    "Lens: the MATCH Act as a coordination game among allied equipment suppliers, where unilateral control leaks market share.",
+    "Puzzle: industry lobbying splits by firm type (SIA concerns vs. Micron support). Map firms' positions against their exposure to China."
+   ],
+   "data_leads": "USITC DataWeb and Census trade data on semiconductor and equipment exports; SEC EDGAR 10-K risk factors and 8-Ks mentioning export controls; Federal Register and the BIS Entity List for implementation; lobbying disclosures.",
+   "keywords": [
+    "export controls",
+    "industrial policy",
+    "supplier diversification",
+    "corporate lobbying",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "BIS Entity List / Consolidated Screening List",
+    "Senate Lobbying Disclosure Act database"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Global operations and supply‐chain management under the political economy",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1232",
+     "cites": 51,
+     "why": "Reviews global operations under political-economy forces, framing how export controls reshape sourcing and production footprints."
+    },
+    {
+     "title": "Benefits of extreme political stability and instability of supplier countries for firms: The U-shaped relationship",
+     "journal": "Production and Operations Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1177/10591478261510189",
+     "cites": 0,
+     "why": "Uses US buyer–supplier panel data to link supplier-country political exposure to firm performance, a template for measuring exposure to export-control risk."
+    }
+   ],
+   "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+   "follows": [],
+   "source": "Manufacturing Dive",
+   "date": "Dec 22"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "The PJM monitor's remedy, that data centers bring their own new generation, runs straight into the Johns Hopkins bottleneck. Self-supplied generation still needs transformers, inverters and copper that are already short, and data centers could account for up to two-thirds of that shortfall. That raises the question of whether interconnection rules shift the constraint upstream rather than relieve it. Tracking how large-load rules in PJM interact with equipment lead times and Section 232 tariff costs could link grid-market design to supply-chain capacity.",
+ "also": [
+  {
+   "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+   "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+   "source": "Utility Dive",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Construction begins on Google-backed large gas plant with carbon capture",
+   "url": "https://www.esgdive.com/news/construction-begins-on-google-backed-large-gas-plant-with-carbon-capture/886337/",
+   "source": "ESG Dive",
+   "theme": "Sustainable Operations"
+  },
+  {
+   "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
+   "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
+   "source": "FreightWaves",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Defense supply chain not ready for Pentagon’s looming rare earth product import ban",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNEIxcGFHYVVxV01Bak1kY2hIcFlxbEE5MUU2NDVHVnN1UVc2NnRnZjNidWdlVWF5RUNXanVEbXBVSDlaMjdWUzFZekRQdTM5T0lBdUM4MjZONGdJdThkRlQ2UjI5b2VWOFdoNlpqSFAtRzJLcUw5WVJualFaNUpRdE10eWpzUVptWVF5OFNtMTRoUXFBaEdJZ25EdmE4VmRLT1J1cGZPWlliWThoRmF3alNZalh5MXRqbzdRZXF2aUZBUGw2cUJLNllDd3AzNlBCaGZBX3BpSkh4Ql9y?oc=5",
+   "source": "Washington Examiner",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Clean power is growing fast in the US. So are local bans on development.",
+   "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+   "source": "Canary Media",
+   "theme": "Climate Risk & Adaptation"
+  }
+ ]
+}

@@ -24,6 +24,13 @@
     "2026-12-22#3"
    ],
    "note": "The new articles add PJM's Dec 16 warning that controlled outages could start in summer 2027, possibly curtailing data centers first in the MD/northern VA/D.C. area, citing permitting and equipment supply-chain delays. They also add the same-day governance complaint at FERC by all 13 PJM states plus D.C., which widens the dispute from one auction to who controls PJM's rules."
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    "2026-12-23#1"
+   ],
+   "note": "The new Bloomberg report, together with PJM's results report, confirms that the 2029/30 auction cleared at the cap ($337.83/MW-day, $16.2B) and fell 16,313 MW short, the third short auction in a row. It also reports that the market monitor responded by calling for a halt to new data-center connections, a significant escalation from its earlier proposal to separate that load."
   }
  ],
  "history": [
@@ -156,90 +163,161 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-22",
+   "brief": {
+    "title": "PJM capacity auction, data-center load and state challenges",
+    "summary": "PJM ran its 2029/30 capacity auction on Dec 9–15, 2026 despite consumer advocates' FERC complaint that forecast data-center load inflates costs. Results are due Dec 22. On Dec 16 PJM warned that controlled outages could begin as early as summer 2027, and all 13 PJM states plus D.C. filed a FERC complaint seeking an overhaul of PJM governance.",
+    "origin": "Capacity prices in PJM have jumped since 2024:\n- July 2024: the 2025/26 auction cleared at $269.92/MW-day, roughly nine times the prior year.\n- Pennsylvania Gov. Shapiro then challenged PJM at FERC and settled on a price collar (dates unverified).\n- The 2026/27 auction cleared at the $329.17 cap.\n- Dec 2025: the 2027/28 auction also cleared at the cap and fell about 6,500 MW short of PJM's reliability target. The market monitor attributed about $6.5B of its $16.4B cost to data centers.\n- Jan 2026: the White House and PJM governors issued principles calling for an extended collar and an emergency data-center 'reliability backstop'. Per the earlier brief, PJM's board ordered such a procurement on Jan 16.\n- June 30, 2026: members approved a backstop with a $555/MW-day cap.\n- July 2026: the 2028/29 auction was held. The monitor says data centers caused $6.3B of its cost and $29.4B across four auctions (secondary sources).\n- Sept 29, 2026: FERC only partly approved the backstop, which was then postponed.\n- Oct 9, 2026: FERC rejected PJM's Interim Resource Adequacy Service / Bring Your Own Capacity proposal. Also in October, PJM issued a Maximum Generation Alert and DOE issued an emergency order on which plants PJM must keep running.\n- Nov 12, 2026: the monitor estimated the December auction would add $5–10B and recommended postponing it.\n- Nov 18, 2026: eight advocate offices from seven states (OH, DE, WV, MD, PA, NJ, and two from IL) asked PJM's board to seek a delay and hold a separate data-center backstop auction.\n- Nov 25, 2026: board chair Paula Conboy refused.\n- Nov 27, 2026: advocates filed an emergency FERC complaint, reportedly docket EL27-21.",
+    "causes": "PJM's 2029/30 forecast includes large data-center load adjustments, reported as 22,290 MW of large-load adjustments in one secondary source and 27,371 MW of data-center demand in the earlier brief. The monitor says part of this load is unlikely to materialize.\n\nCapacity costs are socialized across all customers. The backstop that would assign costs to data centers keeps stalling at FERC, so households bear the costs of procurement for speculative load.\n\nOn the physical side, PJM says data-center demand runs almost around the clock and that generation and transmission are not being built fast enough. It cites permitting delays and equipment supply chains: about 47 GW of projects, mostly solar, have signed interconnection agreements but are not yet operating.\n\nStates also say PJM's member-driven governance no longer meets FERC independence standards and leaves them without power to propose market rules.",
+    "actors": [
+     {
+      "name": "State consumer advocates (MD OPC, PA OCA, Ohio OCC, DE Public Advocate, IL CUB/AG, NJ Rate Counsel, WV)",
+      "role": "Asked PJM to delay the auction, then filed a FERC complaint (reportedly five states as complainants). They warn the auction will add $5–10B to customer bills.",
+      "stake": "Residential bills. Maryland OPC estimates $10–20 a month more from June 2029."
+     },
+     {
+      "name": "PJM Interconnection board and staff",
+      "role": "Ran the auction on schedule and opposed the complaint. Warned of possible controlled outages from summer 2027, possibly curtailing data centers first. Published a market-reform roadmap.",
+      "stake": "Resource adequacy, its existing market design and its control over governance."
+     },
+     {
+      "name": "Monitoring Analytics (independent market monitor)",
+      "role": "Quantified data-center-driven costs, recommended postponement and expects the auction to clear at the cap.",
+      "stake": "Market efficiency. It wants data centers to bring their own supply or be served through a backstop."
+     },
+     {
+      "name": "All 13 PJM states plus D.C. and the Organization of PJM States, led by Gov. Josh Shapiro",
+      "role": "Filed a Dec 16 FERC complaint seeking state Section 205 filing rights, a more independent board and a formal state role. They cite the new BAAJA law.",
+      "stake": "Political accountability for power bills and control over PJM's market rules."
+     },
+     {
+      "name": "FERC",
+      "role": "Did not stop the auction; complaint responses were due Dec 17. It is now handling the governance complaint and backstop rulings.",
+      "stake": "Regulatory credibility, after repeated partial rejections of PJM's large-load proposals."
+     },
+     {
+      "name": "Data-center developers and hyperscalers",
+      "role": "They are the load driving the forecast and the possible first in line for curtailment. No direct statements were found.",
+      "stake": "Grid access, interconnection timing, cost allocation and reliability of their service."
+     }
+    ],
+    "status": "The 2029/30 auction closed Dec 15 under a $181.91–$337.83/MW-day collar. Results are due Dec 22 after 4 p.m. ET; none had been found at the time of these notes. The cap-clearing price and $5–10B added cost are still projections.\n\nThe advocates' complaint is pending. Responses were due Dec 17, and FERC appears simply not to have acted before the auction rather than issuing an order. Any remedy would affect results after the fact or future auctions.\n\nOn Dec 16 PJM warned of possible controlled outages from summer 2027, centered on Maryland, northern Virginia and D.C. per one report, with data centers possibly cut first.\n\nThe states' governance complaint is newly filed and PJM is 'still reviewing' it. PJM's own member-approved governance proposal has not been filed yet. PJM's roadmap proposes procuring capacity closer to delivery and seasonal auctions.\n\nUnresolved points:\n- The exact complainant list for the advocates' complaint.\n- The governance complaint docket number; EL27-27 is unverified.\n- The status of the March 2027 backstop auction.",
+    "watch": [
+     "Dec 22, 2026: 2029/30 auction results, including the clearing price relative to the cap, total cost, any reliability shortfall and data-center load procured.",
+     "FERC action on the advocates' complaint (EL27-21) and on PJM's backstop and cost-allocation rules, including the proposed March 2027 backstop auction.",
+     "PJM's answer to the 13-state governance complaint and the filing of PJM's own governance proposal.",
+     "Summer 2027: whether PJM issues emergency alerts or curtails data-center load in the MD/northern VA/D.C. region."
+    ],
+    "research": [
+     {
+      "question": "How does speculative large-load forecasting inflate procured capacity and prices under socialized cost allocation? How do outcomes compare with a backstop or bring-your-own-supply design? This could be studied with an analytical procurement model under forecast uncertainty.",
+      "shock": "The 2029/30 auction (Dec 9–15, 2026; results Dec 22), which went ahead with forecast data-center load included after FERC failed to act on the complaint.",
+      "data": "PJM base residual auction planning parameters and results, monitor quarterly reports, and PJM load forecasts with their large-load adjustments."
+     },
+     {
+      "question": "How should a grid operator prioritize curtailment between interruptible large loads such as data centers and residential customers? What does curtailment-first access imply for data-center siting, onsite generation and backup investment?",
+      "shock": "PJM's Dec 16, 2026 warning of controlled outages from summer 2027 with data centers possibly cut first; FERC's Oct 9, 2026 rejection of the IRAS/BYOC proposal.",
+      "data": "PJM emergency procedures and alerts, DOE emergency orders, data-center announcements and cancellations, and the PJM large-load interconnection queue."
+     },
+     {
+      "question": "How do permitting and equipment supply-chain bottlenecks delay generation that has signed interconnection agreements, and what does that do to resource adequacy?",
+      "shock": "PJM's Dec 2026 statement that about 47 GW with signed agreements is not yet built; the BAAJA permitting law.",
+      "data": "PJM interconnection queue and in-service dates, EIA-860M planned and delayed generator data, and transformer and turbine lead-time data."
+     }
+    ]
+   }
   }
  ],
  "brief": {
-  "title": "PJM capacity auction, data-center load and state challenges",
-  "summary": "PJM ran its 2029/30 capacity auction on Dec 9–15, 2026 despite consumer advocates' FERC complaint that forecast data-center load inflates costs. Results are due Dec 22. On Dec 16 PJM warned that controlled outages could begin as early as summer 2027, and all 13 PJM states plus D.C. filed a FERC complaint seeking an overhaul of PJM governance.",
-  "origin": "Capacity prices in PJM have jumped since 2024:\n- July 2024: the 2025/26 auction cleared at $269.92/MW-day, roughly nine times the prior year.\n- Pennsylvania Gov. Shapiro then challenged PJM at FERC and settled on a price collar (dates unverified).\n- The 2026/27 auction cleared at the $329.17 cap.\n- Dec 2025: the 2027/28 auction also cleared at the cap and fell about 6,500 MW short of PJM's reliability target. The market monitor attributed about $6.5B of its $16.4B cost to data centers.\n- Jan 2026: the White House and PJM governors issued principles calling for an extended collar and an emergency data-center 'reliability backstop'. Per the earlier brief, PJM's board ordered such a procurement on Jan 16.\n- June 30, 2026: members approved a backstop with a $555/MW-day cap.\n- July 2026: the 2028/29 auction was held. The monitor says data centers caused $6.3B of its cost and $29.4B across four auctions (secondary sources).\n- Sept 29, 2026: FERC only partly approved the backstop, which was then postponed.\n- Oct 9, 2026: FERC rejected PJM's Interim Resource Adequacy Service / Bring Your Own Capacity proposal. Also in October, PJM issued a Maximum Generation Alert and DOE issued an emergency order on which plants PJM must keep running.\n- Nov 12, 2026: the monitor estimated the December auction would add $5–10B and recommended postponing it.\n- Nov 18, 2026: eight advocate offices from seven states (OH, DE, WV, MD, PA, NJ, and two from IL) asked PJM's board to seek a delay and hold a separate data-center backstop auction.\n- Nov 25, 2026: board chair Paula Conboy refused.\n- Nov 27, 2026: advocates filed an emergency FERC complaint, reportedly docket EL27-21.",
-  "causes": "PJM's 2029/30 forecast includes large data-center load adjustments, reported as 22,290 MW of large-load adjustments in one secondary source and 27,371 MW of data-center demand in the earlier brief. The monitor says part of this load is unlikely to materialize.\n\nCapacity costs are socialized across all customers. The backstop that would assign costs to data centers keeps stalling at FERC, so households bear the costs of procurement for speculative load.\n\nOn the physical side, PJM says data-center demand runs almost around the clock and that generation and transmission are not being built fast enough. It cites permitting delays and equipment supply chains: about 47 GW of projects, mostly solar, have signed interconnection agreements but are not yet operating.\n\nStates also say PJM's member-driven governance no longer meets FERC independence standards and leaves them without power to propose market rules.",
+  "title": "PJM capacity auction shortfall, data-center load and state challenges",
+  "summary": "PJM's 2029/30 capacity auction cleared at the $337.83/MW-day cap in every zone, cost $16.2B and fell 16,313 MW short of its reliability target. In response, the independent market monitor reportedly called for a halt to new data-center connections. FERC has yet to rule on the consumer advocates' complaint, the 13-state governance complaint, PJM's backstop filing and whether to extend the price cap.",
+  "origin": "Capacity prices in PJM have climbed sharply since 2024:\n- July 2024: the 2025/26 auction cleared at about $270/MW-day, up from about $29.\n- Dec 2024: Pennsylvania Gov. Shapiro challenged the auction design at FERC.\n- Early 2025: a settlement set a cap and floor (FERC docket ER25-1357).\n- The 2026/27 auction and the Dec 2025 2027/28 auction both cleared at the cap; the 2027/28 auction was the first to fall short of target (roughly 6.5–6.6 GW).\n- Sept 2025: Shapiro convened all 13 governors' offices on PJM.\n- April 2026: FERC extended the cap through two more auctions, ending with 2029/30.\n- Mid-2026: the 2028/29 auction fell 6,831 MW short.\n- July 2026: FERC held a technical conference on PJM governance; mediation from September failed.\n- Oct 7, 2026: FERC rejected PJM's Interim Resource Adequacy Service, under which new data centers would bring their own supply or be curtailed first.\n- Nov 9, 2026: PJM asked FERC to replace the automatic Reliability Backstop Auction with a revised process (ER27-454). PJM also filed large-load rules under a FERC show-cause order (EL26-67).\n- Nov 12: the market monitor recommended removing forecast data-center load from the auction.\n- Nov 18: eight advocate offices in seven states asked PJM's board to seek a delay.\n- Nov 25: board chair Paula Conboy said PJM could not delay the auction on its own.\n- Nov 27: the advocates filed a FERC complaint (reported as EL27-21). Nov 30: PJM asked FERC to deny it.\n- Dec 9–15: the auction ran without FERC action.\n- Dec 16: PJM warned of possible outages from summer 2027. The same day, all 13 states, D.C. and OPSI filed a governance complaint.",
+  "causes": "Demand side: PJM's report says forecast peak demand rose 3.6%, mainly from additional large loads (data centers). Advocates and the monitor argue part of this load is speculative.\n\nSupply side, per PJM's report:\n- Some plants contracted bilaterally with buyers outside the auction instead of offering into it.\n- Plants now receive less credit for winter-storm reliability.\n- Fewer demand-response offers came in.\n- Only 1,344 MW of new or uprated generation cleared.\n\nPJM also cites permitting and equipment supply-chain delays. About 47 GW of projects with signed interconnection agreements are not yet built.\n\nCapacity costs are socialized across all customers, and mechanisms that would assign costs to data centers (IRAS, the backstop) have stalled at FERC. States argue PJM's member-driven governance blocks reform.",
   "actors": [
    {
-    "name": "State consumer advocates (MD OPC, PA OCA, Ohio OCC, DE Public Advocate, IL CUB/AG, NJ Rate Counsel, WV)",
-    "role": "Asked PJM to delay the auction, then filed a FERC complaint (reportedly five states as complainants). They warn the auction will add $5–10B to customer bills.",
-    "stake": "Residential bills. Maryland OPC estimates $10–20 a month more from June 2029."
+    "name": "State consumer advocates (MD OPC, PA, Ohio OCC, DE, IL incl. CUB, NJ Rate Counsel, WV)",
+    "role": "Asked PJM to delay the auction, then filed a FERC complaint. They want forecast data-center load removed and a separate backstop auction for data centers.",
+    "stake": "Residential bills. They estimate $5–10B in added costs; Maryland OPC estimates $10–20 a month per household from June 2029 (unconfirmed)."
    },
    {
-    "name": "PJM Interconnection board and staff",
-    "role": "Ran the auction on schedule and opposed the complaint. Warned of possible controlled outages from summer 2027, possibly curtailing data centers first. Published a market-reform roadmap.",
-    "stake": "Resource adequacy, its existing market design and its control over governance."
+    "name": "PJM Interconnection",
+    "role": "Ran the auction on schedule and opposed the complaint. Warned of controlled outages from summer 2027, possibly curtailing data centers first. Proposes a revised backstop and a market redesign, possibly moving the 2030/31 auction, with a FERC filing planned for February.",
+    "stake": "Resource adequacy, its market design and its governance autonomy."
    },
    {
     "name": "Monitoring Analytics (independent market monitor)",
-    "role": "Quantified data-center-driven costs, recommended postponement and expects the auction to clear at the cap.",
-    "stake": "Market efficiency. It wants data centers to bring their own supply or be served through a backstop."
+    "role": "Quantified data-center-driven costs and recommended postponing the auction. After the 16.3 GW shortfall it reportedly called for halting new data-center hookups.",
+    "stake": "Market efficiency. It wants data centers to bring their own supply or be served through a separate backstop."
    },
    {
-    "name": "All 13 PJM states plus D.C. and the Organization of PJM States, led by Gov. Josh Shapiro",
-    "role": "Filed a Dec 16 FERC complaint seeking state Section 205 filing rights, a more independent board and a formal state role. They cite the new BAAJA law.",
-    "stake": "Political accountability for power bills and control over PJM's market rules."
+    "name": "13 PJM states, D.C. and OPSI (led by Gov. Shapiro)",
+    "role": "Filed a Dec 16 FERC complaint seeking a more independent board, nominating panels split evenly between states and industry, and state rights to file proposals at FERC. They cite the new Bipartisan American Affordability and Jobs Act.",
+    "stake": "Political accountability for power bills and control over market rules."
+   },
+   {
+    "name": "Generators (EPSA, Constellation, Talen)",
+    "role": "Oppose further intervention. Talen cleared 7,827 MW worth about $965M.",
+    "stake": "Capacity revenues at or near the cap, and the future of the cap after this auction."
    },
    {
     "name": "FERC",
-    "role": "Did not stop the auction; complaint responses were due Dec 17. It is now handling the governance complaint and backstop rulings.",
-    "stake": "Regulatory credibility, after repeated partial rejections of PJM's large-load proposals."
+    "role": "Decides the advocates' complaint, the governance complaint, the backstop and large-load filings, and any cap extension.",
+    "stake": "Regulatory credibility, after repeatedly rejecting or only partly approving PJM proposals."
    },
    {
     "name": "Data-center developers and hyperscalers",
-    "role": "They are the load driving the forecast and the possible first in line for curtailment. No direct statements were found.",
-    "stake": "Grid access, interconnection timing, cost allocation and reliability of their service."
+    "role": "The load driving forecast growth. They face a possible connection pause and curtailment-first treatment.",
+    "stake": "Interconnection timing, cost allocation and reliability of service."
    }
   ],
-  "status": "The 2029/30 auction closed Dec 15 under a $181.91–$337.83/MW-day collar. Results are due Dec 22 after 4 p.m. ET; none had been found at the time of these notes. The cap-clearing price and $5–10B added cost are still projections.\n\nThe advocates' complaint is pending. Responses were due Dec 17, and FERC appears simply not to have acted before the auction rather than issuing an order. Any remedy would affect results after the fact or future auctions.\n\nOn Dec 16 PJM warned of possible controlled outages from summer 2027, centered on Maryland, northern Virginia and D.C. per one report, with data centers possibly cut first.\n\nThe states' governance complaint is newly filed and PJM is 'still reviewing' it. PJM's own member-approved governance proposal has not been filed yet. PJM's roadmap proposes procuring capacity closer to delivery and seasonal auctions.\n\nUnresolved points:\n- The exact complainant list for the advocates' complaint.\n- The governance complaint docket number; EL27-27 is unverified.\n- The status of the March 2027 backstop auction.",
+  "status": "Results of the 2029/30 auction (Dec 22, per PJM's report):\n- It cleared at $337.83/MW-day in every zone, for a total of $16.2B.\n- It procured 131,466 MW, or 142,399 MW including utilities that supply themselves outside the auction. That is 16,313 MW short of target.\n- The reserve margin is 7.1% against a 20.4% target; some outlets report 8.0%.\n- It is the third consecutive short auction.\n- Without the cap, PJM estimates prices of about $594–892/MW-day.\n- It is the last auction covered by the cap.\n\nThe monitor has reportedly called for halting new data-center connections. This comes from Bloomberg's paywalled report and is not independently confirmed.\n\nStill pending at FERC:\n- The advocates' complaint (EL27-21).\n- The 13-state governance complaint.\n- PJM's revised backstop (ER27-454) and large-load rules (EL26-67).\n- Any cap extension.\n- PJM's own governance proposal, not yet filed.\n\nPJM's outage warning for summer 2027, centered on Maryland, northern Virginia and D.C., stands.",
   "watch": [
-   "Dec 22, 2026: 2029/30 auction results, including the clearing price relative to the cap, total cost, any reliability shortfall and data-center load procured.",
-   "FERC action on the advocates' complaint (EL27-21) and on PJM's backstop and cost-allocation rules, including the proposed March 2027 backstop auction.",
-   "PJM's answer to the 13-state governance complaint and the filing of PJM's own governance proposal.",
-   "Summer 2027: whether PJM issues emergency alerts or curtails data-center load in the MD/northern VA/D.C. region."
+   "FERC rulings on the advocates' complaint (EL27-21) and PJM's revised backstop (ER27-454), including whether data-center load is assigned to a separate procurement.",
+   "Whether FERC or PJM extends the price cap beyond 2029/30, and PJM's planned February 2027 filing that could move the 2030/31 auction (currently May 2027).",
+   "PJM's answer to the 13-state governance complaint, and whether PJM or the states act on the monitor's call to pause new data-center connections.",
+   "Summer 2027: emergency alerts or data-center curtailments in the MD/northern VA/D.C. region."
   ],
   "research": [
    {
-    "question": "How does speculative large-load forecasting inflate procured capacity and prices under socialized cost allocation? How do outcomes compare with a backstop or bring-your-own-supply design? This could be studied with an analytical procurement model under forecast uncertainty.",
-    "shock": "The 2029/30 auction (Dec 9–15, 2026; results Dec 22), which went ahead with forecast data-center load included after FERC failed to act on the complaint.",
-    "data": "PJM base residual auction planning parameters and results, monitor quarterly reports, and PJM load forecasts with their large-load adjustments."
+    "question": "How does including speculative large-load forecasts in a capacity auction with socialized costs affect procured capacity, prices and shortfall, compared with bring-your-own-supply or separate backstop designs? This could use an analytical procurement model under demand-forecast uncertainty, with price caps binding.",
+    "shock": "The 2029/30 auction (Dec 2026), which cleared at the cap and fell 16.3 GW short after FERC let it proceed with forecast data-center load included.",
+    "data": "PJM base residual auction planning parameters and results reports (2025/26–2029/30), PJM load forecasts and large-load adjustments, and monitor reports."
    },
    {
-    "question": "How should a grid operator prioritize curtailment between interruptible large loads such as data centers and residential customers? What does curtailment-first access imply for data-center siting, onsite generation and backup investment?",
-    "shock": "PJM's Dec 16, 2026 warning of controlled outages from summer 2027 with data centers possibly cut first; FERC's Oct 9, 2026 rejection of the IRAS/BYOC proposal.",
-    "data": "PJM emergency procedures and alerts, DOE emergency orders, data-center announcements and cancellations, and the PJM large-load interconnection queue."
+    "question": "How should a grid operator ration interconnection and curtailment priority between new large loads and existing customers, and how does a connection pause or curtail-first rule shift data-center siting, onsite generation and backup investment?",
+    "shock": "The monitor's reported Dec 22, 2026 call to halt data-center hookups; PJM's Dec 16 outage warning; FERC's Oct 7, 2026 rejection of IRAS.",
+    "data": "The PJM large-load interconnection queue, data-center project announcements and cancellations by state, PJM emergency alerts, and DOE emergency orders."
    },
    {
-    "question": "How do permitting and equipment supply-chain bottlenecks delay generation that has signed interconnection agreements, and what does that do to resource adequacy?",
-    "shock": "PJM's Dec 2026 statement that about 47 GW with signed agreements is not yet built; the BAAJA permitting law.",
-    "data": "PJM interconnection queue and in-service dates, EIA-860M planned and delayed generator data, and transformer and turbine lead-time data."
+    "question": "Why does signed-but-unbuilt generation fail to reach service, and how much do permitting and equipment supply-chain lead times contribute to capacity shortfalls?",
+    "shock": "Only 1,344 MW of new generation cleared in 2029/30 while about 47 GW with signed agreements remains unbuilt; the BAAJA law.",
+    "data": "The PJM interconnection queue and in-service dates, EIA-860M planned and delayed generators, and transformer and turbine lead-time data."
    }
   ]
  },
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   "2026-12-07#2",
   "2026-12-09#1",
   "2026-12-14#2",
   "2026-12-17#1",
-  "2026-12-22#3"
+  "2026-12-22#3",
+  "2026-12-23#1"
  ],
  "sources": [
-  "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control",
-  "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
-  "https://www.njoag.gov/wp-content/uploads/2026/12/2026-1216_Governance-Complaint.pdf",
-  "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-07---1-powering-reliability-through-market-design-road-map.pdf",
-  "https://www.utilitydive.com/news/data-centers-pjm-capacity-auction/808951/",
-  "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf",
-  "https://www.aixenergy.io/pjm-2029-2030-capacity-auction-explainer/",
-  "https://www.aixenergy.io/pjm-data-center-queue-capacity-prices/",
-  "https://dailyenergyinsider.com/news/54608-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns-2/",
-  "https://www.rtoinsider.com/152431-consumer-advocates-ask-ferc-delay-pjm-capacity-auction/",
+  "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+  "https://pennwatch.org/pennsylvania-12-other-states-and-d-c-file-ferc-complaint-seeking-changes-to-pjm-governance/",
+  "https://pennwatch.org/pennsylvania-other-pjm-states-file-federal-complaint-seeking-changes-to-grid-operators-governance/",
+  "https://citizensutilityboard.org/blog/2026/12/22/cub-qa-pjms-capacity-market-proposal",
+  "https://xyzenrgy.com/insights-pjms-december-capacity-auction-runs-under-a-ferc-challenge-over-data-center-load",
+  "https://www.wlwt.com/article/consumer-advocates-data-center-power-costs-separated-pjm-auction/74629569",
   "https://www.premierenergymanagement.com/post/the-clock-runs-out-ferc-hasn-t-stopped-the-pjm-auction-bidding-opens-wednesday",
-  "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
+  "https://dailyenergyinsider.com/news/54608-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns-2/",
+  "https://tokenpost.com/news/business/80171",
+  "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-leads-lawsuit-to-reform-pjm-and-protect-67-million-",
+  "https://www.yahoo.com/news/politics/articles/states-file-ferc-complaint-over-180000459.html",
+  "https://investingnews.com/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year/"
  ]
 }

@@ -499,9 +499,10 @@
    "2026-10-26#5",
    "2026-11-13#4",
    "2026-11-22#5",
-   "2026-11-26#4"
+   "2026-11-26#4",
+   "2026-12-23#3"
   ],
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-12-23"
  },
  "ghg protocol scope 2 public consultation responses": {
   "name": "GHG Protocol Scope 2 public consultation responses",
@@ -1206,9 +1207,10 @@
   "name": "Global Forest Watch tree cover loss",
   "first_seen": "2026-11-13",
   "items": [
-   "2026-11-13#4"
+   "2026-11-13#4",
+   "2026-12-23#3"
   ],
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-12-23"
  },
  "pacific merchant shipping association rail dwell statistics": {
   "name": "Pacific Merchant Shipping Association rail dwell statistics",
@@ -2725,5 +2727,37 @@
    "2026-12-22#5"
   ],
   "last_seen": "2026-12-22"
+ },
+ "monitoring analytics state of the market reports for pjm": {
+  "name": "Monitoring Analytics State of the Market reports for PJM",
+  "first_seen": "2026-12-23",
+  "items": [
+   "2026-12-23#1"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "global fishing watch ais vessel tracks": {
+  "name": "Global Fishing Watch AIS vessel tracks",
+  "first_seen": "2026-12-23",
+  "items": [
+   "2026-12-23#4"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "bis entity list / consolidated screening list": {
+  "name": "BIS Entity List / Consolidated Screening List",
+  "first_seen": "2026-12-23",
+  "items": [
+   "2026-12-23#5"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "senate lobbying disclosure act database": {
+  "name": "Senate Lobbying Disclosure Act database",
+  "first_seen": "2026-12-23",
+  "items": [
+   "2026-12-23#5"
+  ],
+  "last_seen": "2026-12-23"
  }
 }

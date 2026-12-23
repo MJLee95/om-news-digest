@@ -10,89 +10,170 @@
     "2026-12-20#5"
    ],
    "note": "New thread, opened by coverage in the run-up to the 30 Dec 2026 deadline. It draws on three articles:\n- Reuters on Argentina positioning to replace up to 4 Mt of at-risk Brazilian soymeal;\n- a US ambassador's call, in a 16 Dec Euronews op-ed, for exemptions for negligible-risk countries;\n- EU feed and livestock groups warning that there were few Q1 2027 and no Q2 2027 soymeal offers."
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    "2026-12-05#5",
+    "2026-12-23#3"
+   ],
+   "note": "Two new articles. Sri Trang's Q3 2026 results add firm-level evidence of a supply response: EUDR-compliant rubber sales rose 2.75x quarter on quarter, and the CEO said delayed orders are returning now the rules are clearer (unverified). Mongabay's 23 Dec piece reports the law taking effect on 30 Dec 2026 as scheduled, with small firms in June 2027 (possibly withdrawn); new research notes add the Sep 2026 scope act and confirm no third delay through 23 Dec."
   }
  ],
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "brief": {
+    "title": "EUDR application and the EU soymeal supply squeeze",
+    "summary": "The EU Deforestation Regulation is due to apply to large and medium operators on 30 December 2026, after two one-year delays. EU feed makers warn of a soymeal shortfall and higher costs, Argentina is positioning to replace Brazilian supply, and the US is lobbying for an exemption for 'negligible-risk' countries. As of about 20 December no third delay or soy-specific exemption had been found, but the final days before the deadline could not be checked.",
+    "origin": "Regulation (EU) 2023/1115 was adopted on 31 May 2023 and entered into force on 29 June 2023. It covers cattle, cocoa, coffee, palm oil, rubber, soy and wood. Goods must be deforestation-free relative to a 31 Dec 2020 cut-off, with plot geolocation and due diligence. It originally applied from 30 Dec 2024. A first one-year delay was agreed in late 2024. A second delay plus simplification, Regulation (EU) 2025/2650 (published 23 Dec 2025), set 30 Dec 2026 for large and medium firms and 30 June 2027 for micro and small firms. It also required a simplification review. The 21 Aug 2025 US–EU Joint Statement called US production 'negligible risk' and committed the EU to address US producers' concerns. The Commission's 4 May 2026 simplification report, COM(2026) 191, left the law unchanged and instead used guidance, FAQs and fewer due-diligence filings for downstream firms. Roswall claimed about 75% lower compliance costs, but COCERAL, FEDIOL and FEFAC said it did not improve legal certainty. US Ambassador Puzder attacked the law in a June 2026 op-ed. FEFAC's September 2026 risk assessment estimated an EU soymeal gap of at least about 5 Mt (about 20% of needs) and up to €1.05bn in extra soy costs.",
+    "causes": "The EU aims to stop its consumption from driving forest clearing, with soy from Brazil's Cerrado and Amazon frontier a central target. Compliance requires geolocation, traceability and segregation of compliant supply. That favours origins that can easily prove where soy came from (Argentina, Paraguay, the US, Southern Brazil). It disadvantages mixed flows through Brazil's northern export routes. The EU imports about 95% of its feed soy, so even a partial gap raises feed costs and then meat and dairy prices. Drought and Black Sea disruption make the squeeze worse. Broader pushback against EU red tape and US trade pressure tied to the Aug 2025 joint statement fuel demands for exemptions.",
+    "actors": [
+     {
+      "name": "European Commission (Environment Commissioner Roswall)",
+      "role": "Implements the EUDR. Chose guidance-based simplification over reopening the law.",
+      "stake": "Credibility of the regulation and of the 30 Dec 2026 start date after two postponements."
+     },
+     {
+      "name": "FEFAC and EU livestock/farm groups (also COCERAL, FEDIOL)",
+      "role": "Warn of soymeal and palm kernel meal shortages. Ask for simplified soy rules, a suspension for palm kernel expeller and bilateral deals with suppliers.",
+      "stake": "Feed availability and cost: up to €1.05bn extra for soy, about €1.40bn including other meals. Also legal certainty."
+     },
+     {
+      "name": "US government (Ambassador Andrew Puzder)",
+      "role": "Lobbies, including through op-eds in June and on 16 Dec 2026, for exempting or simplifying the rules for negligible-risk countries.",
+      "stake": "US exports. The US supplies about a third of the EU's ~35 Mt of feed soy. Also wants the Aug 2025 trade commitments honoured."
+     },
+     {
+      "name": "Argentine crushers (CIARA-CEC)",
+      "role": "Position Argentine soymeal as a compliant substitute for Brazilian supply.",
+      "stake": "EU market share. Say they can 'easily fill' a gap of up to 4 Mt of Brazilian meal (per Reuters)."
+     },
+     {
+      "name": "Brazilian soy exporters",
+      "role": "Rated medium risk by FEFAC. Cerrado and northern-route supply is seen as hardest to certify.",
+      "stake": "Up to 4 Mt of soymeal, about 17% of exports, could be shut out of the EU (per Reuters/FEFAC)."
+     },
+     {
+      "name": "NGOs (e.g. Mighty Earth)",
+      "role": "Defend the law and document US and corporate lobbying (Oct 2026 'Knives Out' report).",
+      "stake": "Keeping the regulation strong and preventing exemptions."
+     }
+    ],
+    "status": "The 30 Dec 2026 date remains law under Regulation 2025/2650. No third delay or soy-specific exemption was found as of about 20 Dec, though late-December news was not checked. The May 2026 guidance package is the Commission's response, and industry and the US call it insufficient. When EU feed and livestock groups wrote their letter, there were few soymeal offers for Q1 2027 and none for Q2 2027. Belgium's farm minister has written to the Commission about soy supply security. Still unresolved:\n- any last-minute EU action;\n- an EU reply to Puzder;\n- Brazil's official position;\n- the size of premiums for Argentine meal;\n- the discrepancy between FEFAC's ~5 Mt EU gap and the 4 Mt Brazilian exclusion figure.",
+    "watch": [
+     "30 Dec 2026: EUDR applies to large and medium operators. Watch for any last-minute delay, exemption or enforcement leniency.",
+     "Q1–Q2 2027 soymeal offers and prices, including the Argentine versus Brazilian origin premium and EU feed cost pass-through.",
+     "EU response to US demands for a negligible-risk exemption, and any Commission delegated act or guidance updates (e.g. removing leather).",
+     "30 June 2027: application to micro and small enterprises."
+    ],
+    "research": [
+     {
+      "question": "How did a traceability-based import regulation reshape sourcing by origin? Measure the substitution of EU soymeal imports from Brazil (especially northern ports) to Argentina, Paraguay and the US, and the resulting price premiums for compliant origins.",
+      "shock": "EUDR application on 30 Dec 2026. Earlier announcement and postponement dates (late 2024, late 2025) allow anticipation analysis.",
+      "data": "Eurostat Comext monthly imports by origin (HS 2304/1201), Brazilian and Argentine export statistics, port-level shipping and AIS data, FEFAC risk assessments, origin-specific soymeal price quotes."
+     },
+     {
+      "question": "Do repeated regulatory postponements change firms' investment in supply chain traceability and segregation? How do firms hedge with inventory and forward contracts under policy uncertainty?",
+      "shock": "Two one-year delays and the May 2026 simplification report, ahead of the 30 Dec 2026 start.",
+      "data": "Forward offer availability for Q1/Q2 2027, EU feed compounders' inventory reports, firms' disclosures and statements (e.g. the Nov 2024 open letter from Nestlé and 50+ firms), trade-press coverage."
+     },
+     {
+      "question": "Analytical model: how do country risk tiers and due-diligence cost differences affect the trade-off between segregating and mixing supply in commodity chains, and which mix of origins does a buyer choose?",
+      "shock": "Country benchmarking: US, EU and China rated low risk; Brazil and Argentina rated standard. Also the proposed negligible-risk exemption.",
+      "data": "FEFAC origin risk ratings, Commission country benchmarking, compliance cost estimates (the Commission's ~75% reduction claim, FEFAC's €1.05–1.40bn)."
+     }
+    ]
+   }
+  }
+ ],
  "brief": {
-  "title": "EUDR application and the EU soymeal supply squeeze",
-  "summary": "The EU Deforestation Regulation is due to apply to large and medium operators on 30 December 2026, after two one-year delays. EU feed makers warn of a soymeal shortfall and higher costs, Argentina is positioning to replace Brazilian supply, and the US is lobbying for an exemption for 'negligible-risk' countries. As of about 20 December no third delay or soy-specific exemption had been found, but the final days before the deadline could not be checked.",
-  "origin": "Regulation (EU) 2023/1115 was adopted on 31 May 2023 and entered into force on 29 June 2023. It covers cattle, cocoa, coffee, palm oil, rubber, soy and wood. Goods must be deforestation-free relative to a 31 Dec 2020 cut-off, with plot geolocation and due diligence. It originally applied from 30 Dec 2024. A first one-year delay was agreed in late 2024. A second delay plus simplification, Regulation (EU) 2025/2650 (published 23 Dec 2025), set 30 Dec 2026 for large and medium firms and 30 June 2027 for micro and small firms. It also required a simplification review. The 21 Aug 2025 US–EU Joint Statement called US production 'negligible risk' and committed the EU to address US producers' concerns. The Commission's 4 May 2026 simplification report, COM(2026) 191, left the law unchanged and instead used guidance, FAQs and fewer due-diligence filings for downstream firms. Roswall claimed about 75% lower compliance costs, but COCERAL, FEDIOL and FEFAC said it did not improve legal certainty. US Ambassador Puzder attacked the law in a June 2026 op-ed. FEFAC's September 2026 risk assessment estimated an EU soymeal gap of at least about 5 Mt (about 20% of needs) and up to €1.05bn in extra soy costs.",
-  "causes": "The EU aims to stop its consumption from driving forest clearing, with soy from Brazil's Cerrado and Amazon frontier a central target. Compliance requires geolocation, traceability and segregation of compliant supply. That favours origins that can easily prove where soy came from (Argentina, Paraguay, the US, Southern Brazil). It disadvantages mixed flows through Brazil's northern export routes. The EU imports about 95% of its feed soy, so even a partial gap raises feed costs and then meat and dairy prices. Drought and Black Sea disruption make the squeeze worse. Broader pushback against EU red tape and US trade pressure tied to the Aug 2025 joint statement fuel demands for exemptions.",
+  "title": "EUDR application: soymeal squeeze and supplier compliance responses",
+  "summary": "The EU Deforestation Regulation (EUDR) applies to large and medium operators from 30 December 2026, after two one-year delays. EU feed makers warn of a soymeal shortfall, Argentina is positioning to replace Brazilian meal, the US wants an exemption for 'negligible-risk' countries, and some suppliers such as Sri Trang are scaling up sales of certified-compliant volumes. As of 23 Dec no third delay was found, but late-December news could not be fully checked.",
+  "origin": "Regulation (EU) 2023/1115 was adopted on 31 May 2023 and entered into force on 29 June 2023. It covers cattle, cocoa, coffee, palm oil, rubber, soy and wood, plus products made from them. Goods must be deforestation-free relative to a 31 Dec 2020 cut-off, with plot geolocation and due diligence. It originally applied from 30 Dec 2024.\n\nFirst delay: Regulation (EU) 2024/3234 (19 Dec 2024) moved the dates to 30 Dec 2025 and 30 June 2026.\n\nSecond delay: in Sep 2025 the Commission said its IT system was not ready. Proposal COM(2025) 652 followed on 21 Oct 2025. Parliament voted 402–250, and a provisional deal was reached on 4 Dec 2025. Regulation (EU) 2025/2650 was published on 23 Dec 2025. It set 30 Dec 2026 for large and medium firms (and for micro and small firms already under the EU Timber Regulation) and 30 June 2027 for other micro and small firms. It also created upstream and downstream operator categories, dropped printed products and required a simplification review.\n\nTrade and review steps: the 21 Aug 2025 US–EU Joint Statement called US production 'negligible risk'. The Commission's 4 May 2026 review, COM(2026) 191, ruled out further delay and relied on guidance and fewer filings for downstream firms. Roswall claimed about 75% lower compliance costs, but COCERAL, FEDIOL and FEFAC said legal certainty did not improve.\n\nImplementing measures: a 14 Jul 2026 Implementing Act amended the Information System rules. Delegated Regulation (EU) 2026/2102 (17 Sep 2026) took leather, vulcanised rubber articles and motor-vehicle seats out of scope. It brought soluble coffee and palm-oil derivatives in, applying from 30 Dec 2027.\n\nSoy-specific warnings: FEFAC's Sep 2026 risk assessment estimated an EU soymeal gap of at least about 5 Mt (about 20% of needs) and up to €1.05bn in extra soy costs. US Ambassador Puzder attacked the law in a June 2026 op-ed.",
+  "causes": "The EU aims to stop its consumption from driving forest clearing. Soy from Brazil's Cerrado and Amazon frontier is a central target.\n\nCompliance requires geolocation, traceability and segregation of compliant supply. That favours origins and firms that can prove where goods came from: Argentina, Paraguay, the US, Southern Brazil, and integrated processors such as Sri Trang. It disadvantages mixed bulk flows such as Brazil's northern soy export routes.\n\nThe EU imports about 95% of its feed soy, so even a partial gap raises feed costs. Buyer uncertainty from repeated delays held back compliant orders until the rules became clear.\n\nThe delays themselves came from pressure by producer countries, industry and trading partners, plus IT readiness problems. US trade pressure tied to the Aug 2025 joint statement fuels demands for exemptions.",
   "actors": [
    {
-    "name": "European Commission (Environment Commissioner Roswall)",
-    "role": "Implements the EUDR. Chose guidance-based simplification over reopening the law.",
-    "stake": "Credibility of the regulation and of the 30 Dec 2026 start date after two postponements."
+    "name": "European Commission (DG ENV, Commissioner Roswall)",
+    "role": "Implements the EUDR. Chose guidance, a scope delegated act and IT fixes over reopening the law. Says the Information System is live.",
+    "stake": "Credibility of the 30 Dec 2026 start after two postponements."
    },
    {
-    "name": "FEFAC and EU livestock/farm groups (also COCERAL, FEDIOL)",
-    "role": "Warn of soymeal and palm kernel meal shortages. Ask for simplified soy rules, a suspension for palm kernel expeller and bilateral deals with suppliers.",
-    "stake": "Feed availability and cost: up to €1.05bn extra for soy, about €1.40bn including other meals. Also legal certainty."
+    "name": "FEFAC and EU livestock/feed groups (also COCERAL, FEDIOL)",
+    "role": "Five organisations warned of soymeal shortages. When they wrote, there were few Q1 2027 offers and no Q2 2027 offers. They seek simplified soy rules and legal certainty.",
+    "stake": "Feed availability and cost: up to €1.05bn extra for soy."
    },
    {
     "name": "US government (Ambassador Andrew Puzder)",
-    "role": "Lobbies, including through op-eds in June and on 16 Dec 2026, for exempting or simplifying the rules for negligible-risk countries.",
-    "stake": "US exports. The US supplies about a third of the EU's ~35 Mt of feed soy. Also wants the Aug 2025 trade commitments honoured."
+    "role": "Lobbies for exempting or simplifying the rules for negligible-risk-country suppliers. The December commentary is unverified.",
+    "stake": "US agricultural exports to the EU and honouring of the Aug 2025 trade commitments."
    },
    {
     "name": "Argentine crushers (CIARA-CEC)",
-    "role": "Position Argentine soymeal as a compliant substitute for Brazilian supply.",
-    "stake": "EU market share. Say they can 'easily fill' a gap of up to 4 Mt of Brazilian meal (per Reuters)."
+    "role": "Position Argentine soymeal as a compliant substitute.",
+    "stake": "EU market share. Say they can 'easily fill' a gap of up to 4 Mt of Brazilian meal (Reuters/FEFAC; premiums unverified)."
    },
    {
     "name": "Brazilian soy exporters",
-    "role": "Rated medium risk by FEFAC. Cerrado and northern-route supply is seen as hardest to certify.",
-    "stake": "Up to 4 Mt of soymeal, about 17% of exports, could be shut out of the EU (per Reuters/FEFAC)."
+    "role": "Supply from a standard-risk origin. Northern-route soy is seen as hardest to certify.",
+    "stake": "Up to 4 Mt of soymeal (about 17% of exports) could be shut out of the EU."
+   },
+   {
+    "name": "Sri Trang Agro-Industry (rubber supplier)",
+    "role": "Sells segregated EUDR-compliant natural rubber. Volumes rose 2.75x quarter on quarter in Q3 2026 (unverified).",
+    "stake": "Premium compliant market share and a profit recovery as delayed buyer orders return."
    },
    {
     "name": "NGOs (e.g. Mighty Earth)",
-    "role": "Defend the law and document US and corporate lobbying (Oct 2026 'Knives Out' report).",
-    "stake": "Keeping the regulation strong and preventing exemptions."
+    "role": "Opposed the delays and weakening changes, and document lobbying.",
+    "stake": "A strong regulation without exemptions."
    }
   ],
-  "status": "The 30 Dec 2026 date remains law under Regulation 2025/2650. No third delay or soy-specific exemption was found as of about 20 Dec, though late-December news was not checked. The May 2026 guidance package is the Commission's response, and industry and the US call it insufficient. When EU feed and livestock groups wrote their letter, there were few soymeal offers for Q1 2027 and none for Q2 2027. Belgium's farm minister has written to the Commission about soy supply security. Still unresolved:\n- any last-minute EU action;\n- an EU reply to Puzder;\n- Brazil's official position;\n- the size of premiums for Argentine meal;\n- the discrepancy between FEFAC's ~5 Mt EU gap and the 4 Mt Brazilian exclusion figure.",
+  "status": "Regulation 2025/2650 fixes 30 Dec 2026 for large and medium operators. Mongabay (23 Dec) reports it taking effect then, with small firms in June 2027. Caveat: that article's URL suggests it was withdrawn, though its date matches the Commission's page. No third delay or soy-specific exemption has been found, but late-December news was not fully checked.\n\nThe Sep 2026 delegated act has already narrowed derived-product scope: leather and vulcanised rubber articles are out. Evidence of firm responses is emerging, for example Sri Trang's compliant rubber reaching 15.7% of its natural rubber volume in Q3 2026.\n\nStill open:\n- any last-minute EU action or enforcement leniency;\n- an EU response to US exemption demands;\n- Brazil's official position;\n- the size of Argentine meal premiums;\n- the gap between FEFAC's ~5 Mt EU-wide shortfall and the 4 Mt Brazilian exclusion figure;\n- Q1–Q2 2027 soymeal availability.",
   "watch": [
-   "30 Dec 2026: EUDR applies to large and medium operators. Watch for any last-minute delay, exemption or enforcement leniency.",
-   "Q1–Q2 2027 soymeal offers and prices, including the Argentine versus Brazilian origin premium and EU feed cost pass-through.",
-   "EU response to US demands for a negligible-risk exemption, and any Commission delegated act or guidance updates (e.g. removing leather).",
-   "30 June 2027: application to micro and small enterprises."
+   "30 Dec 2026: EUDR applies to large and medium operators. Watch for last-minute leniency, early enforcement actions and Information System filing volumes.",
+   "Q1–Q2 2027 soymeal offers and prices: Argentine versus Brazilian origin premium and feed cost pass-through. Also Sri Trang's Q4 2026 compliant-volume share.",
+   "EU response to the US negligible-risk exemption push, and further delegated or implementing acts.",
+   "30 June 2027: micro and small enterprises. 30 Dec 2027: newly added products (soluble coffee, palm-oil derivatives)."
   ],
   "research": [
    {
-    "question": "How did a traceability-based import regulation reshape sourcing by origin? Measure the substitution of EU soymeal imports from Brazil (especially northern ports) to Argentina, Paraguay and the US, and the resulting price premiums for compliant origins.",
-    "shock": "EUDR application on 30 Dec 2026. Earlier announcement and postponement dates (late 2024, late 2025) allow anticipation analysis.",
-    "data": "Eurostat Comext monthly imports by origin (HS 2304/1201), Brazilian and Argentine export statistics, port-level shipping and AIS data, FEFAC risk assessments, origin-specific soymeal price quotes."
+    "question": "How did a traceability-based import regulation reshape sourcing by origin? Measure the substitution of EU soymeal imports from Brazil (especially northern ports) toward Argentina, Paraguay and the US, and the resulting price premiums for compliant origins.",
+    "shock": "EUDR application on 30 Dec 2026. Earlier delay decisions (Dec 2024, Dec 2025) and the May 2026 no-delay review allow anticipation analysis.",
+    "data": "Eurostat Comext monthly imports by origin (HS 2304/1201), Brazilian and Argentine export statistics, AIS and port data, FEFAC risk assessments, origin-specific price quotes."
    },
    {
-    "question": "Do repeated regulatory postponements change firms' investment in supply chain traceability and segregation? How do firms hedge with inventory and forward contracts under policy uncertainty?",
-    "shock": "Two one-year delays and the May 2026 simplification report, ahead of the 30 Dec 2026 start.",
-    "data": "Forward offer availability for Q1/Q2 2027, EU feed compounders' inventory reports, firms' disclosures and statements (e.g. the Nov 2024 open letter from Nestlé and 50+ firms), trade-press coverage."
+    "question": "Under policy uncertainty from repeated postponements, when do suppliers invest in segregated, compliant capacity, and how does buyer order timing respond once the rules become clear?",
+    "shock": "Two one-year delays, the 4 May 2026 review ruling out further delay, and the 17 Sep 2026 scope act.",
+    "data": "Quarterly compliant-volume disclosures (e.g. Sri Trang: 17,214 t in Q2 vs 47,348 t in Q3 2026), earnings calls of rubber, cocoa and palm firms, forward offer availability for Q1/Q2 2027."
    },
    {
-    "question": "Analytical model: how do country risk tiers and due-diligence cost differences affect the trade-off between segregating and mixing supply in commodity chains, and which mix of origins does a buyer choose?",
-    "shock": "Country benchmarking: US, EU and China rated low risk; Brazil and Argentina rated standard. Also the proposed negligible-risk exemption.",
-    "data": "FEFAC origin risk ratings, Commission country benchmarking, compliance cost estimates (the Commission's ~75% reduction claim, FEFAC's €1.05–1.40bn)."
+    "question": "Analytical model: how do country risk tiers, due-diligence costs and scope exclusions shape the choice between segregating and mixing supply, and how many origins a buyer uses?",
+    "shock": "Country benchmarking (US and EU low risk; Brazil standard), the proposed negligible-risk exemption, and the delegated act removing derived products such as vulcanised rubber articles and leather.",
+    "data": "Commission benchmarking list, FEFAC origin risk ratings, compliance cost estimates (Commission ~75% reduction claim; FEFAC €1.05bn)."
    }
   ]
  },
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "items": [
   "2026-11-30#2",
+  "2026-12-05#5",
   "2026-12-13#5",
-  "2026-12-20#5"
+  "2026-12-20#5",
+  "2026-12-23#3"
  ],
  "sources": [
+  "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en",
+  "https://polygon-one.com/en/eudr-current-status",
   "https://en.wikipedia.org/wiki/EU_Regulation_on_Deforestation-free_products",
-  "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
-  "https://fondia.com/en/en/insights/articles/simplification-report-on-the-eu-deforestation-regulation-eudr-along-with-updated-guidance-and-proposed-amendments",
+  "https://news.mongabay.com/short-article/2026/01/eudr-antideforestation-law-officially-delayed-for-second-year-in-a-row/",
+  "https://eudrguide.com/delay/",
+  "https://sustainablefutures.linklaters.com/post/102ly55/eu-changes-to-deforestation-regulation-reach-the-finish-line",
+  "https://www.consilium.europa.eu/en/press/press-releases/2025/12/18/deforestation-council-signs-off-targeted-revision-to-simplify-and-postpone-the-regulation/",
+  "https://www.coolset.com/academy/eudr-delay-2025-explained",
+  "https://wikifarmer.com/library/en/article/eudr-deforestation-regulation-december-2026",
   "https://www.mayerbrown.com/en/insights/publications/2026/02/eu-regulation-on-deforestation-free-products-eudr-what-lies-ahead-in-2026",
-  "https://environment.ec.europa.eu/document/download/a3c5c3a0-232e-43c4-b0b8-1eecb1df45c7_en",
-  "https://www.coolset.com/academy/eudr-simplification-2026",
-  "https://agenceurope.eu/en/bulletin/article/13894/39/the-eus-deforestation-regulation-textbook-over-regulation-that-draghi-warned-against-by-andrew-puzder",
-  "https://fefac.eu/newsroom/news/eudr-implementation-fefac-feed-supply-chain-disruption-risk-assessment-economic-impact-for-soybean-meal/",
-  "https://www.feedandadditive.com/fefac-warns-of-eudr-risks-for-eu-soybean-meal-supply/",
-  "https://www.spglobal.com/energy/en/news-research/podcasts/commodities-focus/103026-soybean-meal-markets-eye-shifting-trade-flows-and-sourcing-challenges-as-eudr-nears-rollout",
-  "https://mightyearth.org/wp-content/uploads/2026/10/Knives-out-EUDR-Mighty-Earth.pdf",
-  "https://ukragroconsult.com/en/news/european-farmers-warn-of-feed-shortages-due-to-new-eudr-requirements/"
+  "https://www.lexology.com/library/detail.aspx?g=f6244164-389b-49c3-8548-6362f64b2f8e",
+  "https://www.twobirds.com/en/insights/2026/eudr-simplification-%E2%80%93-finding-a-path-for-deforestation-through-the-eu's-regulatory-forest"
  ]
 }
