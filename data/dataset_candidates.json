@@ -2572,9 +2572,10 @@
   "name": "CBP Withhold Release Orders and Findings list",
   "first_seen": "2026-12-17",
   "items": [
-   "2026-12-17#5"
+   "2026-12-17#5",
+   "2026-12-24#5"
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-24"
  },
  "esma report on corporate climate transition reporting (esma32-846262651-6530)": {
   "name": "ESMA report on corporate climate transition reporting (ESMA32-846262651-6530)",
@@ -2759,5 +2760,21 @@
    "2026-12-23#5"
   ],
   "last_seen": "2026-12-23"
+ },
+ "carb at-berth regulation compliance and vessel visit reporting data": {
+  "name": "CARB At-Berth Regulation compliance and vessel visit reporting data",
+  "first_seen": "2026-12-24",
+  "items": [
+   "2026-12-24#4"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "dol ilab list of goods produced by child labor or forced labor": {
+  "name": "DOL ILAB List of Goods Produced by Child Labor or Forced Labor",
+  "first_seen": "2026-12-24",
+  "items": [
+   "2026-12-24#5"
+  ],
+  "last_seen": "2026-12-24"
  }
 }

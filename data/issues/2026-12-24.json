@@ -1,0 +1,385 @@
+{
+ "intro": "Today's issue covers a six-month extension of the US–China tariff truce to July 2027 and a FERC order that makes Microsoft pay directly for grid upgrades serving its Wisconsin data center. It also covers new US limits on exporting battery-recycling material, the federal rollback of California's at-berth ship emissions rules, and a forced-labor listing for Taiwanese bicycles, electronics and textiles. Two items (battery exports and vessel rules) rest on partly unverified reporting, and they are flagged as such.",
+ "items": [
+  {
+   "candidate_id": 0,
+   "headline": "US and China extend the Busan trade truce six months, to July 10, 2027",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "summary": "Treasury Secretary Scott Bessent announced on X a six-month extension of the US–China 'Busan Agreement' to July 10, 2027. He described it as a joint statement with USTR Jamieson Greer. The previous arrangement was due to expire Jan. 10, and the extension comes a month after a two-month pause, while talks on a longer-term deal continue.",
+   "background": "Under the October 2025 truce, the US cut its fentanyl-linked tariffs on Chinese goods from 20% to 10%. It also suspended actions from its Section 301 maritime/logistics probe, such as port fees on China-linked ships. In return, China delayed its rare-earth export controls by one year. According to a US executive order, China also agreed to suspend retaliatory tariffs and other countermeasures until Dec. 31, 2026. NBC called the extension a 'surprise' because China had threatened to retaliate over sweeping new US export rules.",
+   "problem": "Importers keep planning against short, rolling expiry dates: Jan. 10, then a two-month pause, now July 2027. Each deadline raises the question of whether to frontload inventory, hold buffer stock of rare-earth-dependent inputs, or shift sourcing away from China. Supply Chain Dive notes it is unclear what China agreed to in this extension, and no Chinese statement was found. That means the relief is asymmetric and uncertain.",
+   "where_why": "The friction sits in inbound procurement and inventory decisions at US importers and in rare-earth input sourcing. Its root is policy uncertainty with a known expiry date: firms cannot tell whether a truce will be renewed or will lapse into higher tariffs, port fees and export controls. That encourages hedging (pre-buying, dual sourcing) that may prove unnecessary.",
+   "stakeholders": [
+    {
+     "name": "US importers and retailers",
+     "stake": "Avoid tariff snapbacks without paying to hold excess inventory or to switch suppliers prematurely"
+    },
+    {
+     "name": "Manufacturers dependent on Chinese rare earths",
+     "stake": "Continued access while China's export-control delay lasts"
+    },
+    {
+     "name": "US Treasury/USTR",
+     "stake": "Use the extra time to 'restore critical industries' while keeping negotiating leverage"
+    },
+    {
+     "name": "Chinese government",
+     "stake": "Leverage from export controls and retaliation threats over new US export rules"
+    },
+    {
+     "name": "Ocean carriers with China-linked ships",
+     "stake": "Continued suspension of Section 301 port fees"
+    }
+   ],
+   "hints": [
+    "The sequence of expiry dates (Nov 2025, Jan 10, July 10, 2027) is a series of anticipated deadlines. Look for import surges just before each one, and for whether those surges shrink as renewals become expected.",
+    "Consider real-options or stochastic inventory models in which the hazard of a tariff increase changes discretely at known dates.",
+    "Compare product lines exposed to rare-earth controls with lines exposed only to tariffs. The two policy levers in the truce may produce different hedging behavior."
+   ],
+   "data_leads": "Census USA Trade Online and USITC DataWeb monthly imports by HTS line, compared before and after each truce deadline; Panjiva bill-of-lading data for firm-level timing; SEC 10-K risk-factor text on tariffs.",
+   "keywords": [
+    "regulatory uncertainty",
+    "pre-buy behavior",
+    "export controls",
+    "inventory management",
+    "supplier diversification"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "census_trade",
+    "usitc_dataweb"
+   ],
+   "related": [
+    {
+     "title": "Policy Uncertainty and Customer Concentration",
+     "journal": "Production and Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1111/poms.13335",
+     "cites": 135,
+     "why": "Links economic policy uncertainty to firms' customer-base concentration using supplier–customer data, a direct template for measuring how truce uncertainty reshapes supply relationships."
+    },
+    {
+     "title": "A Robust Optimization Approach to Inventory Theory",
+     "journal": "Operations Research",
+     "year": 2006,
+     "url": "https://doi.org/10.1287/opre.1050.0238",
+     "cites": 861,
+     "why": "Robust-optimization inventory control without a known demand distribution, a natural modeling base when tariff regimes make demand and cost distributions hard to specify."
+    }
+   ],
+   "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "follows": [],
+   "source": "Supply Chain Dive",
+   "date": "Dec 23"
+  },
+  {
+   "candidate_id": 101,
+   "headline": "FERC approves ATC plan to bill Microsoft directly for transmission serving its Mount Pleasant, Wis., data center",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades/",
+   "summary": "On Dec. 18, 2026, FERC approved American Transmission Company's plan to charge Microsoft for transmission built for its Mount Pleasant data center campus, rather than spreading the cost across all ratepayers. FERC 'roundly rejected' Microsoft's remaining objections. ATC expects to spend $138 million on data-center-related infrastructure in 2027 alone, within a project of 'hundreds of millions' in new lines and substations.",
+   "background": "ATC filed the plan in July 2026 and revised it before approval after pushback from Microsoft and consumer advocates. The plan has two main parts. A 'minimum transmission charge' based on expected electricity use means Microsoft pays even if it uses less than forecast. A termination fee discourages leaving the agreement early. Billing flows through We Energies, whose parent, WEC Energy Group, is ATC's largest shareholder. Wisconsin's PSC approved We Energies' own large-data-center tariff in spring 2026 and left interstate transmission costs to FERC. Microsoft will be the only customer under this model.",
+   "problem": "How should the cost of grid capacity built for one very large, uncertain load be allocated, and who bears the risk if the load doesn't materialize? Microsoft accepted the goal of protecting other ratepayers but argued the formula is riddled with errors. Its consultant estimated it could overbill Microsoft and underbill other data center operators by hundreds of millions of dollars. Consumer advocates still question whether households are fully shielded.",
+   "where_why": "The problem arises where transmission investment meets retail tariffs for large loads. Its root is forecast risk and information asymmetry: the utility builds long-lived assets based on the customer's projected demand, but the customer knows more about its true ramp. Overlapping jurisdiction (state PSC for retail, FERC for interstate transmission) and the shared ownership between ATC and We Energies complicate the incentives. Because the tariff is customer-specific, it is unclear whether costs are allocated consistently across data center operators.",
+   "stakeholders": [
+    {
+     "name": "Microsoft",
+     "stake": "Pay only its fair share of transmission costs and avoid overbilling relative to rival operators"
+    },
+    {
+     "name": "American Transmission Company / WEC Energy Group",
+     "stake": "Recover hundreds of millions in capex without stranded-asset risk"
+    },
+    {
+     "name": "Wisconsin households and consumer advocates",
+     "stake": "Avoid subsidizing data center grid expansion"
+    },
+    {
+     "name": "Other data center developers",
+     "stake": "Precedent for their own charges, possibly lower under the disputed formula"
+    },
+    {
+     "name": "FERC and Wisconsin PSC",
+     "stake": "Coherent cost allocation across federal and state jurisdiction"
+    }
+   ],
+   "hints": [
+    "A minimum charge plus a termination fee is essentially a take-or-pay contract. Contract theory on risk-sharing under asymmetric demand forecasts applies directly.",
+    "Compare this single-customer transmission tariff with large-load tariffs elsewhere (e.g., state PUC data center rate classes) to see where risk ends up and whether siting responds.",
+    "Puzzle: Microsoft agreed with the principle but fought the formula. Notice what that implies about how the formula's parameters shift costs across operators."
+   ],
+   "data_leads": "FERC eLibrary docket for ATC's July 2026 filing and the Dec. 18 order (including Microsoft's testimony); Wisconsin PSC docket for We Energies' large-data-center tariff; EIA-861 for utility sales and customer counts.",
+   "keywords": [
+    "large-load tariffs",
+    "cost pass-through",
+    "data center electricity demand",
+    "load forecasting",
+    "federal-state jurisdiction"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ferc_elibrary",
+    "state_puc"
+   ],
+   "related": [
+    {
+     "title": "Transmission Capacity Allocation in Zonal Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/opre.2020.2082",
+     "cites": 31,
+     "why": "An OR treatment of how transmission capacity is allocated and priced across market zones, useful for thinking about who should pay for network capacity added for a single large load."
+    }
+   ],
+   "url": "https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades/",
+   "follows": [],
+   "source": "Civic Media",
+   "date": "Dec 24"
+  },
+  {
+   "candidate_id": 130,
+   "headline": "Unverified report: US export curbs on battery-recycling material extended to used lithium-ion batteries",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "",
+   "summary": "An MLQ.ai report says Commerce has added used lithium-ion battery exports to its critical-minerals export curbs, but the original article and the claim could not be confirmed. What is confirmed: in August 2026, BIS issued a temporary rule requiring a license to export black mass (material from lithium-ion battery recycling) and tungsten waste and scrap. One law firm (Beveridge & Diamond) says the rule took effect Aug. 27, 2026.",
+   "background": "The administration gave Commerce Defense Production Act authority to restrict exports of black mass, used rare-earth magnets, swarf, and 'other waste and scrap containing critical minerals.' That authority could reach whole used batteries, but no evidence was found that it has been used that way. Sources disagree on the black mass rule's issue date (Aug. 5 vs. Aug. 6). Readers should check the Federal Register or the BIS website before relying on the used-battery claim.",
+   "problem": "Restricting exports of recycling intermediates keeps critical minerals onshore. But it also cuts off foreign buyers that recyclers have relied on, which may leave material stranded if domestic refining capacity is short. Extending controls to whole used batteries would push the constraint further upstream, to collectors and dismantlers. Law-firm commentary describes the black mass rule as posing 'major challenges' for battery recycling.",
+   "where_why": "The friction is in the reverse supply chain, between collection/pre-processing (making black mass) and hydrometallurgical refining. A national security goal (mineral retention) conflicts with market economics (selling to the highest-value, often foreign, refiner). The rules are temporary and their scope is ambiguous, which adds uncertainty to recyclers' capacity investment decisions.",
+   "stakeholders": [
+    {
+     "name": "US battery recyclers and pre-processors",
+     "stake": "Lost export outlets and possible stockpiling of black mass or used batteries"
+    },
+    {
+     "name": "Domestic refiners",
+     "stake": "Cheaper, captive feedstock that improves utilization"
+    },
+    {
+     "name": "Commerce/BIS",
+     "stake": "Keep critical minerals in US supply chains"
+    },
+    {
+     "name": "Foreign refiners (e.g., in Asia)",
+     "stake": "Lose access to US scrap feedstock"
+    }
+   ],
+   "hints": [
+    "The August 2026 black mass rule is a datable policy shock. Look at HS-level exports of battery scrap and waste before and after it, and watch for leakage into adjacent codes.",
+    "Closed-loop supply chain models with a capacity-constrained domestic recovery stage can show when an export ban raises or lowers total recovery.",
+    "Puzzle: if whole used batteries were not covered, did exporters shift from shipping black mass to shipping unprocessed batteries?"
+   ],
+   "data_leads": "Federal Register and BIS rule text for scope and dates; Census USA Trade Online / UN Comtrade exports of lithium-ion battery waste and scrap by HS code; USGS Mineral Commodity Summaries for lithium, cobalt and nickel recycling.",
+   "keywords": [
+    "export controls",
+    "battery recycling",
+    "secondary materials",
+    "reverse logistics",
+    "closed-loop supply chain"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "federal_register",
+    "census_trade"
+   ],
+   "related": [],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzM5V1dnWkllU1ZfZ0ZwVHhOeUhNNWY4eHVvcWVsdVBmam9SQnR3anBHLVNqbFI4eVlEYlNwTUttTjNtdUpjREExVnZMU1FZS3BGRER6Rk1VUm14dUc2WmU0RnRQbDhQNjBBcGdjZEdzWHdDbnkzeVVwcUVScURRS0lMRUVwdVc1SzdLZDdwRTlwUVpoMmRiOHFEWXoyaGkzdzBQclVJMkVrUXNpb2VMR18wTWhIQlhTX1JHNGpGdHFhUUJhWGc?oc=5",
+   "follows": [],
+   "source": "MLQ.ai",
+   "date": "Dec 23"
+  },
+  {
+   "candidate_id": 160,
+   "headline": "Trump signs Congressional Review Act resolutions voiding waivers for California's at-berth and harbor craft emissions rules",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://shipandbunker.com/news/am/484229-president-trump-signs-resolutions-to-roll-back-californias-shore-power-rules-for-ships-at-berth",
+   "summary": "According to search previews (the full articles could not be opened), Trump signed two Congressional Review Act resolutions on Dec. 23, 2026, after Senate passage earlier in the month. The resolutions overturn the federal waivers that let CARB enforce its At-Berth rule (requiring docked ships to plug into shore power) and its Commercial Harbor Craft rule. Supporters, including Rep. Vince Fong, estimate about $4.8 billion in avoided compliance costs; this is not an independent figure.",
+   "background": "California has used EPA waivers to set stricter mobile-source rules than federal standards, including rules for ships at port and harbor vessels. State regulators say these rules cut diesel pollution near ports. Earlier uses of the Review Act against California's waivers have been challenged in court. Whether California will sue over these two was not confirmed, and the resolution numbers and vote counts were not verified.",
+   "problem": "Federal enforceability of the rules is gone, but ports, terminals and carriers have already invested in shore power infrastructure and plug-in-capable vessels. The open question is whether at-berth controls persist voluntarily, through port tariffs or lease terms, or through state funding. If they don't, sunk investments may sit idle. Environmental groups are urging states to keep investing in clean port technology.",
+   "where_why": "The issue sits at the vessel–terminal interface during port calls. The underlying friction is that local health benefits from cutting diesel emissions are an externality the carriers paying for compliance don't capture. A federal–state jurisdictional conflict, plus likely litigation, leaves the rules' long-term status uncertain.",
+   "stakeholders": [
+    {
+     "name": "Ocean carriers and harbor craft operators",
+     "stake": "Avoid shore power and retrofit costs (claimed $4.8B)"
+    },
+    {
+     "name": "California ports and terminals",
+     "stake": "Recover shore power investments and manage local air quality"
+    },
+    {
+     "name": "CARB / State of California",
+     "stake": "Preserve authority over mobile-source emissions"
+    },
+    {
+     "name": "Port-adjacent communities and environmental groups",
+     "stake": "Continued reductions in diesel exposure"
+    }
+   ],
+   "hints": [
+    "Use vessel tracks to see whether plug-in-capable ships keep calling at shore-power berths, or whether dwell times and berth choices change, after the rollback.",
+    "This is a case of voluntary compliance after deregulation. Consider how sunk investment, customer (shipper) pressure and port leverage sustain or erode the practice.",
+    "Compare California ports with ports that never had mandates to separate regulatory effects from infrastructure lock-in."
+   ],
+   "data_leads": "NOAA MarineCadastre AIS tracks for port calls and dwell times at LA/Long Beach/Oakland; CARB At-Berth reporting and compliance records; Federal Register and congress.gov for the resolution text.",
+   "keywords": [
+    "maritime policy",
+    "federal-state jurisdiction",
+    "state environmental policy",
+    "air pollution externalities",
+    "dwell time"
+   ],
+   "dataset_candidates": [
+    "CARB At-Berth Regulation compliance and vessel visit reporting data"
+   ],
+   "datasets": [
+    "noaa_ais",
+    "federal_register"
+   ],
+   "related": [
+    {
+     "title": "Mitigating the financial risk behind emission cap compliance: A case in maritime transportation",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13837",
+     "cites": 22,
+     "why": "Studies how ocean carriers manage the financial risk of emission-cap compliance investments under IMO 2020, closely related to carriers' shore power and retrofit decisions under shifting rules."
+    },
+    {
+     "title": "Exploring retailers’ sensitivity to local sustainability policies",
+     "journal": "Journal of Operations Management",
+     "year": 2007,
+     "url": "https://doi.org/10.1016/j.jom.2007.01.020",
+     "cites": 227,
+     "why": "Shows how local sustainability regulations reshape logistics operations and costs, a useful comparison for how port-level rules affect carrier behavior."
+    }
+   ],
+   "url": "https://shipandbunker.com/news/am/484229-president-trump-signs-resolutions-to-roll-back-californias-shore-power-rules-for-ships-at-berth",
+   "follows": [
+    {
+     "id": "2026-12-20#4",
+     "label": "Dec 20 · California ports and shipping signal they will keep at-berth emissions controls "
+    }
+   ],
+   "source": "safety4sea",
+   "date": "Dec 24"
+  },
+  {
+   "candidate_id": 121,
+   "headline": "Labor Department adds Taiwanese bicycles, electronics and textiles to its forced-labor goods list",
+   "theme": "ESG & Disclosure",
+   "original_url": "https://www.cna.com.tw/news/afe/202612240054.aspx",
+   "summary": "On Dec. 21, 2026, the Labor Department's Bureau of International Labor Affairs (ILAB) added Taiwan's bicycles (including parts), electronics and textiles to its List of Goods Produced by Child Labor or Forced Labor. Taiwan's distant-water fishing catch was already listed. On Dec. 24, Taiwan's Ministry of Economic Affairs said the listing is an 'administrative warning,' not a trade ban, because only a CBP Withhold Release Order under Section 307 of the Tariff Act can block goods.",
+   "background": "US Customs previously issued a detention order against bikes made in Taiwan by Giant over forced-labor allegations. Taiwan's government cites forced-labor prevention guidelines issued in February, an updated national action plan, labor commitments in the US–Taiwan reciprocal trade agreement, and support for firms under investigation, drawing on the Giant case. ILAB's reasons for the listing and any company names were not seen. BigGo's figure of 226 products from 84 countries is unconfirmed.",
+   "problem": "The listing has no direct legal force, but it signals elevated risk to US buyers' compliance and ESG teams. They must decide whether to increase audits, demand traceability, or shift sourcing away from Taiwanese suppliers in these categories, before knowing whether CBP will follow with Withhold Release Orders.",
+   "where_why": "The friction sits in buyer–supplier relationships for Taiwanese bicycles, electronics and textiles, especially at lower tiers where migrant labor and recruitment fees are hard to observe. Information asymmetry between buyers and suppliers is compounded by uncertainty over whether a soft disclosure signal will escalate into hard enforcement.",
+   "stakeholders": [
+    {
+     "name": "US brands and importers (bikes, electronics, apparel)",
+     "stake": "Avoid detention and reputational risk without costly supplier switching"
+    },
+    {
+     "name": "Taiwanese manufacturers (e.g., Giant)",
+     "stake": "Keep US orders and show remediation"
+    },
+    {
+     "name": "Taiwan Ministry of Economic Affairs",
+     "stake": "Contain the trade impact and protect the reciprocal trade agreement"
+    },
+    {
+     "name": "US Labor Department and CBP",
+     "stake": "Credibility of forced-labor enforcement"
+    },
+    {
+     "name": "Migrant workers in Taiwanese factories",
+     "stake": "Better conditions versus lost jobs if buyers exit"
+    }
+   ],
+   "hints": [
+    "Separate the effect of a disclosure-only signal (ILAB list) from a binding one (CBP WRO). The Giant case and this listing give within-country comparisons.",
+    "Buyer audit and supplier evasion models predict when stronger buyer scrutiny backfires. Consider which buyers respond to a government list rather than to NGO exposure.",
+    "Watch whether US imports of the listed HTS lines shift toward other origins (trade diversion), or whether shipments are relabeled."
+   ],
+   "data_leads": "ILAB List of Goods versions over time; CBP Withhold Release Orders and Findings list; USITC DataWeb imports from Taiwan by HTS line; Panjiva bill-of-lading data (public alternative: Census USA Trade Online) for buyer-level supplier switching.",
+   "keywords": [
+    "forced labour",
+    "supplier switching",
+    "customs compliance",
+    "multi-tier traceability",
+    "trade diversion"
+   ],
+   "dataset_candidates": [
+    "DOL ILAB List of Goods Produced by Child Labor or Forced Labor",
+    "CBP Withhold Release Orders and Findings list"
+   ],
+   "datasets": [
+    "usitc_dataweb",
+    "panjiva"
+   ],
+   "related": [
+    {
+     "title": "Supplier Evasion of a Buyer’s Audit: Implications for Motivating Supplier Social and Environmental Responsibility",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1287/msom.2015.0550",
+     "cites": 375,
+     "why": "Models how buyer auditing and publicizing audit results can backfire by pushing suppliers to evade, relevant to how buyers may react to a government forced-labor listing."
+    },
+    {
+     "title": "Combating Child Labor: Incentives and Information Disclosure in Global Supply Chains",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1287/msom.2018.0733",
+     "cites": 188,
+     "why": "Analyzes inspection, pricing and information disclosure as tools against child labor in global supply chains, closely matching the disclosure-versus-enforcement distinction here."
+    }
+   ],
+   "url": "https://www.cna.com.tw/news/afe/202612240054.aspx",
+   "follows": [],
+   "source": "BigGo Finance",
+   "date": "Dec 24"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 5,
+   "takeaway": "This OM Forum piece argues that fully understanding complex societal problems requires 'convergence' across research streams with different theories and methods. Because publishing mainly rewards refinement within a single stream, scholars have weak incentives to do integrative work.",
+   "connection": "Several of today's stories, such as data center cost allocation (contract design plus energy regulation) and forced-labor listings (disclosure, enforcement and sourcing), are exactly the kind of cross-stream problems this agenda calls for.",
+   "title": "OM Forum—Converging Research Streams for Relevance: An Impact Agenda for OM",
+   "journal": "M&SOM",
+   "url": "https://doi.org/10.1287/msom.2026.0092"
+  }
+ ],
+ "thread_to_pull": "Three items today are 'soft versus hard' policy signals whose bite depends on later enforcement. The ILAB listing could escalate to CBP Withhold Release Orders. The truce's rare-earth and tariff relief has an expiry date. California's at-berth rules lost federal backing but may survive through litigation or voluntary practice. Comparing how firms respond to non-binding or temporary signals versus binding rules, in sourcing, inventory and capital investment, could connect the ESG disclosure literature with the policy-uncertainty literature.",
+ "also": [
+  {
+   "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
+   "url": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "EU and UK avert EV tariffs with new rules of origin deal",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTd1QnY5UUljbzRuQm15aE53eGwzRkRwalJ4MFdvQjllMlNKYW11ai1hTWE3eHJnRmdWcXZpNDcxWEh6aEc3NUhSTllVUXRId2NINlZjd1IwQ1duR2NXSHVlWl9CNEh5bENNc2xrY0JEbGVSX2hGRzBWa25zTEs5XzZtOFA4NDJFUmRoV3pacHpEQ3pRVW95UU9MSlJLLW9iLTAwTFB2MWs0alF3SXNfUzlSelBtQQ?oc=5",
+   "source": "Automotive Logistics",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+   "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+   "source": "Inside Climate News",
+   "theme": "Climate Risk & Adaptation"
+  },
+  {
+   "title": "Indonesia Rice Crisis: Drought Threatens 50% January Harvest Drop",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVhXcElOTFhhdkxEMGpyeGF5c0c0aW52OUpIQ3gwT2QxRVhlUnVNd28yNGtlWTd0akNMa3I0SXByWk9CZjVVNmw4Mm42ZHNuRXVtVDBSb0EwNmpMYTNJRzNiTmt0bEI5ZWFkNDJkYVBKTDMtU1RFR0tvc2xEOUV5LXBWN2hQT3BaUUxqUWp1aHJiU2RwOFFQOUpJVGlqblh4Zkh1cHFQLTJyZnYzUW9vUXUySHhJeVM2OTNxOQ?oc=5",
+   "source": "ClashReport",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "650 deaths in 2023 from data center electricity demand, MIT study says",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWlzajRteG1WUklOVkJnQUVSUlJhcllCX1hOcFducnJzMjJnRnpMNEVYTmlRODFRRGdNQ2liWDg1NWs1Q3ZGTkthc3c2X3Z6WTRFZW5rbWxiYnczQ2x5eWNYS0lmUXVIdUdwUkdfNmViZWU1ZUFGRHBoVzZQUHlJY0hBWEZkSkFmYWM0bnVXcVVCZTFyNEtGV1owT3lqMXZxOW9PMjJLc01xMknSAbMBQVVfeXFMUFVaMld2WFVUSW45SUhjS1dmTGVPMHRpM2xLWkVUYmdCMGFqOXh5Y3ZJemwxbVpidWE0QVVnbWVjZnRYeFNmajFUUEtBcjZIR19GMHZfZV9NUTY3YlhUYkc1TWNnd05ScjFUaWRwd0hPSktkalRHMTAxY2IxTXJieV9TZDQ5ZXd0c0ZyRlVCT2VHU2s1UWtac1NSVVFvWkE4aDMwSndvRjhiaDBoclhldUVzR3c?oc=5",
+   "source": "NBC4 Washington",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-20#4",
+ "created": "2026-12-24",
+ "updates": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    "2026-12-20#4",
+    "2026-12-24#4"
+   ],
+   "note": "This is a new thread. It opened with the Dec. 3, 2026 Senate vote (52-46) to overturn California's at-berth waiver and a TradeWinds report that shipping will keep controls anyway. The Dec. 23 presidential signature of both Congressional Review Act resolutions (At-Berth and Commercial Harbor Craft) then made the rollback law."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "Congress voids California's port and harbor-craft emissions waivers",
+  "summary": "Congress used the Congressional Review Act to overturn the federal waivers that let the California Air Resources Board (CARB) enforce its At-Berth shore-power rule and its Commercial Harbor Craft rule. President Trump signed both resolutions on Dec. 23, 2026. What remains open is whether California sues, whether the rules can still be enforced on other legal grounds, and whether ports and carriers keep the controls voluntarily.",
+  "origin": "These dates come from unverified background knowledge and need checking. CARB first adopted its At-Berth rule in Dec 2007, phasing in around 2014–2020; it required container, reefer and cruise ships to plug into shore power or use an equivalent control while docked. CARB expanded the rule on Aug 27, 2020, effective 2021, adding ro-ro car carriers and tankers in stages through about 2025–2027. CARB amended the Commercial Harbor Craft rule in March 2022, requiring cleaner engines, diesel particulate filters and some zero-emission ferries, with compliance from 2023 into the 2030s. The precedent came in 2025, when Congress first used the Congressional Review Act against California waivers: H.J.Res. 87–89 cancelled Advanced Clean Cars II, Advanced Clean Trucks and Omnibus NOx, and were signed June 12, 2025. That happened despite GAO and the Senate parliamentarian saying waivers are not reviewable rules, and California sued the same day. In this case, per the article summaries, the House passed the resolutions in September 2026 and the Senate approved them 52-46 on Dec. 3, 2026. The two resolutions were H.J.Res. 210 (At-Berth, sponsored by Rep. Vince Fong) and H.J.Res. 213 (Harbor Craft; sponsor listed only as 'Gallagher').",
+  "causes": "Supporters argue California's rules raise shipping costs and consumer prices well beyond the state. They frame it as one state regulating national supply chains, and cite about $4.8B in avoided compliance costs, a figure from supporters rather than an independent source. A wider federal push to roll back California's ability to set its own emission standards, first seen with the 2025 vehicle waivers, is being extended from road vehicles to marine and port sources. Legally, the background notes say that under Clean Air Act §209(e) California generally needs EPA authorization before enforcing nonroad engine standards, so cancelling that authorization removes the enforcement basis.",
+  "actors": [
+   {
+    "name": "Congressional Republicans (e.g., Rep. Vince Fong) and the White House",
+    "role": "Sponsored, passed and signed the Congressional Review Act resolutions H.J.Res. 210 and 213",
+    "stake": "Lower compliance and shipping costs (they claim about $4.8B avoided); limiting California's regulatory reach over national logistics"
+   },
+   {
+    "name": "California Air Resources Board (CARB) / State of California",
+    "role": "Wrote the At-Berth and Harbor Craft rules; possible litigant",
+    "stake": "Keeping diesel-emission controls that protect port communities; preserving the state's ability to regulate"
+   },
+   {
+    "name": "Ports of Los Angeles and Long Beach and other California ports",
+    "role": "Run shore-power infrastructure; reportedly will keep at-berth controls",
+    "stake": "Sunk investment in shore power, clean-air commitments and community relations. The motives listed in the notes are inference, not confirmed."
+   },
+   {
+    "name": "Ocean carriers and harbor-craft operators (tugs, ferries, excursion vessels)",
+    "role": "Regulated parties that would bear retrofit, shore-power and engine-replacement costs",
+    "stake": "Avoided compliance costs, set against assets already retrofitted and possible voluntary or port-imposed requirements"
+   },
+   {
+    "name": "Environmental and port-community groups",
+    "role": "Oppose the rollback",
+    "stake": "Local air quality and health near ports"
+   }
+  ],
+  "status": "Both resolutions are law as of Dec. 23, 2026, per KDRV and the Ship & Bunker/safety4sea preview. A TradeWinds headline reports that California ports and shipping will keep at-berth emissions controls regardless, but the article itself was not verified. Several questions are unresolved:\n- whether California has sued over these two resolutions;\n- how the 2025 vehicle-waiver lawsuit stands;\n- whether CARB claims the rules can still be enforced without EPA authorization;\n- whether the Congressional Review Act's bar on 'substantially the same' future approvals applies.",
+  "watch": [
+   "Any California / CARB lawsuit challenging H.J.Res. 210 and 213, and rulings in the 2025 case California v. United States (N.D. Cal.)",
+   "CARB statements on whether it will keep enforcing At-Berth or Harbor Craft requirements under other legal authority",
+   "Port of LA / Long Beach decisions on keeping shore-power requirements through tariffs, leases or clean-air plans",
+   "Congress.gov records for H.J.Res. 210/213 (sponsors, roll calls) and Federal Register notices of the original EPA authorizations"
+  ],
+  "research": [
+   {
+    "question": "When a binding environmental mandate is removed after compliance investments are sunk, do firms keep compliance? Specifically, do vessel shore-power plug-in rates and at-berth emissions at California ports change after the waivers are voided?",
+    "shock": "Trump's signing of H.J.Res. 210 on Dec. 23, 2026 (with the Senate vote on Dec. 3, 2026 as an anticipation date)",
+    "data": "Port shore-power usage and emissions inventories for LA/Long Beach/Oakland; AIS vessel call and dwell-time data; CARB At-Berth compliance reports. Comparison groups could be other US or international ports."
+   },
+   {
+    "question": "How does regulatory uncertainty around state-level port emission rules affect carriers' fleet deployment and port choice? For example, do lines move shore-power-capable ships to or from California calls, or change port-call allocation on the US West Coast?",
+    "shock": "House passage (Sept 2026), Senate vote (Dec. 3, 2026) and signing (Dec. 23, 2026) as a staged policy shock",
+    "data": "AIS-based port call data by vessel, carrier schedule data, vessel shore-power capability registries"
+   },
+   {
+    "question": "Do harbor-craft operators delay or cancel planned engine replacements, filter retrofits or zero-emission ferry procurement after the Commercial Harbor Craft waiver is voided?",
+    "shock": "Signing of H.J.Res. 213 on Dec. 23, 2026",
+    "data": "CARB harbor-craft compliance and extension filings, public ferry agency procurement records, engine-certification and retrofit funding program data"
+   }
+  ]
+ },
+ "updated": "2026-12-24",
+ "items": [
+  "2026-12-20#4",
+  "2026-12-24#4"
+ ],
+ "sources": [
+  "https://www.kdrv.com/news/local/trump-blocks-california-harbor-rules-to-slash-shipping-costs/article_2586e6ff-00b6-4169-989e-a252106d06f4.html"
+ ]
+}
