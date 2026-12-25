@@ -2776,5 +2776,37 @@
    "2026-12-24#5"
   ],
   "last_seen": "2026-12-24"
+ },
+ "ny authorities budget office paris database of ida projects": {
+  "name": "NY Authorities Budget Office PARIS database of IDA projects",
+  "first_seen": "2026-12-25",
+  "items": [
+   "2026-12-25#1"
+  ],
+  "last_seen": "2026-12-25"
+ },
+ "london stock exchange rns regulatory announcements": {
+  "name": "London Stock Exchange RNS regulatory announcements",
+  "first_seen": "2026-12-25",
+  "items": [
+   "2026-12-25#3"
+  ],
+  "last_seen": "2026-12-25"
+ },
+ "acled armed conflict location & event data": {
+  "name": "ACLED Armed Conflict Location & Event Data",
+  "first_seen": "2026-12-25",
+  "items": [
+   "2026-12-25#4"
+  ],
+  "last_seen": "2026-12-25"
+ },
+ "epa landfill methane outreach program (lmop) landfill and project database": {
+  "name": "EPA Landfill Methane Outreach Program (LMOP) Landfill and Project Database",
+  "first_seen": "2026-12-25",
+  "items": [
+   "2026-12-25#5"
+  ],
+  "last_seen": "2026-12-25"
  }
 }

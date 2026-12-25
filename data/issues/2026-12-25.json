@@ -1,0 +1,373 @@
+{
+ "intro": "Today's issue opens with two energy-policy shocks: New York's new rules for large data centers and DOE's draft process for reviewing foreign-made grid equipment. It then covers a Chinese processor moving upstream into Namibian tin and lithium, conflict-driven risk in Myanmar's heavy rare earth belt, and California's emergency at an overheating landfill.",
+ "items": [
+  {
+   "candidate_id": 49,
+   "headline": "New York law sets 70% renewable requirement for 20 MW+ data centers, ends their tax breaks and keeps a moratorium on 36 MW+ projects through 2027",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/",
+   "summary": "Gov. Kathy Hochul signed the Responsible Data Center Development Act. Outlets differ on the day: Thursday, Dec. 24, or Wednesday. The law requires data centers of 20 MW or more to draw at least 70% of their energy from renewables by 2040. It strips those facilities of state sales tax breaks, local industrial development agency (IDA) exemptions and eligibility for discounted New York Power Authority hydropower. A moratorium on discretionary permits for new 36 MW+ projects runs through the end of 2027 while the state completes an environmental impact survey.",
+   "background": "In July, Hochul issued an executive order that her office called the nation's first statewide moratorium on new hyperscale data centers. The Legislature passed the bill in June. Under the new law, 36 MW+ projects must notify host communities and hold at least two public hearings in each. Hyperscale facilities must pay at least $1 million per MW into a community investment fund. NYSERDA and the Department of Public Service will set efficiency standards for data center design and operation. Coverage is set by megawatt size, not by AI use; the 'AI' label in headlines is framing. The headline claim of a 'six-month extension' simplifies a moratorium that the sponsors describe as running through end-2027.",
+   "problem": "The state is trading data center investment against ratepayer protection and decarbonization. Hochul said New Yorkers 'would not be left footing the bill.' Critics such as Food & Water Watch say the law was weakened. The original bill regulated facilities from 5 MW and paused those of 20 MW+; the final version pauses only 36 MW+ projects. Open questions are whether developers will build just under the thresholds, relocate to neighboring states, or absorb higher costs.",
+   "where_why": "The friction sits at the siting and power-procurement stage. Fixed MW thresholds (20 MW for the renewable and tax rules, 36 MW for the moratorium and hearings) create incentives to size projects strategically. Losing tax and hydropower subsidies changes the cost comparison with other states. The 2040 compliance horizon, and efficiency standards that have not yet been written, leave considerable regulatory uncertainty for capacity planning.",
+   "stakeholders": [
+    {
+     "name": "Data center developers and hyperscalers",
+     "stake": "Higher costs from lost tax breaks and hydropower discounts, a $1M/MW community fund, renewable procurement obligations, and delayed or blocked projects of 36 MW and above"
+    },
+    {
+     "name": "New York ratepayers and host communities",
+     "stake": "Protection from grid cost pass-through, plus hearings and investment funds in return for hosting projects"
+    },
+    {
+     "name": "NYSERDA, DPS and NYPA",
+     "stake": "Must design efficiency standards and implement the renewable rule; NYPA's discounted hydropower no longer goes to large data centers"
+    },
+    {
+     "name": "Local industrial development agencies",
+     "stake": "Lose the ability to offer tax exemptions to attract data centers"
+    },
+    {
+     "name": "Environmental groups (e.g., Food & Water Watch)",
+     "stake": "Wanted stricter thresholds (5 MW and 20 MW) and argue the final law is weaker"
+    }
+   ],
+   "hints": [
+    "The 20 MW and 36 MW thresholds invite a bunching analysis of proposed project sizes before and after the law.",
+    "Compare New York with neighboring PJM states as a natural experiment in cross-border displacement of data center siting.",
+    "A long compliance horizon (70% by 2040) suits a capacity-investment-under-uncertainty model in which the firm weighs PPAs against on-site supply against relocation."
+   ],
+   "data_leads": "EIA-860 and EIA-923 for new generation and load; NY PSC dockets for large-load filings; LBNL interconnection queue data for proposed projects in NY versus PJM; NY Authorities Budget Office IDA project data for past tax exemptions.",
+   "keywords": [
+    "siting moratorium",
+    "regulatory thresholds",
+    "data center electricity demand",
+    "state environmental policy",
+    "power purchase agreements"
+   ],
+   "dataset_candidates": [
+    "NY Authorities Budget Office PARIS database of IDA projects"
+   ],
+   "datasets": [
+    "state_puc",
+    "lbnl_queues"
+   ],
+   "related": [
+    {
+     "title": "The Role of Industry Studies and Public Policies in Production and Operations Management",
+     "journal": "Production and Operations Management",
+     "year": 2016,
+     "url": "https://doi.org/10.1111/poms.12640",
+     "cites": 92,
+     "why": "Reviews industry-studies and public-policy research in POM, a useful framing for studying how a context-specific state law like this shapes operational decisions."
+    }
+   ],
+   "url": "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/",
+   "follows": [],
+   "source": "BigGo Finance",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 1,
+   "headline": "DOE proposes case-by-case review of foreign-made grid equipment instead of blanket bans, leaving key details open",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+   "summary": "On Dec. 23, DOE proposed procedures to review, and potentially block, utility transactions that would install foreign-made equipment on the bulk power system. The proposal implements President Trump's August executive order. It would not categorically prohibit foreign equipment; DOE would instead review individual transactions or 'objectively defined classes' and could phase in compliance. Equipment bought or installed before Aug. 26, 2026 is exempt.",
+   "background": "DOE faced a Christmas Eve deadline to publish the proposal. Reuters notes the rule could affect equipment from China, a major supplier of energy technology, but it does not single out any country of origin. DOE says guidance, examples and licensing and mitigation procedures will follow later. The comment-period deadline and the equipment types to be targeted are not yet known.",
+   "problem": "Utilities in the middle of procurement face uncertainty over whether their deals were 'initiated' before the cutoff. Former DOE attorney M.C. Hammond (Pillsbury) calls this definition crucial and the proposal 'half-baked.' Jefferies analyst Julien Dumoulin-Smith says the most draconian outcomes appear to be off the table, but DOE keeps wide room for stricter interpretation. A new tip process lets competitors trigger reviews, which could turn the rule into a strategic weapon between suppliers.",
+   "where_why": "The friction is at the utility procurement stage for long-lead grid equipment. Discretionary, case-by-case review creates regulatory uncertainty about which suppliers are safe to use. That uncertainty can push buyers toward pre-buying, supplier switching or delays. Competitor tips add information asymmetry and the possibility of rivals using reviews strategically against each other.",
+   "stakeholders": [
+    {
+     "name": "Investor-owned utilities (via Edison Electric Institute)",
+     "stake": "Need clarity on grandfathering and review timelines so procurement and grid projects are not stalled"
+    },
+    {
+     "name": "Domestic and allied equipment manufacturers (NEMA)",
+     "stake": "Welcome a 'targeted, risk-based approach'; could gain share from foreign rivals and use the tip process"
+    },
+    {
+     "name": "Foreign equipment suppliers, notably Chinese firms",
+     "stake": "Risk having transactions blocked without any explicit country ban"
+    },
+    {
+     "name": "DOE",
+     "stake": "Wants to address grid security while keeping discretion and avoiding supply shocks"
+    }
+   ],
+   "hints": [
+    "The Aug. 26, 2026 cutoff and the ambiguity over when a deal was 'initiated' invite a look at pre-buy behavior and order timing around the cutoff.",
+    "Model the buyer's sourcing problem with a probabilistic, review-triggered disruption of a low-cost supplier, compared with a dual-sourcing benchmark.",
+    "Puzzle: does allowing competitor tips improve detection or invite strategic harassment? This is a whistleblower or enforcement-game lens."
+   ],
+   "data_leads": "Federal Register docket and public comments; USITC DataWeb and Census trade data for imports of transformers and switchgear by country (HS 8504, 8535/8537); utility IRPs and capex disclosures in SEC EDGAR 10-Ks; Panjiva bill-of-lading data (commercial) for shipment-level sourcing.",
+   "keywords": [
+    "sourcing restrictions",
+    "regulatory uncertainty",
+    "supplier diversification",
+    "pre-buy behavior",
+    "foreign entity of concern"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "federal_register",
+    "usitc_dataweb"
+   ],
+   "related": [
+    {
+     "title": "Restructuring Global Supply Chains: Navigating Challenges of the COVID-19 Pandemic and Beyond",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/msom.2024.0879",
+     "cites": 81,
+     "why": "Surveys how firms restructure global supply chains under shocks and policy pressure, the broader setting for utilities re-sourcing grid gear."
+    },
+    {
+     "title": "Agility and Proximity Considerations in Supply Chain Design",
+     "journal": "Management Science",
+     "year": 2016,
+     "url": "https://doi.org/10.1287/mnsc.2015.2380",
+     "cites": 89,
+     "why": "Supply chain design model that trades off proximity against agility, useful for thinking about domestic versus foreign sourcing of long-lead grid equipment."
+    }
+   ],
+   "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+   "follows": [],
+   "source": "Utility Dive",
+   "date": "Dec 24"
+  },
+  {
+   "candidate_id": 64,
+   "headline": "Huayou Cobalt unit in advanced talks to buy Namibian tin-tantalum-lithium miner Andrada for about $322M in cash",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.mining.com/web/huayou-cobalt-unit-in-advanced-talks-to-buy-andrada-mining-for-322-million/",
+   "summary": "On Dec. 24, Huayou International Mining, a unit of China's Zhejiang Huayou Cobalt, and London-listed Andrada Mining said they are in advanced talks over a possible all-cash offer of 9.28 pence (11.83 US cents) per share. The price is a premium of about 70.3% to Andrada's prior close. Andrada's board said it would be minded to recommend a firm offer at that price. Under UK takeover rules, Huayou has until Jan. 21 to make a firm offer or walk away.",
+   "background": "Andrada is a Guernsey-based producer with mining and exploration assets in Namibia focused on tin, tantalum and lithium. Its main asset is the Uis tin mine. Huayou already has lithium mining interests in Zimbabwe and copper and cobalt operations in the DRC, and it would fund the deal entirely from existing cash. Andrada shares rose 38% to 7.5 pence, valuing the company at about £166 million, still well below the offer price.",
+   "problem": "A Chinese processor is acquiring an upstream source of several critical minerals. This raises questions about who controls African supply and what happens to Andrada's existing partnership with Chile's SQM, as The Northern Miner points out. The offer is only a possibility so far. The notes do not say whether Namibian or UK regulators must approve it.",
+   "where_why": "The friction is at the mine-ownership stage of the supply chain. Processors integrate backward to secure feedstock where supply is concentrated and long-term contracts are incomplete. This shifts control over output away from other buyers and partners such as SQM. The gap between the share price and the offer price reflects the market's uncertainty about whether the deal will close.",
+   "stakeholders": [
+    {
+     "name": "Zhejiang Huayou Cobalt",
+     "stake": "Secures tin, tantalum and lithium feedstock and extends its African footprint beyond Zimbabwe and the DRC"
+    },
+    {
+     "name": "Andrada shareholders and board",
+     "stake": "A 70% premium in cash, if a firm bid materializes"
+    },
+    {
+     "name": "SQM",
+     "stake": "Faces an uncertain future for its partnership with Andrada"
+    },
+    {
+     "name": "Namibian government and Western minerals buyers",
+     "stake": "Control over national resources, and diversification away from Chinese-controlled supply"
+    }
+   ],
+   "hints": [
+    "Use a vertical-integration and hold-up lens: when does a processor buy a mine rather than sign an offtake contract?",
+    "Run an event study on the Dec. 24 announcement, including the reaction of rival miners and partners such as SQM.",
+    "Map Huayou's African upstream portfolio (DRC, Zimbabwe, Namibia) as a case of multi-mineral control and supplier concentration."
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries for tin, tantalum and lithium production by country; UN Comtrade for Namibian ore exports by destination; LSE RNS announcements for deal terms; S&P Capital IQ or Refinitiv M&A data (university access) for Chinese upstream acquisitions.",
+   "keywords": [
+    "vertical integration",
+    "raw material security",
+    "supplier concentration",
+    "long-term supply contracts"
+   ],
+   "dataset_candidates": [
+    "London Stock Exchange RNS regulatory announcements"
+   ],
+   "datasets": [
+    "usgs_minerals",
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Blockchain for Supply Chain Traceability: Business Requirements and Critical Success Factors",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13147",
+     "cites": 1203,
+     "why": "Lays out traceability requirements using cobalt mining as a motivating case, relevant if the acquired mine output enters scrutinized critical-mineral chains."
+    }
+   ],
+   "url": "https://www.mining.com/web/huayou-cobalt-unit-in-advanced-talks-to-buy-andrada-mining-for-322-million/",
+   "follows": [],
+   "source": "NAI500",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 63,
+   "headline": "Kachin conflict and mine hazards keep Myanmar's heavy rare earth supply to China at risk",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://eng.mizzima.com/2026/12/24/42286",
+   "summary": "According to the International Crisis Group, the Kachin Independence Organization has held the Chipwi–Pangwa rare earth mining belt near the Chinese border since late 2024, when its armed wing took it from a military-aligned militia. The Irrawaddy's end-of-2026 review says the junta does not control Myanmar's main heavy rare earth areas. A mid-2026 report described a junta offensive targeting townships including Chipwi. The original article's claim of Kachin 'territorial losses' could not be verified, and current sources point the other way.",
+   "background": "The Stimson Center says trucks carry nearly all of Myanmar's heavy rare earths into China. On Dec. 23, Reuters reported, citing two unnamed sources, that China is considering broader curbs on rare earth exports, though it is unclear whether Beijing has decided. Mizzima headlines, which we did not read in full, report a rare earth mine collapse in Chipwi Township that left 10 dead and dozens missing. They also report daily clashes along the Sagaing–Kachin border over about a week.",
+   "problem": "A major source of heavy rare earths sits in one contested region and leaves by one overland route to one processor country. Conflict, mine safety failures and possible Chinese export curbs can all compound the risk. Downstream magnet and electronics buyers have little visibility into this tier.",
+   "where_why": "The friction is at the extraction and cross-border trucking stages, deep in the tier structure. Geographic concentration, armed control by a non-state group and a single destination for processing create common-mode risk. Information asymmetry is severe: even the basic facts about who controls the area are contested in the reporting.",
+   "stakeholders": [
+    {
+     "name": "Kachin Independence Organization/Army",
+     "stake": "Revenue and leverage from controlling the mining belt"
+    },
+    {
+     "name": "Myanmar junta",
+     "stake": "Seeks to recapture strategic mining areas"
+    },
+    {
+     "name": "Chinese rare earth processors and Beijing",
+     "stake": "Depend on Myanmar feedstock while weighing broader export curbs"
+    },
+    {
+     "name": "Downstream magnet, EV and electronics manufacturers",
+     "stake": "Exposed to price spikes and shortages of heavy rare earths with limited traceability"
+    },
+    {
+     "name": "Mine workers and local communities",
+     "stake": "Face fatal mine collapses and ongoing conflict"
+    }
+   ],
+   "hints": [
+    "Think of this as a multi-tier common-mode failure: a conflict shock and a policy shock (Chinese curbs) hitting the same chain together.",
+    "Use conflict events as plausibly exogenous supply shocks and trace their pass-through into Chinese import volumes and rare earth prices.",
+    "Caution as method: news reports conflict on basic facts, so measurement error in disruption data is itself a research problem."
+   ],
+   "data_leads": "UN Comtrade and Chinese customs data for rare earth imports from Myanmar; ACLED conflict events in Kachin State; GDELT for news-based disruption signals; USGS Mineral Commodity Summaries for rare earth production shares.",
+   "keywords": [
+    "supplier region risk",
+    "cascading disruptions",
+    "export controls",
+    "common-mode failure",
+    "multi-tier traceability"
+   ],
+   "dataset_candidates": [
+    "ACLED Armed Conflict Location & Event Data"
+   ],
+   "datasets": [
+    "un_comtrade",
+    "gdelt"
+   ],
+   "related": [
+    {
+     "title": "Cascading disruptions: Impact of modularity and nexus supplier predictions",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1111/jscm.12326",
+     "cites": 45,
+     "why": "Studies how network modularity shapes cascading disruptions from a single supplier, directly relevant to a concentrated upstream rare earth node."
+    },
+    {
+     "title": "Balancing Resilience and Efficiency: A Literature Review on Overcoming Supply Chain Disruptions",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241302735",
+     "cites": 148,
+     "why": "Reviews the resilience-efficiency trade-off literature, a starting point for evaluating buyer mitigation such as stockpiling or diversification."
+    }
+   ],
+   "url": "https://eng.mizzima.com/2026/12/24/42286",
+   "follows": [],
+   "source": "Rare Earth Exchanges",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 0,
+   "headline": "California declares emergency at overheating Chiquita Canyon Landfill, fast-tracks leachate handling and orders health study",
+   "theme": "Circular Economy",
+   "original_url": "https://www.wastedive.com/news/california-declares-state-of-emergency-at-chiquita-canyon-landfill/886778/",
+   "summary": "On Dec. 24, Gov. Gavin Newsom proclaimed a state of emergency in Los Angeles County over the subsurface elevated temperature (SET) event at Chiquita Canyon Landfill in Castaic. The landfill is owned by Waste Connections and closed in January 2025. The proclamation waives certain state permits so leachate storage can be moved. It also orders DTSC and OEHHA to commission a study of long-term exposure to landfill gases, sets up an independent public-health review panel, and gives CalEPA 90 days to report on regulatory gaps for elevated temperature events.",
+   "background": "An SET event means the buried waste is heating up underground, and here it has sharply increased the volume of leachate, the contaminated liquid draining from the waste. The county declared its own emergency after a Nov. 16, 2026 eruption, when a plume of gas and debris shot up while crews were digging a gas well. Earlier in December, U.S. EPA told the operator to plan an offsite leachate treatment system. Waste Connections has paid to temporarily relocate dozens of families. A federal court denied the county's request to extend and expand residents' hotel stays the day before the proclamation.",
+   "problem": "The open questions are who bears the post-closure costs and health risks of a landfill failure, and whether current rules address elevated temperature events at all. The operator expects monitoring to show emissions within state health limits. Newsom says residents have lived with noxious odors and health impacts for years. Litigation over relocation assistance is ongoing, and neither the duration nor the cost of the emergency is known.",
+   "where_why": "The failure arises in the post-closure phase of disposal, after revenue has stopped but liabilities continue. Gaps in rules for elevated temperature events, the long delay before health effects appear, and the information asymmetry between the operator and the public over emissions all weaken the incentive to invest in prevention. CalEPA's review could produce new rules for every California landfill.",
+   "stakeholders": [
+    {
+     "name": "Waste Connections / Chiquita Canyon operator",
+     "stake": "Liability for remediation, leachate treatment, relocation and litigation, plus reputational risk"
+    },
+    {
+     "name": "Neighboring residents",
+     "stake": "Health exposure, odors, displacement and contested relocation aid"
+    },
+    {
+     "name": "CalEPA, DTSC, OEHHA and U.S. EPA",
+     "stake": "Must contain the event and may write new statewide rules for elevated temperature events"
+    },
+    {
+     "name": "Los Angeles County",
+     "stake": "Sought expanded resident support; lost its federal court request"
+    },
+    {
+     "name": "Other California landfill operators",
+     "stake": "Could face new monitoring and operating rules"
+    }
+   ],
+   "hints": [
+    "Read this through a post-closure liability and financial assurance lens: how does a lump of end-of-life cost change operator incentives during operation?",
+    "CalEPA's 90-day gap report could become a regulatory shock for all California landfills; compare them with landfills in other states afterward.",
+    "Use an externality-valuation angle: link landfill gas emissions to local health or housing outcomes."
+   ],
+   "data_leads": "EPA GHGRP Subpart HH landfill methane reports; EPA LMOP landfill database; South Coast AQMD monitoring data for Chiquita Canyon; Waste Connections 10-K disclosures of closure and post-closure liabilities on SEC EDGAR.",
+   "keywords": [
+    "air pollution externalities",
+    "regulatory enforcement",
+    "litigation risk",
+    "state environmental policy"
+   ],
+   "dataset_candidates": [
+    "EPA Landfill Methane Outreach Program (LMOP) Landfill and Project Database"
+   ],
+   "datasets": [
+    "epa_ghgrp",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Treat, Dump, or Export? How Domestic and International Waste Management Policies Shape Waste Chain Outcomes",
+     "journal": "Management Science",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/mnsc.2021.02061",
+     "cites": 17,
+     "why": "Models how waste policies and imperfect monitoring shape disposal outcomes in decentralized waste chains, relevant to how regulation governs landfill operators' choices."
+    }
+   ],
+   "url": "https://www.wastedive.com/news/california-declares-state-of-emergency-at-chiquita-canyon-landfill/886778/",
+   "follows": [],
+   "source": "Waste Dive",
+   "date": "Dec 25"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "The DOE grid-equipment proposal and the Myanmar rare earth situation both create discretionary, hard-to-forecast supply restrictions, one imposed by Washington and one possibly by Beijing, on inputs that grid and data center build-outs depend on. Pair that with New York's MW thresholds for data centers. One open question is how firms re-optimize sourcing and siting when policy risk, not price, is the binding constraint at several tiers at once.",
+ "also": [
+  {
+   "title": "| 30 Dec EUDR: Why did EU exclude €2.04 bn in cattle hides & leather?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOGh4ZmJmaUQyN0tVdWJoMWhpU0NPTW5HY3J3NFhoZjBGM21iMHFfUEl2dnlBVXd1aUVEMUEyUnd0ekpIbG1tWDAxakdLbHg4LW9KVnhWVWNJc2ZQb1hCRnhnZnY2LW9WV2NWa01CUUstM1pRa3VHYkQwVHlET0JXTWcwQkViU1p0Y1I5TUZRMjVTUUEtUjJQY180UkdDdDZkRlQ5c2pJV2R3UncxbnZHeXU4RWNneTRrQWlLVTRlRXkyU1VHRERhNkxMd2ZXdw?oc=5",
+   "source": "Fibre2Fashion",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Stronger U.S. Tax Credits, China's Export Rebate Repeal Reshape Battery Pricing Landscape",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nV2FsVDVqbmVpSjZ0LUR1LXFKbHdUanRpakk1U3cxX1JBWkJWYTlhbmZoSTV1Q2c3ODBvMS1GM0FLQ1ZPVXRLUXlJZ19yNG9JT29NMkdyQXU1ZkVBUG5jUFV5NW5XQWxqeTRIM2pzM2VUYncyN2c?oc=5",
+   "source": "BigGo Finance",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Sumitomo Rubber to use carbon black derived from scrap tires in Thailand for racing tires, with an eye on expanding to consumer tires",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMjZ1bFFLRTVIY0Z2SURHVXI0aXo4ZGhJbXdFQU1fWDFQd1lsOUwzZXZNV2RkemVud0NsUHh6bC1TM0hWRTVXWlozTkhGdzdRTTVoZ29pOW9mekJqNDlFRXNaLXVwN0ZaZ2tRNjVZcVJDdUlBTVN3LXJTZkZycVlTczlueTBjWkJVMU9xVVhpVEtKemw3RUJqaUdwZjh0enUtQTd0aE5JTG0yZERtVy1XRDhmT0tpczUzNktYY2lJQ3FMS3I4d0ZCdFh5a0xwX2tCQ1NxWUpuQWZ3RkFUNnJYUFV5Y29hdkdmRkVwcjdUSW1yWlE?oc=5",
+   "source": "Circular Economy Hub",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "PJM President: Latest Auction Shows Electricity Prices Are Not High Enough To Attract New Generation; Asks If PJM Should Continue To Connect Data Centers It Can’t Reliably Serve? - PA Environment Dige",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNanFHdEtRQ21yLVVUa3hpYTlYUlkwcGcxdndIejJGRHZtdjJxU1VRcWpMdV9UZzBZdUJIbldYaEFlOU40TG1FRUZhMkJWdHYzcEJPbmRNZFpaYTVTUEFSTHFjY0hsYXFmLWNJYlpBbEh1bEtrM0kzb0lYZzBTeDE5NlBPTGlmR1JkeFNiY2hMRQ?oc=5",
+   "source": "PA Environment Digest Blog",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+   "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  }
+ ]
+}
