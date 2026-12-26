@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-23#5",
+ "created": "2026-12-26",
+ "updates": [
+  {
+   "date": "2026-12-26",
+   "items": [
+    "2026-12-23#5",
+    "2026-12-26#3"
+   ],
+   "note": "New thread, opened by Congress's unanimous passage of the Export Controls Modernization Act (Dec 20–21, 2026). Trump then said he would sign, and China's Commerce Ministry warned of supply-chain chaos and retaliation while also extending the trade truce."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "US AI Chip Export Controls Modernization Act and China's Retaliation",
+  "summary": "Congress unanimously passed the Export Controls Modernization Act of 2026 (S.6088), which tightens licensing of AI chip exports to countries of concern and adds location verification and tougher penalties. Trump says he will sign it but had not as of Christmas evening 2026. China is threatening 'decisive countermeasures' and supply-chain retaliation even as the two countries extend their trade truce.",
+  "origin": "Sen. Tom Cotton reportedly introduced S.6088 on Dec. 20, 2026 with bipartisan cosponsors. The Senate passed it by unanimous consent the same day, and the House passed it 331-0 on Dec. 21. Same-day passage suggests it repackaged earlier bills, but this is unconfirmed. The likely predecessors, recalled from memory and not re-checked, are the 2025 Chip Security Act (location checks) and post-H200 bills meant to lock chip limits into law. The bill builds on BIS rules from Oct 2022, Oct 2023 and Dec 2024. After the Dec 2024 rules, China banned gallium, germanium and antimony exports to the US. It also follows the Biden-era tiered 'AI Diffusion' rule (Jan 2025), which the Trump administration rescinded in May 2025. Trump's chip policy has shifted repeatedly: an H20 license requirement in April 2025, then H20 sales allowed in mid-2025 with a ~15% revenue share to the government. A reported H200 opening around Dec 2025 is uncertain. The trade-truce track began with the Busan Trump–Xi deal (Oct 30, 2025), in which China paused its Oct 2025 rare-earth controls and the US paused its affiliates rule.",
+  "causes": "Congress wants to write chip export limits into statute so a president cannot trade them away in bilateral deals, as happened with the H20 and reportedly H200 decisions. US-China rivalry over AI compute is the underlying driver. Chip smuggling and diversion concerns motivate the location-verification rule. China, in turn, holds leverage through rare-earth and critical-mineral licensing and a growing set of export-control and sanctions laws.",
+  "actors": [
+   {
+    "name": "US Congress (Sen. Tom Cotton and bipartisan cosponsors)",
+    "role": "Drafted and unanimously passed S.6088",
+    "stake": "Statutory, veto-proof chip export limits that reduce presidential discretion"
+   },
+   {
+    "name": "President Trump / White House",
+    "role": "Must sign or veto; says he will sign but warns it 'can cause lots of problems'",
+    "stake": "Using chip access as negotiating leverage and preserving the trade truce with Beijing"
+   },
+   {
+    "name": "Commerce Department / BIS",
+    "role": "Would implement the new 'restricted' and 'covered' license tiers and verification requirements",
+    "stake": "New administrative burden and enforcement authority, including penalties of up to 4x transaction value"
+   },
+   {
+    "name": "China's Ministry of Commerce",
+    "role": "Threatens 'decisive countermeasures'; reportedly weighing an export cutoff",
+    "stake": "Blocking or diluting the law while keeping the truce; retaliation could target critical minerals"
+   },
+   {
+    "name": "Nvidia, AMD and chip-equipment makers",
+    "role": "Exporters directly affected by licensing and location-verification rules",
+    "stake": "China revenue and compliance costs; historically lobbied against similar measures"
+   },
+   {
+    "name": "Allied supplier countries (Netherlands, Japan, Korea, Taiwan)",
+    "role": "Part of the chip and chipmaking-equipment supply chain",
+    "stake": "Exposure to US equipment rules and to Chinese retaliation"
+   }
+  ],
+  "status": "The bill has passed both chambers by unanimous or near-unanimous margins and is awaiting the President's action. Trump told NBC he would sign it but had not done so as of Dec. 25, 2026. On the same day, the US and China reportedly signed a six-month truce extension. Beijing still warned of 'massive disruptions and chaos' in global supply chains and promised retaliation; Reuters reported it is considering cutting off exports altogether. Still open: the signing date, BIS implementing rules, the scope of China's countermeasures, and whether the truce survives. Bill details (license tiers, location checks, 4x penalties) and the truce extension come from news summaries and have not been verified against the official text.",
+  "watch": [
+   "Presidential signature or veto on S.6088: 10-day window (Sundays excluded) from formal presentment, presentment date unknown",
+   "Chinese Commerce Ministry countermeasures, e.g., rare-earth or critical-mineral export licensing or cutoffs, and entity listings",
+   "Terms and durability of the six-month US-China truce extension signed late Dec 2026",
+   "BIS implementing regulations defining the 'restricted'/'covered' tiers and location-verification requirements"
+  ],
+  "research": [
+   {
+    "question": "How do downstream manufacturers that depend on Chinese critical minerals (gallium, germanium, antimony, rare earths) adjust inventory, sourcing and prices when China retaliates against US chip controls?",
+    "shock": "The bill's signing and any subsequent Chinese countermeasures (late Dec 2026 onward); compare with the Dec 3, 2024 mineral ban and the Oct 2025 rare-earth controls",
+    "data": "Trade flows (UN Comtrade, US Census import data, China customs), mineral spot prices, firm 10-K/10-Q inventory and supplier-risk disclosures, earnings-call transcripts"
+   },
+   {
+    "question": "Does statutory codification of export controls, as opposed to executive rules that keep reversing, change chip firms' capacity, product-segmentation and geographic revenue strategies?",
+    "shock": "Passage of S.6088 (Dec 20–21, 2026) versus earlier executive reversals (H20 licensing April 2025, reversal mid-2025)",
+    "data": "Nvidia/AMD segment revenue by geography, inventory write-downs, product launch timelines, event-study stock returns for chip and equipment suppliers"
+   },
+   {
+    "question": "What are the operational costs and compliance-network effects of mandated chip location verification and tiered licensing for distributors and data-center operators abroad?",
+    "shock": "BIS implementation of the verification and tier requirements following enactment",
+    "data": "BIS license data and enforcement actions, Federal Register rules, data-center siting announcements in third countries, customs records on AI server shipments"
+   }
+  ]
+ },
+ "updated": "2026-12-26",
+ "items": [
+  "2026-12-23#5",
+  "2026-12-26#3"
+ ],
+ "sources": [
+  "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+  "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+  "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026"
+ ]
+}

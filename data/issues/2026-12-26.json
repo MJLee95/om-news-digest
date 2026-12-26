@@ -1,0 +1,388 @@
+{
+ "intro": "Today's issue centers on who gets, and who pays for, scarce grid capacity for AI data centers: a Nevada court fight over a utility contract deadline, Ohio's new large-load tariffs, and Korean battery makers retooling US plants for grid storage. Also covered: a US chip export-control bill that has drawn Chinese retaliation threats, and Taiwan's ban on feeding food waste to pigs, which forces waste streams onto new recovery routes.",
+ "items": [
+  {
+   "candidate_id": 34,
+   "headline": "Nevada Supreme Court refuses to pause NV Energy's Dec. 18 phase-2 contract deadline for data center developer Tract",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://thisisreno.com/2026/12/nevada-supreme-court-tract-nv-energy/",
+   "summary": "On Dec. 18, 2026, the deadline day, the Nevada Supreme Court denied Tract's emergency request for an injunction. Tract and its subsidiary Reno Power wanted to stop NV Energy from enforcing the date for signing phase-2 infrastructure agreements for its Storey County data center projects. The three-justice order called an injunction pending appeal an 'extraordinary remedy' and said the four factors 'do not militate in favor' of one, without explaining how it weighed each. It is not known whether Tract signed by the deadline.",
+   "background": "In June 2024, NV Energy and Reno Power signed four agreements to build electrical infrastructure for the Peru Shelf and South Valley projects east of Reno. Tract says the agreements also oblige NV Energy to deliver 2.025 GW on a set schedule, which NV Energy disputes. Tract sought private arbitration in June 2026, and NV Energy sued on July 24. On Oct. 20, a Washoe District judge paused the arbitration until the Public Utilities Commission of Nevada rules in two related cases, and Tract appealed the next day. Contracts amended in April set Dec. 18 as the phase-2 signing date. The commission is scheduled to act on NV Energy's long-term resource plan by Dec. 31.",
+   "problem": "Tract faced a sequencing trap. Signing would commit it to finance about $1 billion of infrastructure 'with no assurances' that NV Energy would deliver power. Not signing would cost it phase 2 and its place in line for power. NV Energy argues Tract negotiated the date itself, did not seek a pause until Nov. 3, and that phase-1 agreements stay in effect either way. The core dispute is who bears the risk when the customer must commit capital before the utility's supply obligation is confirmed.",
+   "where_why": "The friction sits at the contracting stage between a large-load developer and a vertically integrated utility. Grid capacity is scarce and allocated through a queue position plus milestone deadlines. Three things compound it: the contracts are incomplete (they are ambiguous about whether a delivery obligation exists), the regulator has yet to rule on the resource plan, and the dispute is split across arbitration, courts and the commission. Customer-funded infrastructure creates hold-up risk on both sides, and hard deadlines are the utility's tool for screening out speculative load.",
+   "stakeholders": [
+    {
+     "name": "Tract / Reno Power",
+     "stake": "Wants to keep its queue position and phase 2 without sinking $1B into infrastructure absent a firm commitment to deliver 2.025 GW."
+    },
+    {
+     "name": "NV Energy",
+     "stake": "Wants enforceable milestones that filter speculative load and protect its planning, and wants to avoid a binding delivery obligation it disputes."
+    },
+    {
+     "name": "Public Utilities Commission of Nevada",
+     "stake": "Must rule on the resource plan and related cases, and in doing so implicitly decides how capacity is allocated among large loads."
+    },
+    {
+     "name": "Other ratepayers and queued developers",
+     "stake": "Exposed to stranded-cost risk if infrastructure is built for load that never arrives, and gain capacity if Tract's place in line lapses."
+    },
+    {
+     "name": "Local press and transparency groups (incl. This Is Reno)",
+     "stake": "Are asking the court to unseal records to make the contract terms public."
+    }
+   ],
+   "hints": [
+    "Read the case as a hold-up and incomplete-contracts problem: compare it with milestone-and-deposit rules in generator interconnection queues, which exist to deter speculative positions.",
+    "Puzzle: a deadline that forces commitment before the regulator rules on the resource plan shifts option value from the developer to the utility. A real-options lens can show who should hold that option.",
+    "Track whether deadline enforcement leads developers to drop out of the queue or to move projects to other states."
+   ],
+   "data_leads": "PUCN dockets on NV Energy's integrated resource plan and large-customer agreements; EIA-861 for NV Energy sales and customers; LBNL Queued Up for regional interconnection context; Nevada court filings, if unsealed.",
+   "keywords": [
+    "interconnection queues",
+    "data center electricity demand",
+    "capacity investment under uncertainty",
+    "litigation risk",
+    "long-term supply contracts"
+   ],
+   "dataset_candidates": [
+    "Nevada Supreme Court and Washoe District Court case dockets"
+   ],
+   "datasets": [
+    "state_puc",
+    "eia861"
+   ],
+   "related": [
+    {
+     "title": "Pricing and Capacity Allocation for Shared Services",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/msom.2016.0606",
+     "cites": 35,
+     "why": "Models pricing and capacity allocation for a provider serving distinct customer classes, a stylized parallel to a utility rationing capacity between large-load developers and other customers."
+    },
+    {
+     "title": "Strategic Timing and Dynamic Pricing for Online Resource Allocation",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3756",
+     "cites": 36,
+     "why": "Studies how timing and pricing can manage demand-capacity imbalances when customers are strategic and capacity cannot be transferred, which mirrors milestone deadlines in power queues."
+    }
+   ],
+   "url": "https://thisisreno.com/2026/12/nevada-supreme-court-tract-nv-energy/",
+   "follows": [],
+   "source": "This Is Reno",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 32,
+   "headline": "Ohio PUCO approves AES Ohio data center tariff and orders FirstEnergy to adopt one with 85% minimum-demand charges",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.mahoningmatters.com/news/state/article318701401.html",
+   "summary": "In a vote reported as Dec. 16, 2026, the Public Utilities Commission of Ohio (PUCO) approved a data center tariff for AES Ohio within a rate-case settlement and ordered FirstEnergy's three northern Ohio utilities to adopt one. FirstEnergy's tariff requires collateral and payment for at least 85% of forecast demand. Contracts run a 4-year ramp-up plus 10 years of service, with a single exit point 7 years after ramp-up that costs 3 years of minimum charges. AES Ohio's settlement creates a data center customer class that pays for all infrastructure built to serve it, and new rates start Jan. 1, 2027.",
+   "background": "AEP Ohio had the state's first data center tariff. Duke Energy Ohio filed one in July and is still awaiting a decision. Ohio House Bill 176, which directs each utility to file a data center tariff within 60 days, reportedly went to Gov. DeWine on Dec. 17; whether he has signed it is unconfirmed. The unopposed AES settlement sets rates through 2029, cuts the allowed return on equity to 9.50% from 9.999%, and starts a separate power-buying process for data centers on June 1, 2027. An unverified secondary source lists a $622.5M revenue requirement for 2027.",
+   "problem": "Utilities and regulators need to stop other ratepayers from carrying the cost of infrastructure built for data center load that may be overforecast or may never arrive. Minimum-take charges, collateral and exit fees shift that risk onto developers, but they may also deter or relocate projects. Under FirstEnergy's terms, data centers pay the actual cost of the transmission upgrades they need plus a reasonable share of existing transmission costs, so the cost-allocation rule is contested on both sides.",
+   "where_why": "The friction is at retail tariff design and cost allocation. Developers know more than the utility about whether their load will materialize, and speculative requests inflate forecasts, so lumpy, long-lived grid investment carries stranded-cost risk. Take-or-pay terms act as a screening device. Because each utility gets its own version, design varies across Ohio's service territories and against other states.",
+   "stakeholders": [
+    {
+     "name": "Data center developers",
+     "stake": "Want access to power at predictable cost, and face collateral requirements, 85% minimum charges and costly exit."
+    },
+    {
+     "name": "FirstEnergy, AES Ohio, AEP Ohio and Duke Energy Ohio",
+     "stake": "Want to recover grid investment and limit stranded assets. AES Ohio accepted a lower return on equity in its settlement."
+    },
+    {
+     "name": "Ohio Consumers' Counsel and residential ratepayers",
+     "stake": "Want data centers to pay for the upgrades they trigger and a fair share of existing transmission costs."
+    },
+    {
+     "name": "PUCO and the Ohio legislature",
+     "stake": "Want to balance economic development against ratepayer protection, with HB 176 possibly mandating tariffs for every utility."
+    }
+   ],
+   "hints": [
+    "Ohio's staggered rollout (AEP first, then AES and FirstEnergy, with Duke pending) invites a within-state staggered comparison of how large-load requests and siting respond across service territories.",
+    "An 85% take-or-pay floor is a screening contract. Mechanism-design or newsvendor-style models can show which minimum-take level separates firm load from speculative load.",
+    "Compare Ohio's terms with large-load rules in other states, such as Texas (ERCOT) and Nevada, to see how contract length, collateral and exit fees differ."
+   ],
+   "data_leads": "PUCO dockets and tariff filings (AEP, AES, FirstEnergy, Duke); PJM load forecasts and capacity auction results; EIA-861 utility sales by territory; ERCOT large-load reports for comparison.",
+   "keywords": [
+    "large-load tariffs",
+    "collateral requirements",
+    "cost pass-through",
+    "data center electricity demand",
+    "facility siting"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "pjm_data"
+   ],
+   "related": [
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 49,
+     "why": "Analyzes how utility tariff structures allocate costs among customer types and how regulation responds, a framework that carries over from rooftop solar to large-load data center tariffs."
+    },
+    {
+     "title": "A Deep Demand Response Program for Local Electricity Systems",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251363654",
+     "cites": 5,
+     "why": "Models retail price design for local utilities with flexible demand, relevant if data center tariffs later add demand-response or interruptibility terms."
+    }
+   ],
+   "url": "https://www.mahoningmatters.com/news/state/article318701401.html",
+   "follows": [],
+   "source": "Mahoning Matters",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 5,
+   "headline": "China threatens 'decisive countermeasures' as Trump says he will sign unanimously passed chip export-control bill",
+   "theme": "Trade & Industrial Policy",
+   "original_url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+   "summary": "China's Ministry of Commerce said a US export-control bill covering chips and chipmaking equipment would, 'if implemented,' 'inevitably cause massive disruptions and chaos in global production and supply chains.' Beijing promised to retaliate. The bill (Senate bill S.6088, 119th Congress) passed Congress unanimously; Trump told NBC News he would sign it while noting it 'can cause lots of problems,' but he had not signed as of Christmas evening 2026. Reuters reported that China was considering cutting off exports altogether, on the same day the two countries signed a six-month extension of their trade truce.",
+   "background": "Outlets give the bill's title differently ('Export Control Modernisation Act' vs. 'Export Controls Modernization Act'); congress.gov has the official version. Reported provisions such as stricter licensing, end-use tracking and tool controls, and a reported ASML warning, come only from a low-quality aggregator and are unconfirmed. The threat overlaps a freshly extended trade truce.",
+   "problem": "A legislated, unanimous tightening of semiconductor export controls invites retaliation that could hit inputs flowing the other way, such as an export cutoff. Firms must decide on inventory, supplier qualification and customer allocation while unsure about signing, implementation details and how China will respond.",
+   "where_why": "The risk sits upstream, in chips and chipmaking equipment flowing to China, and in Chinese exports that could be curtailed in return. The friction is geopolitical policy uncertainty layered on highly concentrated supply chains. Because a law is harder to reverse than executive action, the shift may be durable. That conflicts with the short-horizon truce, leaving firms with mixed signals.",
+   "stakeholders": [
+    {
+     "name": "US chip and chipmaking equipment firms",
+     "stake": "Risk losing Chinese revenue and facing compliance costs, and need clarity on licensing."
+    },
+    {
+     "name": "China's Ministry of Commerce and Chinese industry",
+     "stake": "Want access to advanced chips and tools, and are threatening countermeasures including an export cutoff."
+    },
+    {
+     "name": "Downstream manufacturers globally",
+     "stake": "Exposed to disruption of inputs that China might restrict."
+    },
+    {
+     "name": "US Congress and the White House",
+     "stake": "Want to tighten technology controls while preserving the six-month trade truce."
+    }
+   ],
+   "hints": [
+    "Event-study lens: unanimous passage, Trump's NBC statement, signing and the Chinese response are distinct dates for testing whether supplier stock reactions vary with China exposure.",
+    "Watch for pre-buy behavior and trade diversion through third countries in monthly HS-code trade flows for chips and equipment.",
+    "Puzzle: a truce extension and an escalation on the same day. How do firms weigh conflicting policy signals in inventory and sourcing decisions?"
+   ],
+   "data_leads": "Census USA Trade Online and UN Comtrade (HS 8486, 8541/8542); SEC 10-K risk factors and 8-Ks of chip and equipment firms; earnings call transcripts mentioning S.6088; Federal Register for implementing rules.",
+   "keywords": [
+    "export controls",
+    "pre-buy behavior",
+    "trade diversion",
+    "supplier concentration",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "congress.gov S.6088 (119th Congress) legislative record"
+   ],
+   "datasets": [
+    "census_trade",
+    "sec_edgar"
+   ],
+   "related": [
+    {
+     "title": "Impact of the U.S.–China trade war on the operating performance of U.S. firms: The role of outsourcing and supply base complexity",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1225",
+     "cites": 231,
+     "why": "Estimates how US-China tariff frictions affected the operating performance of US firms depending on outsourcing and supply-base complexity, a template for studying export-control shocks."
+    },
+    {
+     "title": "Global operations and supply‐chain management under the political economy",
+     "journal": "Journal of Operations Management",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/joom.1232",
+     "cites": 51,
+     "why": "Frames global supply chain management under political economy forces, useful theory for how firms respond to state-driven technology decoupling."
+    }
+   ],
+   "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+   "follows": [
+    {
+     "id": "2026-12-23#5",
+     "label": "Dec 23 · Congress passes Export Controls Modernization Act tightening AI chip exports; bi"
+    }
+   ],
+   "source": "South China Morning Post",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 84,
+   "headline": "Taiwan's ban on feeding food waste to pigs takes effect Jan. 1, 2027, rerouting about 451 tonnes per day",
+   "theme": "Circular Economy",
+   "original_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870126",
+   "summary": "Taiwan's Ministry of Agriculture confirmed that the ban on feeding food waste to pigs starts as scheduled, by our reading on Jan. 1, 2027. Fines are NT$500,000 each for transporting kitchen waste to pig farms and for feeding it to pigs, so doing both as a first offense costs NT$1 million (US$30,264). Of 435 farms that used food waste, 192 stopped in the subsidized first stage. In the second stage, 205 are willing, 28 are undecided and 7 have suspended operations. About 451 of the 1,709 tonnes per day of food waste generated this year went to pig feed and must now be handled through other reuse routes.",
+   "background": "The Cabinet approved the ban on Dec. 4, 2025, after Taiwan's first confirmed African swine fever case in October 2025. Food waste fell about 19% from 2,115 tonnes per day in 2024. Reuse capacity is about 1,736 tonnes per day (1,431 at public facilities and 305 at private ones), projected to grow from 1,857 in early 2027 to 3,044 by the end of 2028. Diverted volume is concentrated in Taichung, then Taoyuan, New Taipei and Taipei. Taiwan still aims to ban food waste from incinerators and landfills by 2028.",
+   "problem": "A biosecurity-driven ban removes a long-established reuse route overnight. If only public facilities are used, about 278 tonnes per day (around 100,000 tonnes a year) would go to incinerators, which is 3.67% of incineration capacity, under the 10% cap, with dioxin testing to be added. The policy trades disease risk against waste-hierarchy goals, and its success depends on farm compliance and on whether capacity can be built out as projected.",
+   "where_why": "The pinch point is reverse logistics and processing capacity for food waste. Nationally, capacity looks adequate, but waste is geographically concentrated, so regional mismatches and transport costs matter. Pig farms must change their feed supply, which raises costs, so subsidies and inspections are the compliance levers. The policy pits a biosecurity externality against a circular economy objective.",
+   "stakeholders": [
+    {
+     "name": "Pig farmers (435 that used food waste)",
+     "stake": "Face higher feed costs and possible exit. Some depend on subsidies, and 28 are still undecided."
+    },
+    {
+     "name": "Ministry of Agriculture",
+     "stake": "Wants to eliminate the risk of African swine fever spreading through food waste, enforcing with fines and inspections."
+    },
+    {
+     "name": "Environmental Management Administration and local governments",
+     "stake": "Must absorb 451 tonnes per day through composting, biogas or incineration while keeping the 2028 zero-incineration and zero-landfill goal."
+    },
+    {
+     "name": "Private waste processors",
+     "stake": "Gain new feedstock and an investment opportunity as capacity expands toward 3,044 tonnes per day."
+    }
+   ],
+   "hints": [
+    "Natural experiment: an abrupt removal of one reuse channel. Track how flows shift to composting, biogas and incineration across cities with different exposure (Taichung versus others).",
+    "Facility-location and capacity-expansion models with regional imbalance: national capacity looks adequate, but is it in the right place?",
+    "Compare with other countries' swill-feeding bans after ASF or foot-and-mouth disease outbreaks to see how farm exit and waste-channel substitution played out."
+   ],
+   "data_leads": "Taiwan Environmental Management Administration municipal food-waste statistics by city; Ministry of Agriculture livestock census and subsidy records; EPA MSW food-waste figures as a US comparison.",
+   "keywords": [
+    "food waste valorization",
+    "biosecurity risk",
+    "reverse logistics",
+    "landfill diversion",
+    "regulatory enforcement"
+   ],
+   "dataset_candidates": [
+    "Taiwan Environmental Management Administration food waste recycling statistics",
+    "Taiwan Ministry of Agriculture hog census"
+   ],
+   "datasets": [
+    "epa_msw"
+   ],
+   "related": [
+    {
+     "title": "LOOKING FORWARD, PUSHING BACK AND PEERING SIDEWAYS: ANALYZING THE SUSTAINABILITY OF INDUSTRIAL SYMBIOSIS",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2009,
+     "url": "https://doi.org/10.1111/j.1745-493x.2009.03174.x",
+     "cites": 199,
+     "why": "Contrasts industrial symbiosis (byproduct reuse such as food waste as feed) with conventional supply chains, which helps frame what is lost when a reuse link is severed."
+    }
+   ],
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870126",
+   "follows": [],
+   "source": "Taipei Times",
+   "date": "Dec 25"
+  },
+  {
+   "candidate_id": 73,
+   "headline": "Korean battery makers retool US EV battery lines for grid storage as AI power demand rises",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.koreatimes.co.kr/business/tech-science/20261224/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges",
+   "summary": "Korean battery makers are pushing for US orders for energy storage systems (ESS, large grid batteries) and shifting US capacity toward lithium iron phosphate (LFP) chemistry. Samsung SDI reports more than 120 GWh of ESS orders this year and has started shipping US-made ESS products from its StarPlus Energy plant in Indiana. SK On has about 13 GWh toward a 20+ GWh target and is converting Georgia EV lines to LFP. LG Energy Solution targets more than 90 GWh of new orders and over 70 GWh of North American ESS capacity by end-2027. The EIA projects US power-sector battery storage rising 42.7%, from 64.9 GW to 92.6 GW by end-2027.",
+   "background": "Korea Times cites power demand from AI data centers and renewables as the driver. Notable deals include Samsung SDI's 16 GWh LFP deal with Jupiter Power (November), SK On's 9 GWh LFP deal with NeoVolta Power (August), and LG Energy Solution's first direct ESS supply deal with an unnamed global tech company in Q3. Moving to ESS lets the firms use underused EV battery plants. The coverage came from search-result text only, and the Samsung SDI figures do not reconcile: about 60 GWh through October plus 16 GWh falls well short of 120 GWh.",
+   "problem": "EV demand has left US battery plants underused, so firms are repurposing nickel-based EV lines to make LFP ESS cells. That conversion means retooling, a chemistry shift and new customers such as storage developers and tech firms. The bet is that ESS demand tied to AI and renewables is durable enough to justify the conversions.",
+   "where_why": "The friction is on the capacity side of battery manufacturing. Investment sized for EV demand is now mismatched with the market, and the companies are redeploying it into a different product and chemistry. Demand uncertainty in both EVs and AI-driven storage raises the value of flexible lines. Supply of LFP-specific inputs and competition from Chinese incumbents also shape the decision.",
+   "stakeholders": [
+    {
+     "name": "Samsung SDI, SK On, LG Energy Solution",
+     "stake": "Want to fill underused US plants and win share in US storage, and risk losses on conversion capex if demand falls short."
+    },
+    {
+     "name": "US storage developers (e.g., Jupiter Power, NeoVolta)",
+     "stake": "Want domestic LFP supply at volume."
+    },
+    {
+     "name": "Tech companies and data center operators",
+     "stake": "Want firm storage capacity to support AI power needs, with LG Energy Solution signing at least one direct deal."
+    },
+    {
+     "name": "Grid operators and utilities",
+     "stake": "Rely on storage growth (EIA projects +42.7% by end-2027) for reliability."
+    }
+   ],
+   "hints": [
+    "Process-flexibility lens: when is converting dedicated EV lines to ESS worth it, versus building new LFP capacity?",
+    "Compare across firms. Samsung SDI ships from a joint-venture plant, SK On converts lines and LG Energy Solution builds dedicated capacity: different hedges against the same demand uncertainty.",
+    "Link order announcements to EIA-860 planned storage additions to test whether AI-region demand actually drives procurement."
+   ],
+   "data_leads": "EIA-860 (planned and operating battery storage by site); company earnings call transcripts and DART/SEC disclosures for order volumes; LBNL Queued Up for storage in interconnection queues; BNEF/Benchmark (commercial) for cell supply.",
+   "keywords": [
+    "battery storage",
+    "battery chemistry shift",
+    "capacity utilization",
+    "data center electricity demand",
+    "capacity investment under uncertainty"
+   ],
+   "dataset_candidates": [
+    "Korea DART corporate disclosure filings"
+   ],
+   "datasets": [
+    "eia860",
+    "call_transcripts"
+   ],
+   "related": [
+    {
+     "title": "Measuring the Impact of Increased Product Substitution on Pricing and Capacity Decisions Under Linear Demand Models",
+     "journal": "Production and Operations Management",
+     "year": 2009,
+     "url": "https://doi.org/10.1111/j.1937-5956.2009.01001.x",
+     "cites": 168,
+     "why": "Models the optimal mix of flexible versus dedicated capacity under product substitution, relevant to converting EV lines for ESS production."
+    },
+    {
+     "title": "Pricing and Production Flexibility: An Empirical Analysis of the U.S. Automotive Industry",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1287/msom.2015.0534",
+     "cites": 56,
+     "why": "Empirically links production mix flexibility to firms' ability to match supply and demand in the US auto industry, a template for battery line conversions."
+    }
+   ],
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261224/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges",
+   "follows": [],
+   "source": "The Korea Times",
+   "date": "Dec 25"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "The Nevada fight, Ohio's tariffs and the Korean storage push are three views of one risk-allocation problem: who carries the cost when AI load forecasts prove wrong. Nevada uses hard milestone deadlines, Ohio uses take-or-pay minimums and collateral, and battery makers are converting stranded EV capacity on the assumption that storage demand will hold. Comparing how each mechanism shifts forecast risk onto developers, ratepayers or manufacturers could reveal which screening tools actually separate firm load from speculative load.",
+ "also": [
+  {
+   "title": "Caribbean Imports Face a $3.6 Billion Warning as Global Shipping Climate Talks Stretch Into 2027",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSd0taLXROSFJqZkhaT3JzUXZQMUFZdWxhYm9vbU9Md04wcXZsVnRLSWMxbGNscFYxT0wyQXZhYTBMM0g1czFER1ZZYjJWempGdnpvaDhoLTNyOFc3b1Y2VXFONThnSWh6bExMdUtkLWVNT1lZOExieGp4UWh5ZHc?oc=5",
+   "source": "Latin Times",
+   "theme": "Logistics Decarbonization"
+  },
+  {
+   "title": "Japan’s Pharmaceutical Industry Unites Against Cyber Threats to Protect Medicine Supply",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RNTFmMG5EYjg2NUFUSlhNLWhVNW1KNkFLcVJHVFR5bHg4dnRDb1BoSVFVaGxzQm41S3pDd0RPeG1qQzg4aUpqdVdmNzdKY2kyVnJXTkphZ3F0a0ZDVHRKUkpPaFRQckY0ZVBTdQ?oc=5",
+   "source": "Oncodaily",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Christmas food waste boosts Denmark’s biogas production by up to 60%",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0ZWdEJlVUVvMm9WSnBJYmFUNTlRS2FZYUM5VGk0RUppVmptMTNBYjNNYlU1VVRUVUFHTnRyQS1IZC0zLVlzakNvN1hWRW1DSDBJckdHLV9hemJXNWZDVnUzTXc4d1VFVF9ISWVQSkJOaUg1dHV2SktCV1R0MDhzX3JHSlQwajRnMW9Pb2pOVGx1Z3Rfb0tyWmZB?oc=5",
+   "source": "BioEnergy Times",
+   "theme": "Sustainable Operations"
+  },
+  {
+   "title": "AI Data Centers Push US Power Demand Growth to 3%, Triggering Grid Investment Wave",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
+   "source": "BigGo Finance",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "J&K Chief Secretary Directs Departments To Fast-Track Circular Economy Policy, Sets 2035 Targets For Zero Landfills",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdjdSWk8tek9JLXhydmk5VEowWUhieFJnWGZSYlJoRW10UndQclhNUi1yTU1TNlVSN1Zpd2pxNzhmRnNHRFBvTFlWTE5ESmQ2c2NNQUdEeW5aYWVEUUVhN0RrcFNXZGxfWk5fR1RkLUZYanMwNnVnTlloemtNUjhzenY1QVJKSzNYeUU0VWFFbU45SWpTYTVCTlNqd3VETlhDVGRRTDlJQzQ0aEJwbkd2SXpEVFFGV0laZjdENUVBMTVxLVN5UW9JSkZyZWdQcFpEaTJuMXhVaHRZWVk?oc=5",
+   "source": "The Global Kashmir",
+   "theme": "Circular Economy"
+  }
+ ]
+}
