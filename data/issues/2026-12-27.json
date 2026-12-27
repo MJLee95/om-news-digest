@@ -1,0 +1,361 @@
+{
+ "intro": "Today's issue covers the full collapse of low-cost parcel carrier UniUni after it stranded more than 1 million U.S. shipments, and China's large build-out of SF6 production capacity. It also looks at updated projections for US data-center power and water use, Japan's state-funded push into deep-sea rare earths, and DHL doubling a sustainable aviation fuel (SAF) offtake from a plant that has not been built yet.",
+ "items": [
+  {
+   "candidate_id": 4,
+   "headline": "UniUni shuts down in Canada a week after its U.S. exit, completing the parcel carrier's collapse",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "summary": "Vancouver-based last-mile carrier UniUni appears to have stopped delivering parcels in Canada. An e-commerce shipping platform source said last-mile delivery stopped at 5 p.m. on a Wednesday, and a shipper's bulk drop-off was turned away at a UniUni hub. The Canadian network handled about 140,000 packages a day, roughly one-seventh of the U.S. operation. On Dec. 16 UniUni stopped accepting new U.S. shipments, and that became a full U.S. shutdown that stranded more than 1 million shipments. On Dec. 18 the Supreme Court of British Columbia placed the company in receivership after it failed to repay a $30 million Royal Bank of Canada loan.",
+   "background": "UniUni grew as a low-cost last-mile option for e-commerce shippers. It had forecast $1 billion in revenue this year, up from $113 million in 2023, and lost $118 million in 2025 (FreightWaves does not say whether these are U.S. or Canadian dollars). RBC's petition put headcount at about 547 employees, down 34% from 827 in October. FTI Consulting Canada is the receiver, and the court order lets it run the business or shut down all or part of it. FreightWaves says the company ran out of money because it could not raise new financing while demand for its service was shrinking. Separately, parcel carrier Gofo has been designated to deliver abandoned UniUni parcels for retailers that agree to pay for the salvage service.",
+   "problem": "A carrier failing during peak season leaves shippers with parcels stuck in a network they no longer have access to. Retailers that chose UniUni for low rates now face recovery fees, delayed orders and unhappy customers. The shutdown also passes volume abruptly to competing carriers at the moment their capacity is tightest. The company has made no announcement, FTI declined to comment, and the exact Canadian shutdown date is unconfirmed: 'Wednesday' is probably Dec. 23, but earlier reports said UniUni was still operating in Canada that day.",
+   "where_why": "The failure sits at the last-mile carrier link of e-commerce fulfillment. Price-driven carrier selection concentrated volume with a thinly capitalized provider. Shippers could see rates and service levels but little of the carrier's financial health, which is an information asymmetry. Once financing dried up, the firm lacked the liquidity to keep running long enough to wind down in an orderly way. Peak-season timing magnified the damage, because there was little slack capacity for rerouting.",
+   "stakeholders": [
+    {
+     "name": "E-commerce shippers and retailers",
+     "stake": "Stranded inventory, customer-service costs, salvage fees and the need to switch carriers mid-peak."
+    },
+    {
+     "name": "Royal Bank of Canada and other creditors",
+     "stake": "Recovering the $30 million loan and other claims through receivership."
+    },
+    {
+     "name": "FTI Consulting Canada (receiver)",
+     "stake": "Deciding whether to keep any part of the business running or liquidate it."
+    },
+    {
+     "name": "Gofo and other parcel carriers",
+     "stake": "Picking up displaced volume and paid salvage work, within the limits of their peak-season capacity."
+    },
+    {
+     "name": "UniUni employees",
+     "stake": "Job losses; headcount had already fallen 34% since October."
+    }
+   ],
+   "hints": [
+    "Multi-carrier allocation models usually price delivery-time risk but not counterparty default risk. Consider what changes once carrier failure probability enters the model.",
+    "Compare the U.S. and Canadian wind-downs, a one-week gap at different scales, to see how much warning shippers had and how they used it.",
+    "The paid-salvage arrangement with Gofo is an unusual recovery market for stranded goods and worth noticing."
+   ],
+   "data_leads": "BC Supreme Court receivership filings and FTI Consulting Canada receiver reports; shipping-platform carrier-mix data; FreightWaves SONAR parcel and freight indicators (commercial).",
+   "keywords": [
+    "carrier vetting",
+    "cascading disruptions",
+    "middle-mile logistics",
+    "carrier insolvency",
+    "last-mile delivery"
+   ],
+   "dataset_candidates": [
+    "FTI Consulting Canada receivership case documents for Uni Express Inc."
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Contextual Stochastic Optimization for Omnichannel Multicourier Order Fulfillment Under Delivery Time Uncertainty",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1287/msom.2024.1328",
+     "cites": 19,
+     "why": "Models how an e-commerce firm chooses fulfillment centers and carriers under delivery-time uncertainty, a framework that could be extended to carrier failure risk."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "follows": [
+    {
+     "id": "2026-12-22#2",
+     "label": "Dec 22 · Parcel carrier UniUni halts U.S. pickups in peak season, stranding an estimated "
+    }
+   ],
+   "source": "FreightWaves",
+   "date": "Dec 26"
+  },
+  {
+   "candidate_id": 1,
+   "headline": "New Inner Mongolia plant expands China's capacity to make SF6, the most potent greenhouse gas",
+   "theme": "Sustainable Operations",
+   "original_url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+   "summary": "Inner Mongolia Kemeite Electronic Materials began producing sulfur hexafluoride (SF6) in September at an industrial park outside Hohhot. Phase one of the planned two-phase project has capacity for 12,000 metric tons a year. A trade publication says the plant also makes 2,500 tons of carbon tetrafluoride. Together with other new and proposed plants in Shandong and Fujian, this would nearly double China's SF6 production capacity.",
+   "background": "SF6 insulates high-voltage electrical equipment and is used more and more in chipmaking. Inside Climate News (ICN) says it traps 24,300 times more heat than CO2, pound for pound, and lasts about 1,000 years in the atmosphere. A local environmental impact report says the Kemeite plant is designed to make electronic-grade, high-purity SF6. It is the largest of three new or expanded SF6 plants that started up in China in the past year. Another expansion was recently approved in Shandong, and one in Fujian is seeking a permit. ICN located the site using AI, starting from a newspaper photo, and then verified it.",
+   "problem": "ICN gives worst-case figures that assume full capacity and that all gas eventually escapes. On that basis, the new plant alone would equal the yearly emissions of 68 million cars or 77 coal plants, and all existing, new and proposed Chinese capacity would reach nearly 1.2 billion t CO2e a year. Actual leakage was not covered in the part of the article that could be read. The extra supply may also drive SF6 producers in other countries out of business. That pits demand from grid build-out and chip supply chains against containment of a long-lived, high-warming gas.",
+   "where_why": "The problem arises at the production stage, and in leakage across the life of equipment, from manufacture through use to end-of-life recovery. Production capacity is being sited and permitted at the provincial level, while the climate harm is global and delayed. Leakage is diffuse and hard to monitor. Demand pull comes from semiconductors and high-voltage equipment, where substitutes are still limited.",
+   "stakeholders": [
+    {
+     "name": "Inner Mongolia Kemeite and other Chinese SF6 producers",
+     "stake": "Gaining share in electronic-grade fluorinated gas markets."
+    },
+    {
+     "name": "SF6 producers outside China",
+     "stake": "May be driven out of business by the extra low-cost supply."
+    },
+    {
+     "name": "Chipmakers and grid equipment makers",
+     "stake": "Secure, cheap supply of high-purity process and insulating gases."
+    },
+    {
+     "name": "Climate regulators and provincial permitting authorities",
+     "stake": "Weighing industrial growth against high-GWP emissions that are hard to monitor."
+    }
+   ],
+   "hints": [
+    "The gap between production capacity and actual leakage is the key unknown. Look at stock-and-flow or lifecycle leakage models for gases held in installed equipment.",
+    "This is a case of capacity racing under overcapacity, with possible exit by foreign producers. Compare it with other Chinese chemical capacity build-outs.",
+    "Detecting the plant with AI from public imagery points to remote sensing as a source of data on undisclosed industrial capacity."
+   ],
+   "data_leads": "Chinese provincial environmental impact assessment filings; EPA GHGRP Subpart DD (SF6 in electrical equipment) and Subpart I (electronics manufacturing) emissions; UN Comtrade trade flows for sulfur hexafluoride.",
+   "keywords": [
+    "capacity investment under uncertainty",
+    "facility siting",
+    "emissions monitoring",
+    "high-gwp gases",
+    "semiconductor supply chain"
+   ],
+   "dataset_candidates": [
+    "AGAGE atmospheric SF6 concentration measurements"
+   ],
+   "datasets": [
+    "epa_ghgrp",
+    "un_comtrade"
+   ],
+   "related": [],
+   "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+   "follows": [],
+   "source": "Inside Climate News",
+   "date": "Dec 27"
+  },
+  {
+   "candidate_id": 35,
+   "headline": "Research roundup: US data-center electricity could reach 9.5–15.3% of national demand by 2030, with water needs rising sharply",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://aa.com.tr/en/americas/rising-ai-demand-drives-up-us-data-centers-electricity-water-needs/4171765",
+   "summary": "An Anadolu roundup compiles recent estimates. Lawrence Berkeley National Laboratory (LBNL) says US data centers used 192 TWh in 2024, 4.7% of US electricity, and projects 649 TWh (11.8%) by 2030, within a scenario range of 521–843 TWh. Goldman Sachs expects US data-center power capacity to add 18 GW in 2026 and 28 GW in 2027, reaching 92 GW, then add 52 GW in 2028, mostly in Virginia and Texas. A December Center for Strategic and International Studies (CSIS) study says data centers used 66 billion liters of water directly for cooling in 2023, and indirect water use from electricity generation was about 12 times that.",
+   "background": "This compiles existing research rather than reporting new data. Facilities are getting larger: Goldman says the average facility grows from 16 MW in 2020 to a projected 31 MW in 2026 and 49 MW in 2028. LBNL puts direct plus indirect water use at 866 billion liters in 2023. Projections include total water withdrawals of 4.2–6.6 trillion liters by 2027. By 2030, data centers may need 2.64–5.49 billion liters a day of extra water capacity, requiring $7–58 billion in new infrastructure. The US already has a $91 billion funding gap for maintaining existing water infrastructure.",
+   "problem": "Electricity and water planners must build for demand that spans a wide scenario range: about 320 TWh separates the low and high 2030 cases. Water stress is concentrated locally: planned data centers could use 18% of Phoenix's yearly water budget and could account for 9% of Texas's water use by 2040. Cooling choices trade direct water use against electricity, and electricity itself carries a large indirect water footprint.",
+   "where_why": "The pressure falls where large loads connect to regional grids and municipal water systems, especially in Virginia, Texas and Arizona. The core friction is uncertainty. Developers' timelines and the facilities they actually build may differ from announced plans, while utility and water infrastructure has long lead times and its cost is shared with other ratepayers.",
+   "stakeholders": [
+    {
+     "name": "Data-center developers and hyperscalers",
+     "stake": "Fast access to power and water at sites with large capacity."
+    },
+    {
+     "name": "Electric utilities and grid operators",
+     "stake": "Sizing generation and transmission without stranding assets if demand comes in at the low end."
+    },
+    {
+     "name": "Municipal water utilities (e.g., Phoenix, Texas)",
+     "stake": "Allocating scarce water and funding $7–58 billion of new infrastructure on top of an existing $91 billion gap."
+    },
+    {
+     "name": "Residential and industrial ratepayers",
+     "stake": "Cost pass-through and competition for constrained resources."
+    }
+   ],
+   "hints": [
+    "Treat electricity and water as joint constraints in a siting model. Indirect water use through the power mix can outweigh direct cooling water.",
+    "The wide range in LBNL's scenarios invites capacity-investment-under-uncertainty or real-options framing for utilities.",
+    "Rising average facility size (16→49 MW) may change how interconnection rules and large-load tariffs bind."
+   ],
+   "data_leads": "LBNL 2025 US Data Center Energy Usage Report; EIA-861 utility sales; ERCOT large-load interconnection reports; PJM load forecasts; USGS water-use data.",
+   "keywords": [
+    "data center electricity demand",
+    "load forecasting",
+    "facility siting",
+    "large-load tariffs",
+    "data center water use"
+   ],
+   "dataset_candidates": [
+    "LBNL United States Data Center Energy Usage Report (2025 update)",
+    "USGS National Water Use data"
+   ],
+   "datasets": [
+    "ercot_reports",
+    "eia861"
+   ],
+   "related": [
+    {
+     "title": "How Sustainable Is Big Data?",
+     "journal": "Production and Operations Management",
+     "year": 2018,
+     "url": "https://doi.org/10.1111/poms.12837",
+     "cites": 169,
+     "why": "An essay on the environmental costs of large-scale data use, an early OM framing for the resource footprint now being quantified for data centers."
+    },
+    {
+     "title": "Meeting Corporate Renewable Power Targets",
+     "journal": "Management Science",
+     "year": 2022,
+     "url": "https://doi.org/10.1287/mnsc.2022.4354",
+     "cites": 35,
+     "why": "Models how corporations procure power to meet renewable targets through virtual power purchase agreements (VPPAs), relevant to how data-center operators might source the power these projections imply."
+    }
+   ],
+   "url": "https://aa.com.tr/en/americas/rising-ai-demand-drives-up-us-data-centers-electricity-water-needs/4171765",
+   "follows": [],
+   "source": "Anadolu Ajansı",
+   "date": "Dec 26"
+  },
+  {
+   "candidate_id": 49,
+   "headline": "Japan commits ¥370 billion ($2.3 billion) over five years to deep-sea rare earth mud near Minamitori Island",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://borneobulletin.com.bn/japan-plans-usd2-3-billion-rare-earth-push-at-remote-pacific-island/",
+   "summary": "Japan plans to spend ¥370 billion (about $2.3 billion) through March 2032 to develop rare earth-rich seabed mud near Minamitori Island, about 1,900 km southeast of Tokyo. It targets commercial production from fiscal 2031 to reduce China's control over critical mineral supplies. The plan includes ¥20.52 billion approved by the cabinet for fiscal 2027. The project had received about ¥50 billion in cumulative funding from April 2018 through March 2027.",
+   "background": "In February 2026 the drill ship Chikyu raised sediment through a 5,569-meter pipe and recovered about 50 tonnes of mud over three days. The next test is in February 2027. A full system for extracting, shrinking and transporting the material is due to be demonstrated in fiscal 2030. JAMSTEC, Japan's marine science agency, expects to finish assessing whether commercial production is viable before the end of March 2028. A BigGo Finance report says Prime Minister Sanae Takaichi ordered the faster timeline.",
+   "problem": "The state is committing to a supply-diversification option whose economics are unproven. The 1.2 million tonne rare-earth oxide figure is a 2018 resource estimate, not a proven reserve. The costs of dewatering, processing and recovery at commercial scale are unknown, and the environmental effects of long-term extraction near 6,000 meters have not been ruled out. The open question is whether security of supply justifies paying a premium over Chinese supply.",
+   "where_why": "The project sits at the upstream extraction stage. The underlying friction is supplier concentration in China for rare earths, combined with technical and cost uncertainty. Private firms are unlikely to fund such a venture alone. Its value depends partly on hedging geopolitical disruption risk that market prices do not fully reflect.",
+   "stakeholders": [
+    {
+     "name": "Government of Japan",
+     "stake": "Lowering strategic dependence on China for critical minerals."
+    },
+    {
+     "name": "JAMSTEC and the engineering contractors",
+     "stake": "Proving the technical viability of extraction from 6,000 m by 2028–2030."
+    },
+    {
+     "name": "Japanese manufacturers that use rare earths",
+     "stake": "A diversified supply base, possibly at higher cost."
+    },
+    {
+     "name": "Chinese rare earth suppliers",
+     "stake": "Losing pricing power and market share if alternatives scale up."
+    }
+   ],
+   "hints": [
+    "Frame this as a real option in staged investment, with funding gates at the 2027 test, the 2028 viability assessment and the 2030 demonstration.",
+    "Compare it with other state-backed diversification moves (stockpiling, offtake guarantees, equity stakes) in terms of cost per unit of disruption risk reduced.",
+    "Watch for maladaptation: a costly domestic source could crowd out recycling or other diversification options."
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries (rare earths); UN Comtrade rare earth trade flows into Japan; JAMSTEC test reports; Japanese cabinet budget documents.",
+   "keywords": [
+    "supplier diversification",
+    "raw material security",
+    "industrial policy",
+    "strategic stockpiling",
+    "deep-sea mining"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usgs_minerals",
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Balancing Resilience and Efficiency: A Literature Review on Overcoming Supply Chain Disruptions",
+     "journal": "Production and Operations Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1177/10591478241302735",
+     "cites": 148,
+     "why": "Reviews the literature on trading off resilience against efficiency, the core tension in paying a premium for a non-China rare earth source."
+    },
+    {
+     "title": "Maladaptation in Supply Chains: The Unintended Consequences of Adaptive Actions Aimed at Enhancing Resilience",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1111/jscm.70031",
+     "cites": 2,
+     "why": "Examines how adaptive resilience actions can backfire, useful for assessing the downsides of a costly, environmentally uncertain diversification bet."
+    }
+   ],
+   "url": "https://borneobulletin.com.bn/japan-plans-usd2-3-billion-rare-earth-push-at-remote-pacific-island/",
+   "follows": [],
+   "source": "ClashReport",
+   "date": "Dec 27"
+  },
+  {
+   "candidate_id": 17,
+   "headline": "DHL Express doubles SAF offtake with SAF One to 500,000 tons from a planned Indian plant",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://esgnews.com/dhl-saf-one-agreement-india/",
+   "summary": "DHL Express expanded its ten-year sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF One to 500,000 metric tons, or 50,000 tons a year of unblended SAF, up from 25,000 tons a year (250,000 tons in total). The fuel is to come from a planned plant in Kakinada, Andhra Pradesh, with deliveries targeted from 2029. The companies estimate lifecycle savings of about 1.6 million t CO2e.",
+   "background": "An offtake agreement is a long-term commitment to buy a producer's output. Contracts like this often help new fuel plants get financed. Tata Projects is the engineering and construction contractor. SAF One's CEO said they look forward to starting construction, so the plant is not yet built. Coverage appeared around Dec. 22–23. The feedstock, price and original signing date were not in the available sources.",
+   "problem": "DHL is doubling its commitment to a supplier whose capacity does not yet exist, with first deliveries years away. That exposes it to risks of construction delay, cost overrun and output falling short. The firm must weigh locking in scarce SAF volume, which counts toward reducing emissions it reports, against counterparty and technology risk and an unknown price.",
+   "where_why": "The friction sits at the fuel procurement stage of air logistics. SAF supply is scarce and capital-intensive, so producers need committed offtake to finance plants. That shifts project-delivery risk onto buyers, while both quantity and the actual emissions reductions remain uncertain until production starts.",
+   "stakeholders": [
+    {
+     "name": "DHL Express",
+     "stake": "Securing SAF volume to meet its decarbonization goals while taking on the risk of a plant that is not yet built."
+    },
+    {
+     "name": "SAF One",
+     "stake": "Using doubled offtake to underpin financing and construction in Kakinada."
+    },
+    {
+     "name": "Tata Projects",
+     "stake": "Contract for engineering and construction."
+    },
+    {
+     "name": "DHL's shipping customers",
+     "stake": "Lower-emission air freight that counts toward their own Scope 3 targets, likely at a premium."
+    }
+   ],
+   "hints": [
+    "Look at long-term offtake contracts as a tool for financing capacity: who bears delivery risk, and how volume commitments affect the supplier's investment.",
+    "Doubling volume before construction starts is an interesting signal. Consider demand-signaling or supply-assurance motives.",
+    "Track how SAF purchases flow into the Scope 3 claims DHL's customers make, through book-and-claim or similar systems."
+   ],
+   "data_leads": "Deutsche Post DHL sustainability reports and CDP responses; SBTi target dashboard; ICAO and IATA SAF offtake trackers.",
+   "keywords": [
+    "long-term supply contracts",
+    "demand signaling",
+    "scope 3 disclosure",
+    "sustainable aviation fuel",
+    "offtake agreements"
+   ],
+   "dataset_candidates": [
+    "ICAO SAF offtake agreements tracker"
+   ],
+   "datasets": [
+    "cdp",
+    "sbti"
+   ],
+   "related": [
+    {
+     "title": "Organizing Buyer‐Side Scope 3 Governance: Sensemaking in Supply Network Decarbonization",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1111/jscm.70032",
+     "cites": 1,
+     "why": "Studies how buying firms organize governance to decarbonize supplier networks, relevant to DHL's customers relying on its SAF purchases for their Scope 3 emissions."
+    }
+   ],
+   "url": "https://esgnews.com/dhl-saf-one-agreement-india/",
+   "follows": [],
+   "source": "ESG News",
+   "date": "Dec 26"
+  }
+ ],
+ "papers": [],
+ "thread_to_pull": "Three of today's stories involve committing capital early to capacity whose real-world performance is uncertain. DHL is buying SAF from a plant that has not been built, Japan is funding rare earth extraction ahead of a 2028 viability check, and utilities must plan for data-center demand anywhere between 521 and 843 TWh. UniUni shows the opposite failure, where shippers' price-driven choices ignored the risk that the provider itself would fail. A common lens on who bears counterparty and capacity risk, and how contracts or staged commitments shift it, could connect these cases.",
+ "also": [
+  {
+   "title": "Colombia’s El Niño Drought Pushes Food Prices Up 60%",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUZGxpM0pRdGZoRHZvYmJFclRLbHNvUmJYMHNkYWFGS01rNTRid05rXzNVT0p0eE04U2NKcmFURU9COE84ZUhjSlVRejJneXUzWmZfZHhKeDJJQXN6bmM5U2Z2NkZKR19FY1hMRXZZRXg3Zw?oc=5",
+   "source": "ColombiaOne.com",
+   "theme": "Food & Agriculture"
+  },
+  {
+   "title": "Informal Recovery Shapes India’s Textile Waste and Plastics Losses",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUFPbHVCSXpqdExYT3RMUV9VUG5yc1ppNzhmbVZkZFp4S1FMZ0oyNnRxZnlDMkxmdWNWVm9iblBwTUw4NWI5RUlXZzlrcGNab2h6LXpXX0k4OXhNSXpoOTdZZzJSV2FOeTZxXzFPVXh6NGhZUVo4aXhoS2d3TnRLejZyOGhxMW1weGFRSGJyWmVPcTBN?oc=5",
+   "source": "Bioengineer.org",
+   "theme": "Circular Economy"
+  },
+  {
+   "title": "GCC reiterates concern over cross-border repercussions of EU sustainability and climate legislation | Gulf Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeE5YM1pkZDdfQklRTWpfVVdXc3N5bjZyaFM1SlRtRVhuZGtPeThlaGVTZFJLR0NnQUhRQS04RkU2Z3BQczVEckJ5elJDX0pFdzJnRW9rOEFzdG5Xc1NyaDZ5aXN2M2NfU0VFa1lZMktBdlZEUGl1R3ZrZVBSbkxESEdtbFNBQ2NSaGN2RzdwMFpEVUN3VUx0TllXajBBSml2SXBLZUI3V21ld3VIamNHdUJSajJaTF9BUU9LS2hqbmZzQVpLQThzOTdkZXpfVDRpRHVZckZoMkVDb3JHY2lSeG5B0gHnAUFVX3lxTFBWM3FpUHBBcDgzdUpiZjJKSzVKTmU5dUpsbC1ZV1lHcHBKQjVnTlY5dEpDTS1aSC05X28wX3NLT3VleWQ5YjlzVlJEVXNWMFlFaVZQLXJmMHcyRGZVaTB3NmgwejJySmp2VlpqOE1DOWhkUS1vQ2g4SnhyeVhqazRVdnM4ZGo1RXVJLVd3bXo5VGNwUlBZUGM4X1lBb2VNRVMxZG42TmhGY0xfU3RIS05WcFJBRkhpNjRRUWtRWGlDUWI1YjQ5Nnc1TUI2UWNHUkhFODdpdDhXbDJwXzY1YmY5MFlLM2Rfaw?oc=5",
+   "source": "Gulf Times",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Tokyo Residents Sue to Halt Data Center Construction",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXV0NXp3S3lBMWNwYzk0UUhDbWJTYnpJUmpnMnB2R3NIOGFDZ3dZRDdaemM1ekJKQXM2am5KREtQSGNIWGxjY20xc1p1aWY5Y2FyTE9QZV9aWlN6N3pXdXY2SlVVazN2U00yWVB3NV9iVUNjSjRLbzNXTENZWjVIRlpac3hNczhz?oc=5",
+   "source": "조선일보",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "President Prabowo Inaugurates EV Battery Plant, Begins Construction of HPAL Smelter",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdjNnbmxXMExudWRiN2FkYy1XNkFEN2pzd0JPa2FDT05hRGh3SDVDdlpDMmtYWmd3WFVYNWlvUWtxZ3hjMDhYZ1hsaEJQamhTdDVMS2V2ejkzUENiZ1ptU3JPXzFTNkdfa1lBVUVnWXZwblY5bDJhcmJJNXptb0FBSUJhVFV3ZFUycU5UaDlaX1JkVDFCckpucjJjWWZ4Rlo0MFpQZUVYUmpDWjA?oc=5",
+   "source": "Sekretariat Kabinet Republik Indonesia",
+   "theme": "Critical Minerals & Batteries"
+  }
+ ]
+}

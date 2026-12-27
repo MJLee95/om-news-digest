@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-22#2",
+ "created": "2026-12-27",
+ "updates": [
+  {
+   "date": "2026-12-27",
+   "items": [
+    "2026-12-22#2",
+    "2026-12-27#1"
+   ],
+   "note": "New thread. It was opened by FreightWaves reporting the Dec 16 U.S. pickup halt that stranded 1M+ packages, followed by its Dec 27 report that Canadian operations also stopped after the Dec 18 B.C. receivership."
+  }
+ ],
+ "history": [],
+ "brief": {
+  "title": "UniUni parcel carrier collapse during 2026 peak season",
+  "summary": "Low-cost last-mile carrier UniUni (Uni Express Inc.) halted U.S. pickups on Dec. 16, 2026. RBC then put it into receivership in British Columbia on Dec. 18, and its Canadian deliveries appear to have stopped about a week later. An estimated 1M+ holiday parcels are stuck in locked warehouses while receiver FTI Consulting decides whether to deliver them or sell the assets.",
+  "origin": "Uni Express Inc. was incorporated in British Columbia on Apr 29, 2019. One unverified analysis says it lost about $118M in 2025. It missed an Oct 9, 2026 deadline to repay its RBC credit facility. A planned SPAC merger was called off around Oct 20; the partner is unconfirmed. RBC kept lending at its own discretion while it explored a deal in which rival Gofo would take assignment of RBC's loans. That deal collapsed in early December because of litigation by investor Oakmount Holdings. On Dec 16 UniUni stopped accepting new U.S. shipments, citing strained driver capacity, and told RBC its directors would resign without more funding. The companies consented to enforcement on Dec 17. On Dec 18 Justice Coval of the B.C. Supreme Court appointed FTI Consulting Canada as receiver under BIA s.243(1).",
+  "causes": "The main driver was liquidity. RBC's petition says the debtors had no liquidity without further advances, and RBC refused to keep lending once the Gofo/RBC deal stalled. Every rescue route failed: the SPAC, the Gofo loan assignment and other restructuring efforts. UniUni ran a thin-margin discount-carrier model, competing on price for e-commerce volume such as Shein and Temu. Discount carriers handled about 10% of parcel volume in 2025. UniUni's public explanation of driver shortages appears secondary to its financial distress; that reading is the analyst's, not the courts'.",
+  "actors": [
+   {
+    "name": "UniUni (Uni Express Inc. and five subsidiaries)",
+    "role": "Collapsed last-mile carrier; the U.S. generated about 80% of revenue and Canada handled about 140k packages a day",
+    "stake": "It sought new funding or a buyer and has made no public comment; its operations and jobs are lost"
+   },
+   {
+    "name": "Royal Bank of Canada",
+    "role": "Secured lender that petitioned for receivership",
+    "stake": "Recovering about $28.2M plus about C$4M and accruing costs"
+   },
+   {
+    "name": "FTI Consulting Canada",
+    "role": "Court-appointed receiver empowered to run or close all or part of the business",
+    "stake": "Choosing between delivering stranded parcels and liquidating the assets"
+   },
+   {
+    "name": "Gofo",
+    "role": "U.S. rival carrier, failed acquirer of RBC's loans, and UniUni subcontractor",
+    "stake": "Capturing volume or assets; it reportedly offers to recover stranded packages (unconfirmed)"
+   },
+   {
+    "name": "Oakmount Holdings",
+    "role": "Investor whose lawsuit derailed the Gofo deal; the suit is now stayed",
+    "stake": "Its claims against UniUni, which UniUni disputes"
+   },
+   {
+    "name": "Shippers and platforms (Shipium, Ridge, Comfrt, Columbia, Shein)",
+    "role": "Customers with stranded orders: Shipium about 100k, Comfrt about 50k, Ridge about 30k",
+    "stake": "Getting parcels released, protecting holiday revenue and customer goodwill, and re-sourcing carrier capacity"
+   }
+  ],
+  "status": "UniUni is in receivership under FTI. U.S. operations are shut. Canadian delivery appears to have stopped around Dec 23, based on unnamed sources, with systems disconnected and staff reporting layoffs. More than 1M parcels may be stranded, an estimate rather than a verified count. Several questions remain open: whether FTI delivers in-network parcels or sells assets, whether a formal bankruptcy or a U.S. Chapter 15 filing follows, and the details of the SPAC and the Oakmount claim.",
+  "watch": [
+   "FTI receiver's reports and court documents posted on FTI's website (date TBD)",
+   "Any U.S. Chapter 15 recognition filing or formal bankruptcy",
+   "Whether Gofo or another carrier acquires assets or formally recovers stranded parcels",
+   "Shipper re-routing and carrier diversification announcements after peak season (early 2027)"
+  ],
+  "research": [
+   {
+    "question": "How do e-commerce shippers reallocate volume across carriers after a carrier failure, and do they shift durably toward incumbents (UPS, FedEx, USPS) or toward other discount carriers?",
+    "shock": "Dec 16, 2026 U.S. pickup halt and Dec 18 receivership",
+    "data": "Shipping-platform data (e.g., Shipium or other orchestration platforms), carrier volume indices, and shipper announcements"
+   },
+   {
+    "question": "What is the cost of supplier concentration on low-cost last-mile carriers during peak season? This could be estimated from delivery delays, refunds and review sentiment for exposed versus unexposed brands.",
+    "shock": "UniUni collapse during the 2026 holiday peak",
+    "data": "Brand customer reviews and social media, order-tracking data, and lists of exposed brands from news reports"
+   },
+   {
+    "question": "Can financial distress signals (missed loan maturity, failed SPAC) predict operational failure of logistics providers, and how should shippers build carrier-risk monitoring into contracts?",
+    "shock": "Oct 9 missed RBC maturity to Dec 16 halt: a roughly two-month warning window",
+    "data": "Court filings (RBC petition, receivership order), credit and lending records, and carrier performance data"
+   }
+  ]
+ },
+ "updated": "2026-12-27",
+ "items": [
+  "2026-12-22#2",
+  "2026-12-27#1"
+ ],
+ "sources": [
+  "https://proceedings.ca/insights/uniuni-parcel-delivery-company-placed-in-receivership",
+  "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+  "https://betakit.com/last-mile-delivery-company-uniuni-placed-into-receivership-after-stranding-packages-over-holidays/",
+  "https://www.ttnews.com/articles/uniuni-suspends-deliveries",
+  "https://www.provenprepcenter.com/blog/uniuni-gofo-peak-season-2026/",
+  "https://xindausa.com/en/news/article_8615373c-c599-4e34-9766-a6e1688b38bf",
+  "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+  "https://fourweekmba.com/uniuni-shutting-down-packages-stuck-lost-323000-a-day/",
+  "https://www.ktvu.com/news/abrupt-uniuni-shutdown-leaves-bay-area-holiday-gifts-stuck-fremont-warehouse"
+ ]
+}
