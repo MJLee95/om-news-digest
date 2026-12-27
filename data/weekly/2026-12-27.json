@@ -1,0 +1,242 @@
+{
+ "overview": "The week was dominated by the grid-capacity crunch from data-center load in PJM and the regulatory response. PJM warned of controlled outages, its market monitor called for a halt to new connections, and Ohio, Wisconsin/FERC, Nevada, New York and Virginia each moved to shift cost and risk onto large loads through tariffs, thresholds and carbon rules. A second thread was trade-policy whiplash: unanimous chip export controls, a same-day truce extension, IEEPA refunds and DOE grid-equipment reviews. Alongside these ran concentrated-supply and counterparty disruptions, from Hormuz and the Black Sea to Kachin rare earths and the UniUni carrier collapse.",
+ "patterns": [
+  {
+   "title": "Shifting large-load risk onto data centers through contract design",
+   "explanation": "Regulators and utilities converged on mechanisms that push forecast and stranded-asset risk onto data-center developers. These include 85% minimum-demand charges with collateral and exit fees (Ohio), customer-specific transmission billing (ATC/Microsoft), hard milestone deadlines (NV Energy/Tract), MW-threshold rules with lost subsidies (New York), carbon pricing on installed backup capacity (Virginia/RGGI) and proposed connection halts or self-supply rules (PJM). Together these are a fast-moving set of screening and take-or-pay contracts with staggered, jurisdiction-specific adoption, which is unusually good variation for empirical work on contract design under asymmetric demand information.",
+   "item_ids": [
+    "2026-12-26#2",
+    "2026-12-24#2",
+    "2026-12-26#1",
+    "2026-12-25#1",
+    "2026-12-21#2",
+    "2026-12-23#1",
+    "2026-12-22#3",
+    "2026-12-27#3"
+   ]
+  },
+  {
+   "title": "Anchor offtake to finance first-of-a-kind capacity, and how fragile it is",
+   "explanation": "Buyers are underwriting capacity that does not yet exist: Amazon's PPA plus SMR feasibility funding at Beaver Valley, DHL doubling SAF offtake from an unbuilt Indian plant, and Japan's state-funded staged bet on seabed rare earths. H&M's exit from its $600M Syre offtake shows that these incomplete contracts can unwind, which raises a researchable question: how much do announced offtakes actually de-risk project finance, and when do buyers exercise exit options?",
+   "item_ids": [
+    "2026-12-21#1",
+    "2026-12-27#5",
+    "2026-12-22#4",
+    "2026-12-27#4",
+    "2026-12-26#5"
+   ]
+  },
+  {
+   "title": "Dated policy deadlines and layered trade uncertainty",
+   "explanation": "Firms faced several policy shocks with known dates and uncertain outcomes. These include truce expiries rolled to July 10, 2027; a chip bill awaiting signature with a 150-day allied matching window; DOE's Aug. 26, 2026 grandfathering cutoff for grid equipment; CBP's 60-day CAPE refund deadline; black-mass export licensing; and a soft forced-labor listing that may or may not become a Withhold Release Order. Known deadlines with uncertain renewal are ideal for testing real-options and stochastic-inventory predictions about pre-buying and supplier diversification.",
+   "item_ids": [
+    "2026-12-24#1",
+    "2026-12-23#5",
+    "2026-12-26#3",
+    "2026-12-25#2",
+    "2026-12-22#1",
+    "2026-12-24#3",
+    "2026-12-24#5"
+   ]
+  },
+  {
+   "title": "Concentration and hidden-tier failures",
+   "explanation": "Disruptions this week came from single points of failure that buyers could not see well. Examples include chokepoints (Hormuz, the Black Sea corridor), a contested single-region rare earth source moving by one route to one processor, backward integration into African mines, copper and transformer bottlenecks shared by utilities and data centers, and a thinly capitalized last-mile carrier whose subcontractors were invisible to shippers. The common OM question is how information asymmetry about lower tiers or counterparty health interacts with price-driven sourcing.",
+   "item_ids": [
+    "2026-12-21#3",
+    "2026-12-23#4",
+    "2026-12-25#4",
+    "2026-12-25#3",
+    "2026-12-23#2",
+    "2026-12-22#2",
+    "2026-12-27#1"
+   ]
+  }
+ ],
+ "developing": [
+  {
+   "title": "PJM resource-adequacy crisis and governance fight",
+   "update": "PJM warned of controlled outages from summer 2027, and all 13 states plus D.C. filed a FERC complaint over its governance. After a 16.3 GW auction shortfall, the market monitor urged halting new data-center connections. Watch for PJM's formal response, the path at FERC (self-supply fast track versus a moratorium) and any curtailment-priority proposal for large loads.",
+   "item_ids": [
+    "2026-12-22#3",
+    "2026-12-23#1",
+    "2026-12-21#1"
+   ]
+  },
+  {
+   "title": "US chip export controls versus the US–China truce",
+   "update": "Congress passed S.6088 unanimously and Trump says he will sign. China threatens 'decisive countermeasures,' including an export cutoff, even as the Busan truce was extended to July 10, 2027. Watch the signing date, the details of China's retaliation (rare earths?) and the start of the 150-day MATCH window for allied toolmakers.",
+   "item_ids": [
+    "2026-12-23#5",
+    "2026-12-26#3",
+    "2026-12-24#1"
+   ]
+  },
+  {
+   "title": "UniUni collapse and stranded parcels",
+   "update": "UniUni went from a US pickup halt on Dec. 16 to BC receivership on Dec. 18 to an apparent Canadian shutdown, leaving more than 1M parcels stuck. FTI is the receiver and Gofo is doing paid salvage. Watch receiver reports for creditor treatment of physical inventory and for any shift by shipping platforms toward carrier financial vetting.",
+   "item_ids": [
+    "2026-12-22#2",
+    "2026-12-27#1"
+   ]
+  },
+  {
+   "title": "EUDR application for large and medium firms",
+   "update": "The EUDR is reportedly applicable from Dec. 30, 2026 for large and medium firms, with small firms in June 2027 and leather excluded, but the source may have been withdrawn, so confirm the date. Headlines point to soybean stockpiling and a palm-oil price premium. Watch EU versus non-EU destination shifts in commodity flows and smallholder exclusion.",
+   "item_ids": [
+    "2026-12-23#3"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Take-or-pay tariffs as screening devices for speculative data-center load",
+   "question": "Do large-load tariffs with minimum-demand charges, collateral and exit fees reduce the volume of speculative data-center interconnection requests, and how much load do they push to other territories, without reducing realized load?",
+   "why_now": "Ohio is rolling out data-center tariffs in stages across utility territories: AEP first, AES approved with rates from Jan. 1, 2027, FirstEnergy ordered with 85% minimums, and Duke pending. FERC has just approved customer-specific transmission billing (ATC/Microsoft), and Nevada enforced a hard milestone deadline. Together these give staggered, utility-level policy variation in a single RTO (PJM) under a common capacity-price shock.",
+   "data": "PUCO dockets and tariff filings (AEP, AES, FirstEnergy, Duke), including utility-reported large-load request pipelines; PJM load forecasts and capacity auction results; LBNL Queued Up; EIA-861 utility sales; FERC eLibrary for the ATC order and Microsoft testimony; PUCN dockets for NV Energy large-customer agreements.",
+   "identification": "Staggered difference-in-differences across Ohio service territories: pending requests (MW, count, withdrawal rates) before and after each tariff's effective date, with untreated PJM territories in neighboring states as controls. Complement with a newsvendor or screening model that predicts which minimum-take level separates firm load from speculative load. Main threat: tariff timing is endogenous, because utilities facing the most speculative requests adopt first. A further threat is that PJM-wide shocks (the 16.3 GW shortfall, outage warnings) coincide with adoption. Address these with pre-trends and by using the settlement and commission order dates, which are set by the rate-case calendar.",
+   "literature": "Builds on 'That's Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar' (tariff design and cross-subsidy) and 'Pricing and Capacity Allocation for Shared Services' (allocating scarce capacity). 'Capacity Investment with Demand Learning' frames the utility's build decision under forecast uncertainty, and 'Transmission Capacity Allocation in Zonal Electricity Markets' informs the zonal cost-allocation dimension.",
+   "item_ids": [
+    "2026-12-26#2",
+    "2026-12-24#2",
+    "2026-12-26#1",
+    "2026-12-23#1",
+    "2026-12-22#3"
+   ]
+  },
+  {
+   "title": "Known expiry dates and inventory hedging under US–China policy uncertainty",
+   "question": "Do US importers front-load imports before known trade-truce expiry dates, and does that front-loading shrink as renewals become expected? Do rare-earth-exposed product lines hedge differently from lines exposed only to tariffs?",
+   "why_now": "The truce has now rolled over several times (Nov 2025, the two-month pause, Jan 10, now July 10, 2027), giving a repeated sequence of anticipated deadlines. On the same day as the latest extension, a unanimous chip-control bill and Chinese export-cutoff threats added a conflicting escalation signal. IEEPA refunds (possibly $30B+, implementation expected in March) add a separate liquidity shock at staggered times across importers.",
+   "data": "Census USA Trade Online and USITC DataWeb monthly imports by HTS-10 and country; Panjiva bill-of-lading data for firm-level shipment timing; SEC 10-K/10-Q risk-factor text and disclosures of tariff refund receivables; CIT docket for Freestyle World to time refund eligibility.",
+   "identification": "Event-time design around each expiry date: compare import volumes and the lead time to deadline for HTS lines covered by the truce's tariff and rare-earth provisions against uncovered lines and against non-China origins. Test whether pre-deadline spikes decline with each successive renewal, as learning about the renewal hazard would predict. Main threat: confounding seasonality and simultaneous news. The January deadline coincides with Lunar New Year shipping patterns, and the chip bill landed on the same day as the extension. Use year-over-year differencing and lines not exposed to chip controls.",
+   "literature": "Extends 'Diversify or Concentrate? Supply Chain Responses to Policy Uncertainty' and 'Policy Uncertainty and Customer Concentration' to a setting with dated hazards. Uses data sources outlined in 'Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains'. 'A Robust Optimization Approach to Inventory Theory' offers a modeling benchmark, and 'Impact of the U.S.–China trade war on the operating performance of U.S. firms' provides firm-level outcome measures.",
+   "item_ids": [
+    "2026-12-24#1",
+    "2026-12-26#3",
+    "2026-12-23#5",
+    "2026-12-22#1"
+   ]
+  },
+  {
+   "title": "Regulatory MW thresholds and strategic sizing and siting of data centers",
+   "question": "Do MW-based regulatory thresholds lead developers to size proposed data centers just under the cutoff or to relocate across state lines? Examples are New York's 20 MW renewable and tax rules and 36 MW moratorium, and Virginia's proposed RGGI coverage for sites with at least 25 MW of aggregate backup generation. Does an aggregate-capacity threshold change the choice between backup and on-site generation?",
+   "why_now": "New York's law was just signed with thresholds that changed late in the legislative process (from 5/20 MW to 20/36 MW), which allows tests for anticipation. Virginia's proposal targets a documented fleet of about 14,000 generators (33.9 GW, plus 7.2 GW pending) ahead of the 2027 session. Average facility size has risen from 16 to 49 MW, so these thresholds now bind.",
+   "data": "NY PSC large-load dockets and NY Authorities Budget Office IDA project data; Virginia DEQ air permit records (generator counts, MW, pending applications); LBNL interconnection queues for NY versus PJM; EIA-860/923; RGGI allowance tracking for price effects if adopted.",
+   "identification": "A bunching estimator on the distribution of proposed project capacity around 20 MW and 36 MW, before versus after the bill's introduction and signing. Also a difference-in-differences comparing data-center permit or queue entries in NY and VA with neighboring non-RGGI or PJM states. Main threat: round-number engineering modules (e.g., standard 20 MW halls) may produce bunching unrelated to the law, and proposed capacity is self-reported and easy to relabel. Use pre-law distributions and other states' size distributions as the counterfactual.",
+   "literature": "Relates to 'Climate Policy Risk and Corporate Financial Decisions: Evidence from the NOx Budget Trading Program' on firm responses to newly imposed cap-and-trade coverage. Also relates to 'The Role of Industry Studies and Public Policies in Production and Operations Management' on policy-driven operational choices, and to 'The Hidden Impact of Prosumers and Its Fair Mitigation' on on-site generation and fairness of cost allocation.",
+   "item_ids": [
+    "2026-12-25#1",
+    "2026-12-21#2",
+    "2026-12-27#3"
+   ]
+  }
+ ],
+ "watch": [
+  "Dec. 30: EUDR reportedly applies to large and medium firms (confirm the date given doubts about the source); watch EU soy and palm stock and price data.",
+  "Jan. 1, 2027: Taiwan's ban on feeding food waste to pigs takes effect (451 t/day rerouted), and AES Ohio's data-center rate class begins.",
+  "Trump's signature on S.6088 and the specifics of China's countermeasures; PJM's and FERC's responses to the states' governance complaint and the monitor's connection-halt call.",
+  "Jan. 21: deadline for Huayou to make a firm offer for Andrada; mid-February: CBP's 60-day deadline to update CAPE for IEEPA refunds, with a possible DOJ appeal."
+ ],
+ "items": {
+  "2026-12-21#1": "Amazon signs 20-year PPA for all of Vistra's Beaver Valley nuclear plant and funds a 960 MW X-energy SMR feasibility study at the site",
+  "2026-12-21#2": "Virginia weighs requiring data centers to buy RGGI carbon allowances for 33.9 GW of backup generators",
+  "2026-12-21#3": "Hormuz crisis: Hapag-Lloyd's 2026 disclosures show weekly costs, stranded ships and Strait-avoiding reroutes",
+  "2026-12-22#1": "Trade court orders CBP to extend IEEPA tariff refunds to importers that never sued, potentially unlocking $30B+",
+  "2026-12-22#2": "Parcel carrier UniUni halts U.S. pickups in peak season, stranding an estimated 1M+ packages",
+  "2026-12-22#3": "PJM warns data-center load could force controlled outages from summer 2027 as all 13 states and D.C. file FERC complaint over its governance",
+  "2026-12-22#4": "H&M sells its stake in textile recycler Syre and terminates $600M recycled-polyester offtake deal",
+  "2026-12-22#5": "Dutch Supreme Court advisors back overturning court-imposed emissions-cut target for Shell",
+  "2026-12-23#1": "PJM's independent market monitor calls for halt to new data-center connections after 16.3 GW capacity shortfall",
+  "2026-12-23#2": "Johns Hopkins study projects US grid-equipment shortfall of up to ~30% by 2030, with copper running short in 2027",
+  "2026-12-23#3": "EU Deforestation Regulation set to apply to large and medium firms from Dec. 30, 2026 after two delays",
+  "2026-12-23#4": "Drone strikes on merchant ships near Romania escalate risk to the Black Sea grain corridor",
+  "2026-12-23#5": "Congress passes Export Controls Modernization Act tightening AI chip exports; bill awaits presidential decision",
+  "2026-12-24#1": "US and China extend the Busan trade truce six months, to July 10, 2027",
+  "2026-12-24#2": "FERC approves ATC plan to bill Microsoft directly for transmission serving its Mount Pleasant, Wis., data center",
+  "2026-12-24#3": "Unverified report: US export curbs on battery-recycling material extended to used lithium-ion batteries",
+  "2026-12-24#4": "Trump signs Congressional Review Act resolutions voiding waivers for California's at-berth and harbor craft emissions rules",
+  "2026-12-24#5": "Labor Department adds Taiwanese bicycles, electronics and textiles to its forced-labor goods list",
+  "2026-12-25#1": "New York law sets 70% renewable requirement for 20 MW+ data centers, ends their tax breaks and keeps a moratorium on 36 MW+ projects through 2027",
+  "2026-12-25#2": "DOE proposes case-by-case review of foreign-made grid equipment instead of blanket bans, leaving key details open",
+  "2026-12-25#3": "Huayou Cobalt unit in advanced talks to buy Namibian tin-tantalum-lithium miner Andrada for about $322M in cash",
+  "2026-12-25#4": "Kachin conflict and mine hazards keep Myanmar's heavy rare earth supply to China at risk",
+  "2026-12-25#5": "California declares emergency at overheating Chiquita Canyon Landfill, fast-tracks leachate handling and orders health study",
+  "2026-12-26#1": "Nevada Supreme Court refuses to pause NV Energy's Dec. 18 phase-2 contract deadline for data center developer Tract",
+  "2026-12-26#2": "Ohio PUCO approves AES Ohio data center tariff and orders FirstEnergy to adopt one with 85% minimum-demand charges",
+  "2026-12-26#3": "China threatens 'decisive countermeasures' as Trump says he will sign unanimously passed chip export-control bill",
+  "2026-12-26#4": "Taiwan's ban on feeding food waste to pigs takes effect Jan. 1, 2027, rerouting about 451 tonnes per day",
+  "2026-12-26#5": "Korean battery makers retool US EV battery lines for grid storage as AI power demand rises",
+  "2026-12-27#1": "UniUni shuts down in Canada a week after its U.S. exit, completing the parcel carrier's collapse",
+  "2026-12-27#2": "New Inner Mongolia plant expands China's capacity to make SF6, the most potent greenhouse gas",
+  "2026-12-27#3": "Research roundup: US data-center electricity could reach 9.5–15.3% of national demand by 2030, with water needs rising sharply",
+  "2026-12-27#4": "Japan commits ¥370 billion ($2.3 billion) over five years to deep-sea rare earth mud near Minamitori Island",
+  "2026-12-27#5": "DHL Express doubles SAF offtake with SAF One to 500,000 tons from a planned Indian plant"
+ },
+ "dataset_candidates": [
+  {
+   "name": "Eurostat Comext trade database",
+   "mentions": 5
+  },
+  {
+   "name": "Trase supply chain data",
+   "mentions": 5
+  },
+  {
+   "name": "Global Forest Watch tree cover loss data",
+   "mentions": 4
+  },
+  {
+   "name": "NESO Transmission Entry Capacity (TEC) Register",
+   "mentions": 3
+  },
+  {
+   "name": "Eurostat packaging waste statistics (env_waspac)",
+   "mentions": 3
+  },
+  {
+   "name": "CISA ICS security advisories",
+   "mentions": 2
+  },
+  {
+   "name": "EIA weekly retail on-highway diesel prices",
+   "mentions": 2
+  },
+  {
+   "name": "Eurostat Comext monthly trade data",
+   "mentions": 2
+  },
+  {
+   "name": "PJM annual Load Forecast Report",
+   "mentions": 2
+  },
+  {
+   "name": "Net Zero Tracker company target database",
+   "mentions": 2
+  },
+  {
+   "name": "Global Forest Watch tree cover loss",
+   "mentions": 2
+  },
+  {
+   "name": "PJM Independent Market Monitor State of the Market reports",
+   "mentions": 2
+  },
+  {
+   "name": "IMO Data Collection System (DCS) fuel consumption reports",
+   "mentions": 2
+  },
+  {
+   "name": "Drewry World Container Index",
+   "mentions": 2
+  },
+  {
+   "name": "Shanghai Containerized Freight Index (SCFI)",
+   "mentions": 2
+  },
+  {
+   "name": "CBP Withhold Release Orders and Findings list",
+   "mentions": 2
+  }
+ ]
+}
