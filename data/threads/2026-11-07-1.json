@@ -31,6 +31,13 @@
     "2026-12-19#4"
    ],
    "note": "The Dec. 17 PUCT meeting moved Batch Zero results six months later, to Oct. 8, 2027. The study now runs April–October 2027, commitments are due Dec. 7, 2027, and the transmission plan is due March 2028. The notes add that base load (72.8 GW) can resume energizing while studied load (107.3 GW) waits. The notes also downgrade the governor-transition and '1,800+ projects' claims to unverified and trace the 75 MW threshold to PGRR 145 (and possibly SB 6), not to Abbott's order."
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    "2026-12-28#1"
+   ],
+   "note": "The new article reports SoftBank-owned SB Energy's Dec. 18 claim of 3.34 GW base load and 2.76 GW studied load across three campuses. It is the first firm-level view of how Batch Zero classifications split capacity between energize-now and wait-for-study. The research notes now confirm Abbott's Nov. 3 election loss to Hinojosa, the Sept. 21 to Nov. 16 TCEQ permit pause, and a reported Dec. 19 reopening of energization approvals for base load."
   }
  ],
  "history": [
@@ -238,91 +245,157 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-19",
+   "brief": {
+    "title": "Texas data-center grid audit, Batch Zero delay and disclosure",
+    "summary": "Texas paused ERCOT grid connections for large data-center loads in August 2026 so the queue could be audited. The Dec. 10 audit disqualified 18 loads (11.2 GW) and left 344 loads (180.1 GW) in Batch Zero, ERCOT's first batch interconnection study. At the Dec. 17 PUCT meeting ERCOT pushed study results back six months to Oct. 8, 2027. Project-level disclosure is still largely blocked because few developers have consented.",
+    "origin": "Texas passed SB 6 in 2025; it is said to set rules for large loads of 75 MW or more, but this is unverified in the notes. In December 2025 ERCOT said it would move from project-by-project studies to a batch study. On June 18, 2026 the PUCT approved PGRR 145. That created Batch Zero, a one-time transitional study of existing requests from loads of 75 MW or more, sorted into base load, studied load or excluded, with results originally due April 9, 2027. Also in June 2026, Gov. Abbott urged regulators to protect existing Texans from the effects of data-center growth. On July 23, 41 developers sought exceptions to the eligibility rules. On Aug. 3, 2026 Abbott ordered a 'comprehensive verification and audit' of every queued data center and said failing projects should be denied a connection. The same day ERCOT paused Batch Zero and suspended energization approvals for data centers and crypto facilities of 75 MW or more. On Aug. 20 ERCOT told the PUCT that 6 loads (about 1.96 GW) aiming for Q1 2027 and 17 loads (about 6.87 GW) aiming for Q2 2027 faced delay. Abbott later issued a water order to the TWDB (Sept. 14) and ordered the TCEQ to pause all data-center permits (Sept. 21). That permit pause reportedly ended quietly before the audit finished.",
+    "causes": "Requested load far exceeds the grid. About 474 GW had been requested, roughly 90% of it data centers, against a record peak of about 91 GW. Much of that demand is speculative. Batch Zero aims to separate mature projects from speculative ones so that existing customers do not pay for unneeded transmission. An ERCOT survey, as reported, finds two-thirds of proposed sites, holding 61% of requested power, have no end-use customer. Water use, power bills, noise and lack of transparency drive local and political pressure. Developers cite confidentiality, especially about site locations. The timing is political: the 2027 legislative session opens in January, and a change of governor is reported but not verified.",
+    "actors": [
+     {
+      "name": "ERCOT",
+      "role": "Runs Batch Zero; filed the Dec. 10 audit and the Community Impact Report; set the new study schedule on Dec. 16–17",
+      "stake": "Plan transmission for load that is real, and supply credible data to policymakers"
+     },
+     {
+      "name": "PUC of Texas (Chairman Thomas Gleeson)",
+      "role": "Approved PGRR 145; oversees ERCOT; must approve an exemption from the April 9, 2027 deadline",
+      "stake": "Control large-load access and cost allocation"
+     },
+     {
+      "name": "Gov. Greg Abbott",
+      "role": "Ordered the August audit and the September TCEQ and TWDB actions; reportedly eased approvals in November (unverified)",
+      "stake": "Clean up the queue while protecting water and ratepayers"
+     },
+     {
+      "name": "Gina Hinojosa (reported governor-elect; unverified)",
+      "role": "Reportedly takes office in January 2027 and has pledged to limit or pause new data centers",
+      "stake": "Rein in data-center growth"
+     },
+     {
+      "name": "Data-center, hyperscaler and crypto developers (e.g., SB Energy)",
+      "role": "Defending queue positions; 18 disqualified; most declined consent to publish project data; SB Energy lists the pause as an SEC risk factor",
+      "stake": "Energize on schedule; avoid delay and disclosure"
+     },
+     {
+      "name": "Texas Legislature and residents/watchdogs",
+      "role": "Legislature convenes January 2027; watchdogs press for water, noise and power transparency",
+      "stake": "New statutory rules and public information"
+     }
+    ],
+    "status": "The Dec. 10 audit reviewed 252 projects. It qualified 234 (155.6 GW) and disqualified 18 (11,237 MW): 12 base-load projects (7.6 GW) and 6 studied-load projects (3.6 GW). The reasons were gaps in site control, equipment orders, customer contracts or financial security. Disqualified loads may reapply in a future batch. Counting 110 already-energized loads, 344 loads (180,072 MW) are in Batch Zero. Under the new schedule, prep work starts in January 2027, the study runs April to October 2027, and results are due Oct. 8, 2027. ERCOT expects to seek a PUCT exemption in February. Developers must post financial commitments by Dec. 7, 2027, and the final transmission plan is due in March 2028. Base load (72,776 MW) can resume energization once conditions are met. Studied load (136 loads, 107,296 MW) must wait for the study. Separately, ERCOT's Community Impact Report surveyed 465 facilities and analyzed 429 sites requesting 177.4 GW. As reported but not verified, 286 of those sites have no customer, and that survey group differs from the audit group. On disclosure, as of Dec. 3 only 6 of 400+ projects consented to publication; ERCOT plans to drop the location request and publish by January. Three items remain unverified: the reported 75 MW downsizing probe, the '1,800+ projects resumed' report, and the election result. Still open: the PUCT exemption, legislation and the treatment of loads under 75 MW.",
+    "watch": [
+     "January 2027: Legislature convenes; ERCOT publishes consent-limited project data on water, power and noise; Batch Zero prep work begins",
+     "February 2027: ERCOT asks the PUCT for an exemption from the April 9, 2027 deadline",
+     "Oct. 8, 2027: Batch Zero study results published (study runs April–October 2027)",
+     "Dec. 7, 2027: developer financial commitments due to keep allocated capacity; final transmission plan due March 2028"
+    ],
+    "research": [
+     {
+      "question": "Which readiness signals (customer contracts, site control, long-lead equipment orders, financial security) predict whether a large-load request survives screening, posts its commitment and is eventually energized? How much does each screen shrink the queue?",
+      "shock": "Dec. 10, 2026 audit disqualifications; Dec. 7, 2027 financial-commitment deadline",
+      "data": "ERCOT Batch Zero Verification and Audit Report (PUCT Project 59142); Sept. vs. Dec. qualified lists; Community Impact Report (429 sites); later energization records"
+     },
+     {
+      "question": "How does a six-month delay in interconnection studies change developers' operational choices, such as on-site generation, relocation out of ERCOT, or project withdrawal, and what does the delay cost them?",
+      "shock": "Aug. 3, 2026 energization pause; Dec. 17, 2026 rescheduling of results to Oct. 8, 2027 (base load vs. studied load treated differently)",
+      "data": "ERCOT queue snapshots and Aug. 20 delayed-load lists; base-load (72.8 GW) vs. studied-load (107.3 GW) cohorts; SEC risk-factor disclosures (e.g., SB Energy S-1)"
+     },
+     {
+      "question": "Do size thresholds and voluntary disclosure lead to strategic behavior, such as bunching just below 75 MW or selective opt-in to publishing water and noise data?",
+      "shock": "75 MW Batch Zero threshold (PGRR 145); ERCOT's December 2026 consent request (6 of 400+ agreed)",
+      "data": "ERCOT large-load interconnection queue reports; published consent-based dataset; bunching estimation around 75 MW"
+     }
+    ]
+   }
   }
  ],
  "brief": {
   "title": "Texas data-center grid audit, Batch Zero delay and disclosure",
-  "summary": "Texas paused ERCOT grid connections for large data-center loads in August 2026 so the queue could be audited. The Dec. 10 audit disqualified 18 loads (11.2 GW) and left 344 loads (180.1 GW) in Batch Zero, ERCOT's first batch interconnection study. At the Dec. 17 PUCT meeting ERCOT pushed study results back six months to Oct. 8, 2027. Project-level disclosure is still largely blocked because few developers have consented.",
-  "origin": "Texas passed SB 6 in 2025; it is said to set rules for large loads of 75 MW or more, but this is unverified in the notes. In December 2025 ERCOT said it would move from project-by-project studies to a batch study. On June 18, 2026 the PUCT approved PGRR 145. That created Batch Zero, a one-time transitional study of existing requests from loads of 75 MW or more, sorted into base load, studied load or excluded, with results originally due April 9, 2027. Also in June 2026, Gov. Abbott urged regulators to protect existing Texans from the effects of data-center growth. On July 23, 41 developers sought exceptions to the eligibility rules. On Aug. 3, 2026 Abbott ordered a 'comprehensive verification and audit' of every queued data center and said failing projects should be denied a connection. The same day ERCOT paused Batch Zero and suspended energization approvals for data centers and crypto facilities of 75 MW or more. On Aug. 20 ERCOT told the PUCT that 6 loads (about 1.96 GW) aiming for Q1 2027 and 17 loads (about 6.87 GW) aiming for Q2 2027 faced delay. Abbott later issued a water order to the TWDB (Sept. 14) and ordered the TCEQ to pause all data-center permits (Sept. 21). That permit pause reportedly ended quietly before the audit finished.",
-  "causes": "Requested load far exceeds the grid. About 474 GW had been requested, roughly 90% of it data centers, against a record peak of about 91 GW. Much of that demand is speculative. Batch Zero aims to separate mature projects from speculative ones so that existing customers do not pay for unneeded transmission. An ERCOT survey, as reported, finds two-thirds of proposed sites, holding 61% of requested power, have no end-use customer. Water use, power bills, noise and lack of transparency drive local and political pressure. Developers cite confidentiality, especially about site locations. The timing is political: the 2027 legislative session opens in January, and a change of governor is reported but not verified.",
+  "summary": "Texas paused ERCOT grid connections for large data-center loads in August 2026 to audit the queue. The Dec. 10 audit disqualified 18 loads (11.2 GW) and left 344 loads (180.1 GW) in Batch Zero, ERCOT's first batch interconnection study, whose results were reportedly pushed back to Oct. 8, 2027. Energization approvals have reportedly resumed for verified base-load projects, and developers such as SB Energy are now announcing their cleared capacity.",
+  "origin": "On June 20, 2025 Gov. Abbott signed SB 6. It directed the PUCT to set rules for connecting large loads to ERCOT, covering transmission planning, cost sharing, financial commitments, site control, disclosure of on-site generation and emergency curtailment. In December 2025 ERCOT said it would move from project-by-project studies to a batch study. On June 10, 2026 Abbott told the PUCT and ERCOT to shield homes and small businesses from data-center grid costs. On June 18, 2026 the PUCT approved Batch Zero (PGRR 145), a one-time study of existing requests from loads of 75 MW or more, sorted into base, studied or excluded. Classification was due Aug. 7 and results were originally due April 9, 2027. On Aug. 3, 2026 Abbott ordered a 'comprehensive verification and audit' of every queued data center, set no deadline, and said non-compliant projects 'must be denied' access. The audit covers subsidies, power and on-site generation, water and cooling, community impacts and ownership. The same day ERCOT said it would miss the Aug. 7 deadline, and it reportedly paused energization of loads of 75 MW or more. On Sept. 3 ERCOT gave provisional labels to 362 loads (194.3 GW). On Sept. 21 Abbott told the TCEQ to pause data-center permits. Abbott lost re-election to Gina Hinojosa on Nov. 3, and the TCEQ resumed permits on Nov. 16.",
+  "causes": "Requested load far exceeds the grid. About 474 GW had been requested, roughly 90% of it data centers, against a record peak of about 91 GW. Much of it is speculative or duplicate. As reported, an ERCOT survey found two-thirds of 429 proposed sites, holding 61% of requested power, have no end-use customer. Batch Zero screens on readiness (site control, equipment orders, contracts, financial security) so that existing customers do not fund unneeded transmission. Political pressure over household grid costs, water, noise and tax breaks shifted Abbott toward skepticism in mid-2026. The election of Hinojosa, who backs keeping approvals paused until new laws pass, and the January 2027 legislative session push developers to lock in positions.",
   "actors": [
    {
-    "name": "ERCOT",
-    "role": "Runs Batch Zero; filed the Dec. 10 audit and the Community Impact Report; set the new study schedule on Dec. 16–17",
-    "stake": "Plan transmission for load that is real, and supply credible data to policymakers"
+    "name": "ERCOT (CEO Pablo Vegas)",
+    "role": "Runs Batch Zero verification and the study; filed the Dec. 10 audit; set the revised schedule on Dec. 17",
+    "stake": "A credible, smaller queue to plan transmission around"
    },
    {
-    "name": "PUC of Texas (Chairman Thomas Gleeson)",
-    "role": "Approved PGRR 145; oversees ERCOT; must approve an exemption from the April 9, 2027 deadline",
+    "name": "PUC of Texas (Chair Thomas Gleeson)",
+    "role": "Implements SB 6; approved PGRR 145; rules on ERCOT waivers and the audit (docket 59142)",
     "stake": "Control large-load access and cost allocation"
    },
    {
-    "name": "Gov. Greg Abbott",
-    "role": "Ordered the August audit and the September TCEQ and TWDB actions; reportedly eased approvals in November (unverified)",
-    "stake": "Clean up the queue while protecting water and ratepayers"
+    "name": "Gov. Greg Abbott (outgoing)",
+    "role": "Ordered the August audit and the TCEQ permit pause; ended the permit pause after losing the election",
+    "stake": "Be seen protecting ratepayers and communities"
    },
    {
-    "name": "Gina Hinojosa (reported governor-elect; unverified)",
-    "role": "Reportedly takes office in January 2027 and has pledged to limit or pause new data centers",
+    "name": "Governor-elect Gina Hinojosa",
+    "role": "Takes office in January 2027 (date not confirmed); campaigned on keeping approvals paused until new laws pass",
     "stake": "Rein in data-center growth"
    },
    {
-    "name": "Data-center, hyperscaler and crypto developers (e.g., SB Energy)",
-    "role": "Defending queue positions; 18 disqualified; most declined consent to publish project data; SB Energy lists the pause as an SEC risk factor",
-    "stake": "Energize on schedule; avoid delay and disclosure"
+    "name": "Developers and hyperscalers (SB Energy, IREN, others)",
+    "role": "Defend queue positions; 18 loads disqualified; most declined to publish project data; SB Energy claims 3.34 GW base and 2.76 GW studied load",
+    "stake": "Energize on schedule and secure capacity before the rules tighten"
    },
    {
-    "name": "Texas Legislature and residents/watchdogs",
-    "role": "Legislature convenes January 2027; watchdogs press for water, noise and power transparency",
-    "stake": "New statutory rules and public information"
+    "name": "Texas Legislature (90th session) and TCEQ",
+    "role": "Bill prefiling opened Nov. 9 with data-center bills already filed; the TCEQ paused and then resumed permits",
+    "stake": "New statutory rules; environmental permitting"
    }
   ],
-  "status": "The Dec. 10 audit reviewed 252 projects. It qualified 234 (155.6 GW) and disqualified 18 (11,237 MW): 12 base-load projects (7.6 GW) and 6 studied-load projects (3.6 GW). The reasons were gaps in site control, equipment orders, customer contracts or financial security. Disqualified loads may reapply in a future batch. Counting 110 already-energized loads, 344 loads (180,072 MW) are in Batch Zero. Under the new schedule, prep work starts in January 2027, the study runs April to October 2027, and results are due Oct. 8, 2027. ERCOT expects to seek a PUCT exemption in February. Developers must post financial commitments by Dec. 7, 2027, and the final transmission plan is due in March 2028. Base load (72,776 MW) can resume energization once conditions are met. Studied load (136 loads, 107,296 MW) must wait for the study. Separately, ERCOT's Community Impact Report surveyed 465 facilities and analyzed 429 sites requesting 177.4 GW. As reported but not verified, 286 of those sites have no customer, and that survey group differs from the audit group. On disclosure, as of Dec. 3 only 6 of 400+ projects consented to publication; ERCOT plans to drop the location request and publish by January. Three items remain unverified: the reported 75 MW downsizing probe, the '1,800+ projects resumed' report, and the election result. Still open: the PUCT exemption, legislation and the treatment of loads under 75 MW.",
+  "status": "The Dec. 10 audit qualified 234 provisionally labeled loads (155.6 GW) and disqualified 18 (11,237 MW), mostly from the 'Advancing Large Load' pathway. Common failures were affiliate relationships, site control, long-lead equipment and financial security. ERCOT named none of the 18, and they may reapply later. Batch Zero now holds 344 loads (180,072 MW), including 110 already energized: about 72.8 GW base and 107.3 GW studied. Base load needs no further study. Studied load must be analyzed before megawatts are allocated. Per one trade outlet, base-load data centers could again get energization approvals from Dec. 19. DatacenterDynamics reports a revised schedule from the Dec. 17 PUCT meeting: the study runs April–October 2027, results are due Oct. 8, 2027, financial commitments are due Dec. 7, 2027, and the transmission plan is due March 2028. This is not checked against the PUC record. SB Energy announced that its Milam, Borden and Scurry campuses got 3.34 GW of base load, and Milam and Borden got 2.76 GW of studied load, for a headline 6.1 GW. This is a company claim. On disclosure, as reported, only 6 of 400+ projects consented to publish water, power and noise data, and ERCOT planned to publish by January without locations. Unverified items: the 75 MW downsizing probe (75 MW appears to be a pre-existing threshold, not one the audit created), the '1,800+ projects resumed' report (it may conflate the TCEQ permit restart), and the 429-site survey figures.",
   "watch": [
-   "January 2027: Legislature convenes; ERCOT publishes consent-limited project data on water, power and noise; Batch Zero prep work begins",
-   "February 2027: ERCOT asks the PUCT for an exemption from the April 9, 2027 deadline",
-   "Oct. 8, 2027: Batch Zero study results published (study runs April–October 2027)",
+   "January 2027: Legislature convenes and Hinojosa takes office; ERCOT's consent-limited water, power and noise data due; Batch Zero prep begins",
+   "Early 2027: PUCT action on ERCOT's exemption from the original April 9, 2027 results deadline",
+   "Oct. 8, 2027: Batch Zero study results (study runs April–October 2027), including SB Energy's studied-load allocation",
    "Dec. 7, 2027: developer financial commitments due to keep allocated capacity; final transmission plan due March 2028"
   ],
   "research": [
    {
-    "question": "Which readiness signals (customer contracts, site control, long-lead equipment orders, financial security) predict whether a large-load request survives screening, posts its commitment and is eventually energized? How much does each screen shrink the queue?",
+    "question": "Which readiness signals (customer contracts, site control, long-lead equipment orders, financial security, affiliate structure) predict whether a large-load request survives screening, posts its commitment and is eventually energized? How much does each screen shrink the queue?",
     "shock": "Dec. 10, 2026 audit disqualifications; Dec. 7, 2027 financial-commitment deadline",
-    "data": "ERCOT Batch Zero Verification and Audit Report (PUCT Project 59142); Sept. vs. Dec. qualified lists; Community Impact Report (429 sites); later energization records"
+    "data": "ERCOT Batch Zero Verification and Audit Report (PUCT docket 59142); Sept. 3 provisional vs. Dec. 10 qualified lists; later energization records"
    },
    {
-    "question": "How does a six-month delay in interconnection studies change developers' operational choices, such as on-site generation, relocation out of ERCOT, or project withdrawal, and what does the delay cost them?",
-    "shock": "Aug. 3, 2026 energization pause; Dec. 17, 2026 rescheduling of results to Oct. 8, 2027 (base load vs. studied load treated differently)",
-    "data": "ERCOT queue snapshots and Aug. 20 delayed-load lists; base-load (72.8 GW) vs. studied-load (107.3 GW) cohorts; SEC risk-factor disclosures (e.g., SB Energy S-1)"
+    "question": "How does differential delay (base load energizable now vs. studied load waiting until Oct. 2027) change developers' operational choices: phasing campuses, on-site generation, relocation or withdrawal?",
+    "shock": "Aug. 3, 2026 energization pause; Dec. 19, 2026 reopening for base load; Dec. 17 rescheduling of results",
+    "data": "Base (72.8 GW) vs. studied (107.3 GW) cohorts; firm announcements such as SB Energy's split by campus; SEC filings such as the IREN 10-K and SB Energy risk factors; TCEQ permit records"
    },
    {
-    "question": "Do size thresholds and voluntary disclosure lead to strategic behavior, such as bunching just below 75 MW or selective opt-in to publishing water and noise data?",
-    "shock": "75 MW Batch Zero threshold (PGRR 145); ERCOT's December 2026 consent request (6 of 400+ agreed)",
-    "data": "ERCOT large-load interconnection queue reports; published consent-based dataset; bunching estimation around 75 MW"
+    "question": "Do size thresholds and voluntary disclosure invite strategic behavior, such as bunching just below 75 MW or selective opt-in to publishing water and noise data?",
+    "shock": "75 MW Batch Zero threshold; ERCOT's December 2026 consent request (6 of 400+ agreed)",
+    "data": "ERCOT large-load queue reports; the consent-based dataset ERCOT publishes; bunching estimation around 75 MW"
    }
   ]
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-28",
  "items": [
   "2026-11-07#1",
   "2026-11-27#3",
   "2026-12-04#2",
   "2026-12-11#1",
   "2026-12-13#1",
-  "2026-12-19#4"
+  "2026-12-19#4",
+  "2026-12-28#1"
  ],
  "sources": [
-  "https://www.texaspolicyresearch.com/ercot-audit-raises-questions-about-data-center-pause/",
-  "https://hyperscapedigital.com/scorecard/explainers/ercot-batch-zero",
-  "https://interchange.puc.texas.gov/Documents/59142_52_1675838.PDF",
+  "https://www.akingump.com/en/insights/alerts/texas-pauses-data-center-interconnections-pending-statewide-audit",
+  "https://www.hklaw.com/en/insights/publications/2026/08/texas-gov-abbott-directs-data-center-audit",
+  "https://communityimpact.com/central-austin/texas-legislature/texas-to-pause-new-data-center-projects-until-audit-is-conducted-gov-abbott-says/",
   "https://www.troutman.com/insights/texas-hits-pause-on-data-center-grid-connections-amid-growing-oversight-push/",
-  "https://www.ercot.com/files/docs/2026/08/20/Batch-Zero-Verification-and-Audit-PUCT-Presentation.pdf",
-  "https://www.bracewell.com/resources/governor-abbott-orders-tceq-to-pause-all-permit-issuance-for-data-center-projects/",
-  "https://www.fox7austin.com/news/texas-pausing-permits-all-data-centers",
-  "https://www.dlapiper.com/en-us/insights/publications/2026/09/governor-abbott-expands-data-center-permitting-pause",
-  "https://www.houstonpublicmedia.org/articles/news/energy-environment/2026/09/21/562389/gov-abbott-orders-tceq-to-pause-environmental-permits-for-ai-crytocurrency-data-centers-until-audit-is-complete/",
-  "https://www.theenergymag.com/news/market-news/ercot-cut-large-load-audit-data-center",
-  "https://particle.news/story/ercot-clears-344-datacenter-projects-and-disqualifies-18",
-  "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+  "https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/",
+  "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000052/iren-20260630.htm",
+  "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/",
+  "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+  "https://thehill.com/policy/energy-environment/6228413-texas-resumes-data-center-permits/",
+  "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+  "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+  "https://epeconsulting.com/epe-intelligence/news/batch-zero-after-the-audit-what-180-gw-of-qualified-large-load-means-for-ercot-s-generation-outlook"
  ]
 }
