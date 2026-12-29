@@ -2245,9 +2245,10 @@
   "name": "NielsenIQ Retail Scanner Data (Kilts Center)",
   "first_seen": "2026-12-09",
   "items": [
-   "2026-12-09#3"
+   "2026-12-09#3",
+   "2026-12-29#3"
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-29"
  },
  "eu transaction log (eutl) installation-level compliance data": {
   "name": "EU Transaction Log (EUTL) installation-level compliance data",
@@ -2905,5 +2906,21 @@
    "2026-12-28#5"
   ],
   "last_seen": "2026-12-28"
+ },
+ "cleanview data center project tracker": {
+  "name": "Cleanview data center project tracker",
+  "first_seen": "2026-12-29",
+  "items": [
+   "2026-12-29#1"
+  ],
+  "last_seen": "2026-12-29"
+ },
+ "refed insights engine food waste data": {
+  "name": "ReFED Insights Engine food waste data",
+  "first_seen": "2026-12-29",
+  "items": [
+   "2026-12-29#3"
+  ],
+  "last_seen": "2026-12-29"
  }
 }

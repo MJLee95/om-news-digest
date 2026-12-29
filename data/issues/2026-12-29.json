@@ -1,0 +1,373 @@
+{
+ "intro": "Today's issue leans on energy: a quantified 2027 data-center load wave and a Virginia minimum-demand tariff for large loads that likely takes effect at the turn of the year. Rounding it out are California's 'sell by' label ban, a beverage-industry pooled renewable-procurement program for suppliers, and a 77% jump in lithium-ion battery recycling capacity.",
+ "items": [
+  {
+   "candidate_id": 77,
+   "headline": "About 500 US data centers slated for 2027 could draw nearly four times New York City's peak power demand",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.thecooldown.com/green-tech/us-data-centers-2027-power-demand/",
+   "summary": "About 500 US data centers due to open in 2027 could together draw nearly four times New York City's peak electricity demand. The figure comes from The Cool Down (Dec. 29, 2026), summarizing a Philadelphia Inquirer report that cites Cleanview CEO Michael Thomas. Half of the added demand sits in four states: Texas, Virginia, Ohio and Louisiana. Construction is under way in 39 states, and a typical project takes about 15 months to build.",
+   "background": "Existing US data centers have about 65 GW of combined capacity, which the article puts at 6.5 times NYC's peak demand. Cushman & Wakefield estimated in September that construction costs rose 21% over the prior two years. One Substack analysis puts the 2027 pipeline at about 500 facilities with almost 40 GW. Its author expects only about 25 GW of the planned 39 to come online. That is one analyst's view, and the GW figure was not confirmed in the Inquirer coverage.",
+   "problem": "Utilities, grid operators and regulators must plan generation and transmission for load that is uncertain in both size and timing. Voters reportedly rejected data center proposals almost everywhere they appeared on 2026 midterm ballots. Incoming Democratic governors in Texas and Ohio have promised development pauses. Several large AI facilities planned for 2028 or later are no longer expected to open, and financing for unfunded projects has tightened. Overbuilding risks stranded grid assets borne by other ratepayers, while underbuilding risks reliability problems and lost investment.",
+   "where_why": "The friction sits in the interconnection and capacity-planning stage. Announced projects deliver a noisy signal: developers have an incentive to reserve capacity speculatively, and utilities cannot easily tell firm projects from options. Political risk, rising construction costs and tighter financing add attrition. Build times (about 15 months) are far shorter than grid build times, which creates a timing mismatch.",
+   "stakeholders": [
+    {
+     "name": "Data center developers and hyperscalers",
+     "stake": "Want fast, reliable power to open on schedule, and face rising costs and possible pauses"
+    },
+    {
+     "name": "Utilities and grid operators (e.g., ERCOT, PJM, Dominion)",
+     "stake": "Must size generation and transmission for uncertain load without stranding assets"
+    },
+    {
+     "name": "State governments and voters",
+     "stake": "Weigh tax and jobs benefits against bills, land use and local opposition; some promise moratoria"
+    },
+    {
+     "name": "Other ratepayers",
+     "stake": "May bear costs of grid buildout for load that never materializes"
+    }
+   ],
+   "hints": [
+    "Treat the gap between 'planned' (~39-40 GW) and 'expected online' (~25 GW) as a yield or attrition problem; random-yield capacity models may apply.",
+    "Gubernatorial transitions and ballot outcomes in Texas and Ohio offer variation in political risk for comparing project cancellations against states without pause pledges.",
+    "Consider how short facility build times versus long grid lead times shape optimal commitment timing for utilities."
+   ],
+   "data_leads": "LBNL 'Queued Up' and ERCOT large-load reports for queued load, EIA-860 for planned generation, PJM capacity auction results, and Cleanview project tracking if accessible.",
+   "keywords": [
+    "data center electricity demand",
+    "capacity investment under uncertainty",
+    "interconnection queues",
+    "siting moratorium",
+    "load forecasting"
+   ],
+   "dataset_candidates": [
+    "Cleanview data center project tracker"
+   ],
+   "datasets": [
+    "lbnl_queues",
+    "ercot_reports"
+   ],
+   "related": [
+    {
+     "title": "Application-Driven Learning: A Closed-Loop Prediction and Optimization Approach Applied to Dynamic Reserves and Demand Forecasting",
+     "journal": "Operations Research",
+     "year": 2024,
+     "url": "https://doi.org/10.1287/opre.2023.0565",
+     "cites": 65,
+     "why": "Builds forecasting models tailored to the cost of reserve decisions, relevant to how grid operators should forecast uncertain data-center load given asymmetric costs."
+    },
+    {
+     "title": "Transmission Capacity Allocation in Zonal Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/opre.2020.2082",
+     "cites": 31,
+     "why": "Studies transmission capacity allocation in zonal markets, a lens on where concentrated data-center load in a few states strains the network."
+    }
+   ],
+   "url": "https://www.thecooldown.com/green-tech/us-data-centers-2027-power-demand/",
+   "follows": [],
+   "source": "Yahoo Finance",
+   "date": "Dec 29"
+  },
+  {
+   "candidate_id": 82,
+   "headline": "Virginia's large-load tariff starts billing data centers on reserved capacity, not just actual use",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html",
+   "summary": "Starting on a Friday around the turn of the year (most likely Jan. 1, 2027; inferred from article dates, not confirmed), some Virginia data centers and other large Dominion Energy customers face minimum charges based on the power they reserve. For a customer reserving 100 MW, transmission and distribution charges are generally based on at least 85 MW, and generation charges on at least 60 MW. The charges apply under the new GS-5 rate class for customers with demand of at least 25 MW.",
+   "background": "The State Corporation Commission created GS-5 in its 2025 rate review. Its July 31 final order directed Dominion to propose ways of shifting more transmission costs to large users. Dominion testified that 139 customers met the GS-5 criteria, most of them data centers. By July 2025, Dominion had signed agreements with data centers requesting more than 40 GW, more than twice its entire system need at the time. A court opinion (issuing court not confirmed) held that eligible customers could still choose another supplier and that Dominion could charge them for infrastructure built to serve them. This tariff is separate from the data-center energy tax in Virginia's June 2026 budget deal.",
+   "problem": "Large-load customers have reserved far more capacity than they may use, and the utility builds infrastructure against those reservations. The minimum-charge design aims to make customers pay for what they reserve and protect other ratepayers from stranded costs. It may also change how much capacity data centers request, where they site, and whether they expand in Virginia.",
+   "where_why": "The problem arises at the contracting stage between utility and large load. Cheap capacity reservations create an option value for developers, which encourages over-reservation and inflates load forecasts. That is an information asymmetry and misaligned-incentive problem. Take-or-pay minimums (85% for T&D, 60% for generation) put part of the cost of forecast error back on the customer.",
+   "stakeholders": [
+    {
+     "name": "Data center operators in Virginia",
+     "stake": "Face higher fixed costs for unused reserved capacity; may trim reservations or shift growth elsewhere"
+    },
+    {
+     "name": "Dominion Energy",
+     "stake": "Wants cost recovery for infrastructure built for large loads and more accurate demand signals"
+    },
+    {
+     "name": "Virginia SCC",
+     "stake": "Must balance cost allocation fairness across customer classes with economic development"
+    },
+    {
+     "name": "Residential and small commercial ratepayers",
+     "stake": "Stand to avoid bearing stranded transmission and generation costs"
+    }
+   ],
+   "hints": [
+    "The design is a take-or-pay or reservation contract; supply-contract theory on capacity reservation with minimum-purchase commitments is a natural modeling lens.",
+    "Different minimum shares for T&D (85%) versus generation (60%) invite a question about why the cost of forecast error is split differently across grid layers.",
+    "Compare reserved-capacity requests and new large-load applications in Dominion territory with neighboring utilities or other states before and after the tariff."
+   ],
+   "data_leads": "Virginia SCC docket filings for Dominion's GS-5 class, EIA-861 utility sales by class, PJM load forecast reports, and LBNL queue data for siting shifts.",
+   "keywords": [
+    "large-load tariffs",
+    "cost pass-through",
+    "data center electricity demand",
+    "facility siting",
+    "load forecasting"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "state_puc",
+    "pjm_data"
+   ],
+   "related": [
+    {
+     "title": "That’s Not Fair: Tariff Structures for Electric Utilities with Rooftop Solar",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/msom.2020.0930",
+     "cites": 49,
+     "why": "Analyzes fairness in utility tariff structures when one customer group's behavior shifts costs to others, paralleling cost allocation between data centers and other ratepayers."
+    },
+    {
+     "title": "The Influence of Corporate Income Taxes on Investment Location: Evidence from Corporate Headquarters Relocations",
+     "journal": "Management Science",
+     "year": 2021,
+     "url": "https://doi.org/10.1287/mnsc.2020.3906",
+     "cites": 48,
+     "why": "Shows how state tax changes drive firms' location decisions, a template for testing whether large-load tariffs shift data-center siting."
+    }
+   ],
+   "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html",
+   "follows": [],
+   "source": "The Center Square",
+   "date": "Dec 28"
+  },
+  {
+   "candidate_id": 155,
+   "headline": "California's ban on 'sell by' food labels, in force since July 2026, standardizes date labels to two phrases",
+   "theme": "Food & Agriculture",
+   "original_url": "https://www.ksby.com/news/california-news/california-bans-sell-by-food-labels-to-cut-food-waste",
+   "summary": "A California law that took effect July 1, 2026 bans 'sell by' labels on food packaging. Manufacturers selling food in the state must now use standardized labels: 'Best if Used By' for peak quality and 'Use By' for safety. Manufacturers can choose either label or both. The goal is to reduce food waste; nearly 20% of the nation's food is wasted annually.",
+   "background": "Experts say 'sell by' dates tell retailers how long to keep products on shelves, not whether food is safe to eat. Consumers often treat them as safety deadlines and discard edible food. California food banks have also reported problems with 'sell by' labels. The law has been in force for about six months, so this is a natural experiment with some post-period data. The bill number, exemptions, grace periods and enforcement details were not confirmed.",
+   "problem": "Date labels sit at the intersection of manufacturer inventory policy, retailer shelf rotation and markdowns, and consumer discard behavior. Removing 'sell by' and splitting quality from safety could reduce household and food-bank waste. It could also shift how retailers decide when to pull, discount or donate products. Manufacturers also choose which label to print, which may itself be strategic.",
+   "where_why": "The friction is information asymmetry and miscommunication at the point of sale and in the home. A label meant for retailer stock rotation is read by consumers and donation intermediaries as a safety signal. Labeling discretion ('Best if Used By' versus 'Use By') leaves room for manufacturers to label conservatively to limit liability, which could undercut the waste goal.",
+   "stakeholders": [
+    {
+     "name": "Food manufacturers",
+     "stake": "Must relabel for California and choose between quality and safety labels, balancing liability against waste"
+    },
+    {
+     "name": "Grocery retailers",
+     "stake": "Lose an internal rotation cue; may change markdown, pull and donation practices and shrink"
+    },
+    {
+     "name": "Food banks",
+     "stake": "Could accept and redistribute more donated food if labels are clearer"
+    },
+    {
+     "name": "Consumers",
+     "stake": "May discard less edible food and spend less on groceries"
+    }
+   ],
+   "hints": [
+    "California versus other states, before and after July 2026, is a clean difference-in-differences setup for retail shrink, markdowns or donation volumes.",
+    "Which label manufacturers pick ('Use By' versus 'Best if Used By') by product category is itself an outcome worth modeling as a liability-versus-sales trade-off.",
+    "Perishable-inventory models with consumer-chosen expiration (consumers picking later dates) can be extended to ask how label wording changes pick-from-shelf behavior."
+   ],
+   "data_leads": "NielsenIQ retail scanner data (Kilts Center) for prices and markdowns, ReFED food-waste estimates, and California food bank donation records.",
+   "keywords": [
+    "household food waste",
+    "perishable inventory",
+    "eco-labeling",
+    "shrink",
+    "consumer choice"
+   ],
+   "dataset_candidates": [
+    "NielsenIQ Retail Scanner Data (Kilts Center)",
+    "ReFED Insights Engine food waste data"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Multiplicity in Product Expiration Dates and Food Waste in Grocery Retail Stores",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1287/msom.2023.0607",
+     "cites": 3,
+     "why": "Shows how multiple expiration dates on shelf drive consumer picking and expiration waste in grocery stores, the mechanism label wording may alter."
+    },
+    {
+     "title": "Determining maximum shipping age requirements for shelf life and food waste management",
+     "journal": "Production and Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1111/poms.13963",
+     "cites": 44,
+     "why": "Optimizes manufacturers' maximum shipping-age policies for shelf life and waste, linking upstream date policies to retail waste."
+    }
+   ],
+   "url": "https://www.ksby.com/news/california-news/california-bans-sell-by-food-labels-to-cut-food-waste",
+   "follows": [],
+   "source": "KBAK",
+   "date": "Dec 28"
+  },
+  {
+   "candidate_id": 54,
+   "headline": "REfresh Alliance launches group renewable-power buying for beverage suppliers, targeting 600 GWh by mid-2027",
+   "theme": "Sustainable Operations",
+   "original_url": "https://www.environmentenergyleader.com/articles/45720-refresh-alliance-beverage-supplier-renewable-cohorts",
+   "summary": "On Dec. 23, 2026, the REfresh Alliance announced a program that lets suppliers to Coca-Cola, Diageo, HEINEKEN and other drinks makers buy renewable electricity as a group. SE Advisory Services, Schneider Electric's consulting arm, runs the program. Targets are at least 600 GWh of renewable electricity in progress by mid-2027, at least two buying groups formed by end of March 2027, and more than 300 suppliers reached.",
+   "background": "A supplier's electricity use counts toward the beverage brand's Scope 3 emissions, so brands have reason to help suppliers decarbonize. This is the alliance's second program. Other members include Bacardi, Pernod Ricard, Primo Brands, Suntory Global Spirits and Whyte & Mackay. The Coca-Cola system alone has avoided more than 90,000 tons of CO2 through the alliance. SE Advisory Services has supported more than 1.5 TWh of group renewable purchases. Options include single- and multi-buyer PPAs, renewable energy certificates, tax credits and on-site generation.",
+   "problem": "Individual suppliers are often too small to sign PPAs on good terms, while brands need supplier emissions cuts they don't directly control. Aggregation can solve the scale problem but requires coordination among competitors and suppliers in different markets. Each participant still decides independently under competition-law safeguards. The 600 GWh is a target for projects 'in progress', not purchased power, and no savings or deals have been announced.",
+   "where_why": "The friction is upstream in multi-tier supply networks: a scale and transaction-cost barrier for small buyers in PPA markets, combined with misaligned incentives. The brand gains the Scope 3 credit while the supplier bears contract risk. Coordination is further limited by antitrust constraints and by the need for enough members in priority markets (Europe, US).",
+   "stakeholders": [
+    {
+     "name": "Beverage brands (Coca-Cola, Diageo, HEINEKEN, etc.)",
+     "stake": "Want credible Scope 3 reductions from suppliers they don't control"
+    },
+    {
+     "name": "Suppliers (packaging, ingredients, bottlers)",
+     "stake": "Could gain cheaper or steadier power prices but take on long-term contract risk"
+    },
+    {
+     "name": "SE Advisory Services (Schneider Electric)",
+     "stake": "Runs aggregation as an advisory business and seeks scale"
+    },
+    {
+     "name": "Renewable developers",
+     "stake": "Gain creditworthy aggregated offtake to finance projects"
+    }
+   ],
+   "hints": [
+    "Buyer-group formation resembles a coalition or cooperative-procurement game; ask what determines whether supplier cohorts reach critical mass.",
+    "Contrast PPAs (additionality, long-term risk) with unbundled RECs; which instruments suppliers pick connects to market-based emissions accounting debates.",
+    "Supplier overlap across competing brands (shared suppliers) raises a puzzle about who claims credit and whether aggregation creates spillovers."
+   ],
+   "data_leads": "CDP supply chain responses for supplier renewable use, SBTi target dashboard for brand and supplier targets, FactSet Revere for brand-supplier links, and BNEF corporate PPA deal tracker if available.",
+   "keywords": [
+    "supplier engagement",
+    "power purchase agreements",
+    "scope 3 disclosure",
+    "supplier emissions",
+    "market-based emissions accounting"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "cdp",
+    "factset_revere"
+   ],
+   "related": [
+    {
+     "title": "Organizing Buyer‐Side Scope 3 Governance: Sensemaking in Supply Network Decarbonization",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2026,
+     "url": "https://doi.org/10.1111/jscm.70032",
+     "cites": 1,
+     "why": "Studies how buying firms organize governance of supplier Scope 3 decarbonization, directly relevant to brand-led programs like REfresh."
+    },
+    {
+     "title": "Customer base environmental disclosure and supplier greenhouse gas emissions: A signaling theory perspective",
+     "journal": "Journal of Operations Management",
+     "year": 2023,
+     "url": "https://doi.org/10.1002/joom.1272",
+     "cites": 225,
+     "why": "Tests whether customers' environmental disclosure signals lead suppliers to cut GHG emissions, a mechanism collective procurement tries to strengthen."
+    }
+   ],
+   "url": "https://www.environmentenergyleader.com/articles/45720-refresh-alliance-beverage-supplier-renewable-cohorts",
+   "follows": [],
+   "source": "Environment+Energy Leader",
+   "date": "Dec 28"
+  },
+  {
+   "candidate_id": 128,
+   "headline": "IDTechEx: global lithium-ion battery recycling capacity grew 77% from 2024 to 2026",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.idtechex.com/en/research-article/lithium-ion-battery-recycling-capacity-grew-by-77-between-2024-and-2026/35654",
+   "summary": "Market intelligence firm IDTechEx reported on Nov. 24, 2026 that lithium-ion battery recycling capacity grew 77% between 2024 and 2026. It forecasts the recycling market growing from US$3.6 billion in 2027 to almost US$64 billion by 2047. The findings come from its report 'Lithium-ion Battery Recycling Market 2027-2047'.",
+   "background": "IDTechEx frames recycling as a way to diversify critical-material supply chains as countries become more protectionist. It also expects a growing emphasis on second-life batteries, which can be more cost-effective for pack-level batteries with lower-value cathodes. The underlying capacity figures (GWh or tonnes) and regional split were not available. The forecasts come from a firm that sells the report.",
+   "problem": "Recycling capacity is expanding quickly, but feedstock from end-of-life EV batteries arrives with long lags. Some batteries will go to second-life uses rather than recycling. Capacity could run ahead of available feedstock, leaving utilization low, while lower-value cathode chemistries weaken recycling economics.",
+   "where_why": "The friction sits in the reverse supply chain between end-of-life collection and material recovery. Investment decisions face uncertainty over feedstock timing, volume and chemistry, plus competition from reuse. Policy motives (supply security, protectionism) may push capacity beyond what market economics alone would support.",
+   "stakeholders": [
+    {
+     "name": "Battery recyclers",
+     "stake": "Need enough feedstock to keep new plants utilized and profitable"
+    },
+    {
+     "name": "Automakers and cell makers",
+     "stake": "Want secure, local secondary materials and end-of-life solutions"
+    },
+    {
+     "name": "Second-life battery firms",
+     "stake": "Compete with recyclers for retired packs, especially lower-value chemistries"
+    },
+    {
+     "name": "Governments",
+     "stake": "Seek critical-material supply security and domestic processing"
+    }
+   ],
+   "hints": [
+    "Capacity growing faster than end-of-life feedstock suggests a capacity-investment-under-uncertainty or utilization puzzle worth quantifying.",
+    "The reuse-versus-recycle choice by cathode chemistry is a natural setting for a closed-loop routing model.",
+    "Treat vendor forecasts critically: compare announced recycling capacity with realized throughput where data exist."
+   ],
+   "data_leads": "USGS Mineral Commodity Summaries for lithium, cobalt and nickel supply context; Benchmark or BNEF battery supply chain data (commercial); EIA-860 battery storage inventory for future second-life and retirement volumes.",
+   "keywords": [
+    "battery recycling",
+    "second-life batteries",
+    "capacity utilization",
+    "secondary materials",
+    "raw material security"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "usgs_minerals",
+    "battery_supply"
+   ],
+   "related": [],
+   "url": "https://www.idtechex.com/en/research-article/lithium-ion-battery-recycling-capacity-grew-by-77-between-2024-and-2026/35654",
+   "follows": [],
+   "source": "Engineer Live",
+   "date": "Dec 29"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 17,
+   "takeaway": "The paper asks how a manufacturer's decision to sell directly to consumers changes when its downstream retailer owns part of it. Using stylized models of non-controlling and controlling ownership stakes, it finds that partial vertical ownership reshapes equilibrium encroachment strategies, partly through a coordination effect relative to a fully decentralized chain.",
+   "connection": "Equity ties between supply-chain partners are a lever for aligning incentives, which echoes today's questions about brands steering supplier decarbonization (REfresh Alliance) and utilities' contracting with large loads.",
+   "title": "EXPRESS: Manufacturer Encroachment with Partial Vertical Ownership",
+   "journal": "Production and Operations Management",
+   "url": "https://doi.org/10.1177/10591478261521696"
+  }
+ ],
+ "thread_to_pull": "The 2027 data-center pipeline (~39-40 GW planned, perhaps ~25 GW realized) and Virginia's 85%/60% minimum charges are two views of one problem: reservations that overstate real demand. A take-or-pay design like GS-5 is a screening device, so check whether it shrinks the planned-versus-realized gap in Virginia compared with Texas or Ohio, where the political response is moratoria instead of pricing.",
+ "also": [
+  {
+   "title": "Sawmill Scraps Could Go to Waste as US Pulp Mills Brace for EUDR",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aU0NRLXJZUkQtWkZIX25yZTE1R0ZjSzBiSVhDcXN5MW9LaDE5Q1hrTTBVT2NWNWQwVG5tT2c1dVFqTjZBTHhyWDRwdF9OZFh1TXhIYjZHczZYUQ?oc=5",
+   "source": "Wood Central",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+   "url": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "US strikes put Cuba’s nickel and cobalt reserves in focus",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbnhVY3RwalgxV2tpUk9pSXA0QVowYmZHMFdPQ0hZS3oxd0FJT1NZemtFcmhOc2RpRXlaR2JfZzV6ODdlRUlLRWVtVEY2ODI2VmhNOUhWRjFkSHdNUTNF?oc=5",
+   "source": "Nation Thailand",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Carbon News Brief: Canada Drafts Green Rules for 45 Activities",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzaXJIc25nZDFaT2FfMlpHRHRSMm1JZTYwZ0lUUFNwVFBCb0Y0bExFUmdhc0tjdGRGb1JVTGYyWE1Gb1lfWkRjZzFYckZLdjAxYkdWS0dTWGI5al9nMHJBRXRNb1VEUQ?oc=5",
+   "source": "ESG News",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "Japan AI Data Center Plan Approved: Grid Forecast Covers Only About 4 of 15 GW Power Goal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGZuQ1hOMlMxSk5tUTZfUVlHNkYxMFI5UWE5bWhTRW1LcGg2M3A3Z3lKbUh1Q0lJQThfWXdUc21yTmk3bmRMQ3hON0Fyc3lXbV84Yk4yUFdKQkhZNTJFVEY4Q3YwclJYY2FORVBZdmF0aTFXdkFCLV9QOV9xVnlRbTlSbFoxNlBDS0lqa2VSWDlva25BcEFORWpBS0RJenhLM1pES0pCWXpjekZ6RHUzWlgtQzRna1ZEYVN4RFhBZHlMWTFXWGMyVXYyQXRKWFhtWUZ3V2Jxaw?oc=5",
+   "source": "Tech Times",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}
