@@ -1,0 +1,421 @@
+{
+ "intro": "Today's issue covers five operational shocks from 29–30 December 2026. Italy has pulled out of an EU AI gigafactory bid over thin demand. The EU deforestation rules now apply, and California has conditionally approved its packaging EPR plan. Samsung SDI is taking full control of a US battery plant that is pivoting to storage. And uneven state enforcement of English-proficiency rules is sidelining truck drivers.",
+ "items": [
+  {
+   "candidate_id": 87,
+   "headline": "Italy skips EU AI gigafactory funding deadline, citing doubts about demand for compute",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+   "summary": "Bloomberg reported on Dec. 29, citing people familiar with the matter, that an Italian consortium will not apply for EU AI gigafactory funding before the Dec. 30 deadline. The consortium is made up of the government, Telecom Italia and defense contractor Leonardo. The reason given is doubt that there is enough demand to justify the investment. Italy had considered bidding for one of three larger facilities, each with at least 100,000 chips and eligible for up to €1 billion in EU funding.",
+   "background": "The EU has pledged €10 billion in public funds to back new AI data centers that reserve computing capacity. Last July the European Commission issued a call for bids for up to seven AI gigafactories. Austria also did not submit a bid after Vienna initially expressed interest, according to Austrian broadcaster ORF. Reporting frames the pullback as a sign that the EU has few large domestic buyers of AI compute while the US and China pull ahead.",
+   "problem": "Building a public or semi-public AI facility is a large, lumpy, largely irreversible commitment, and the anchor demand for it is uncertain. A government-plus-incumbents consortium has to decide whether EU co-funding of up to €1 billion is worth the risk that the capacity sits underused. Choosing not to bid also cedes the option of hosting the facility to other member states. The story rests on unnamed sources: no one has spoken on the record, and it is unknown whether Italy will pursue a smaller facility or how many countries bid.",
+   "where_why": "The friction sits at the capacity-investment stage, before any siting or grid connection happens. Demand uncertainty is the core issue: it is unclear who the domestic buyers of large-scale compute will be. A coordination problem adds to it. A subsidy that reserves capacity does not by itself create offtakers, and each country's decision may depend on whether neighbouring countries build capacity that serves the same thin European demand.",
+   "stakeholders": [
+    {
+     "name": "Italian government",
+     "stake": "Wants AI sovereignty and industrial capability, but does not want to co-fund underused capacity"
+    },
+    {
+     "name": "Telecom Italia and Leonardo",
+     "stake": "Potential operators or anchor users who would carry the operational and utilization risk"
+    },
+    {
+     "name": "European Commission",
+     "stake": "Needs credible bids to place €10 billion and reach its target of up to seven gigafactories"
+    },
+    {
+     "name": "Other bidding member states",
+     "stake": "Face less competition for funding but the same question about demand"
+    },
+    {
+     "name": "European AI developers and compute buyers",
+     "stake": "Their scarce, uncertain demand determines whether reserved capacity is used"
+    }
+   ],
+   "hints": [
+    "Look at lumpy capacity investment with preemption versus coordination: does one country's withdrawal raise or lower the value of building elsewhere?",
+    "Compare a public program that reserves capacity with private hyperscaler builds; capacity-reservation contracts are a natural model family.",
+    "Puzzle: US news is dominated by data-center overbuild and grid strain, while here the binding constraint seems to be demand, not power."
+   ],
+   "data_leads": "EuroHPC Joint Undertaking calls and selection announcements for AI factories and gigafactories, national bid announcements, and ENTSO-E or national grid connection requests for planned European data centers.",
+   "keywords": [
+    "capacity investment under uncertainty",
+    "facility siting",
+    "industrial policy",
+    "demand signaling",
+    "data center electricity demand"
+   ],
+   "dataset_candidates": [
+    "EuroHPC Joint Undertaking AI Factories selection results",
+    "ENTSO-E Transparency Platform"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Lumpy Capacity Investment and Disinvestment Dynamics",
+     "journal": "Operations Research",
+     "year": 2010,
+     "url": "https://doi.org/10.1287/opre.1100.0823",
+     "cites": 71,
+     "why": "Models when oligopolists race to add lumpy capacity versus coordinate, which fits countries competing for a fixed pool of gigafactory slots."
+    },
+    {
+     "title": "Dynamic Capacity Expansion for a Service Firm with Capacity Deterioration and Supply Uncertainty",
+     "journal": "Operations Research",
+     "year": 2008,
+     "url": "https://doi.org/10.1287/opre.1080.0522",
+     "cites": 46,
+     "why": "Studies dynamic capacity expansion for a telecom-style service firm under random demand, which is close to the problem facing an operator such as Telecom Italia."
+    }
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+   "follows": [],
+   "source": "Bloomberg.com",
+   "date": "Dec 29"
+  },
+  {
+   "candidate_id": 120,
+   "headline": "EU Deforestation Regulation takes effect for large and medium firms after a two-year delay; coffee faces a traceability test",
+   "theme": "Food & Agriculture",
+   "original_url": "https://www.comunicaffe.com/eu-deforestation-rules-kick-in-after-two-year-delay-reshaping-global-coffee-trade/",
+   "summary": "The EU Deforestation Regulation (EUDR) took effect on Dec. 30, 2026, after two postponements that delayed it by two years. Medium and large companies placing covered products on the EU market must now show that their goods are not linked to deforestation after Dec. 31, 2020 and were produced legally under the laws of the origin country. The rules cover cattle, cocoa, coffee, palm oil, rubber, soy and wood, plus derived products such as chocolate, leather, furniture and tyres.",
+   "background": "In coffee, the main responsibility falls on operators placing products on the EU market for the first time, especially importers. Simplifications adopted in 2025 eased paperwork for downstream operators such as roasters and distributors. Producing countries are preparing in different ways. Colombia has invested heavily in digital traceability. Indonesia has set up a government task force to help producers and smaller businesses. Uganda, whose leading coffee export market is the EU, is speeding up digitalisation of the sector. The law arrives after years of political resistance, delays and concessions.",
+   "problem": "Importers now carry legal liability for land-use facts several tiers upstream, often on smallholder plots they do not control. They can invest in geolocation and traceability, or they can drop suppliers and origins that are hard to verify. Doing the latter could shift sourcing toward origins that are already well documented and exclude smallholders. How strictly the law will be enforced at first, and how ready producing countries are, remain open questions.",
+   "where_why": "The friction sits at the first-placement link: the importer at the EU border. The importer must certify conditions at farm level across a fragmented multi-tier chain. Information asymmetry between farmers, cooperatives, exporters and importers combines with uneven public traceability infrastructure across origin countries. Because the 2025 simplifications put the regulatory burden on importers and eased it for roasters, verification costs are pushed upstream onto exporters and producers.",
+   "stakeholders": [
+    {
+     "name": "EU coffee importers (operators)",
+     "stake": "Bear the due diligence liability; could lose market access or face sanctions if traceability fails"
+    },
+    {
+     "name": "Smallholder coffee farmers",
+     "stake": "Risk exclusion if they cannot provide geolocation data"
+    },
+    {
+     "name": "Producing-country governments (Colombia, Indonesia, Uganda)",
+     "stake": "Want to protect export access through public traceability systems"
+    },
+    {
+     "name": "Roasters and distributors",
+     "stake": "Have lighter paperwork after 2025 but depend on importers for compliant supply"
+    },
+    {
+     "name": "EU regulators",
+     "stake": "Need credible enforcement after repeated concessions and delays"
+    }
+   ],
+   "hints": [
+    "The applicability date is a sharp shock. Compare EU import flows by origin and commodity with flows to non-EU destinations to look for trade diversion.",
+    "Agency theory applies to the multi-tier problem: who acts as the de facto verifier when the importer is legally liable?",
+    "Puzzle: countries with public traceability systems (for example Colombia) may gain EU market share at the expense of countries where mapping is still incomplete."
+   ],
+   "data_leads": "UN Comtrade and Eurostat Comext monthly import flows by origin for HS 0901 (coffee) and the other covered commodities, Trase commodity supply-chain maps, and national coffee board export records.",
+   "keywords": [
+    "deforestation",
+    "multi-tier traceability",
+    "mandatory due diligence",
+    "smallholder inclusion",
+    "trade diversion"
+   ],
+   "dataset_candidates": [
+    "Eurostat Comext monthly trade data",
+    "Trase supply chain data"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [
+    {
+     "title": "Sustainability in multi‐tier supply chains: Understanding the double agency role of the first‐tier supplier",
+     "journal": "Journal of Operations Management",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.jom.2015.11.001",
+     "cites": 754,
+     "why": "Explains when first-tier suppliers act as agents of the lead firm's sustainability compliance, which is the role EUDR effectively assigns to exporters and importers."
+    },
+    {
+     "title": "“I Am Because We Are”: The Role of Sub‐Saharan Africa's Collectivist Culture in Achieving Traceability and Global Supply Chain Resilience",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2024,
+     "url": "https://doi.org/10.1111/jscm.12330",
+     "cites": 57,
+     "why": "Examines how traceability is achieved among upstream actors in Ghanaian agri-food chains with few digital tools, which matches the smallholder coffee context."
+    }
+   ],
+   "url": "https://www.comunicaffe.com/eu-deforestation-rules-kick-in-after-two-year-delay-reshaping-global-coffee-trade/",
+   "follows": [
+    {
+     "id": "2026-12-23#3",
+     "label": "Dec 23 · EU Deforestation Regulation set to apply to large and medium firms from Dec. 30,"
+    },
+    {
+     "id": "2026-12-20#5",
+     "label": "Dec 20 · EU feed makers warn of soybean meal gaps as EUDR application date of 30 December"
+    },
+    {
+     "id": "2026-12-13#5",
+     "label": "Dec 13 · US ambassador urges the EU to exempt or simplify deforestation rules for low-ris"
+    }
+   ],
+   "source": "Comunicaffe International",
+   "date": "Dec 29"
+  },
+  {
+   "candidate_id": 1,
+   "headline": "CalRecycle conditionally approves California's SB 54 packaging EPR plan with 114 conditions to resolve within a year",
+   "theme": "Circular Economy",
+   "original_url": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/",
+   "summary": "On Dec. 28, 2026 CalRecycle announced conditional approval of the SB 54 packaging EPR program plan from Circular Action Alliance (CAA), effective Jan. 1, 2027. CAA has one year to resolve 114 conditions and win final approval, and must send monthly progress updates. CalRecycle says a conditional approval counts as an approval for producer compliance, so participating producers may keep selling covered material in California.",
+   "background": "Gov. Newsom signed SB 54 in 2022. CAA was chosen as the producer responsibility organization in 2024, final regulations were published in May 2026, and CAA submitted a draft plan in June 2026. The law's 2032 goals are a 25% cut in single-use plastic packaging and food service ware, a 65% recycling rate for those materials, and all covered packaging recyclable or compostable. SB 54 bars producers from listing EPR fees as a separate line item on receipts or invoices. In October the California Restaurant Association petitioned Sacramento County Superior Court to stop CAA from collecting SB 54 charges and to order refunds.",
+   "problem": "Producers have to make packaging design and material decisions for 2027 while the plan, and possibly its fee structure, is still being revised condition by condition. Active litigation adds uncertainty about whether the charges will stand. The ban on separate fee line items affects how costs pass through to buyers. Whether CAA can resolve all 114 conditions within a year is unverified.",
+   "where_why": "The friction sits at the governance link between the regulator, the single PRO, and producers. The regulator delegates program design to a producer-run organization, then disciplines it through conditions and rolling approvals. That creates regulatory uncertainty precisely when producers make long-lived packaging and sourcing choices. Litigation from downstream users such as restaurants adds legal risk. The line-item ban hides the cost signal from the people who ultimately pay it.",
+   "stakeholders": [
+    {
+     "name": "Circular Action Alliance (PRO)",
+     "stake": "Must resolve 114 conditions within a year or lose the plan's approved status"
+    },
+    {
+     "name": "Packaging producers and brand owners",
+     "stake": "Want legal certainty to keep selling in California and predictable fees to guide redesign"
+    },
+    {
+     "name": "CalRecycle",
+     "stake": "Must deliver the 2032 reduction and recycling targets through a delegated program"
+    },
+    {
+     "name": "California Restaurant Association and its members",
+     "stake": "Seek to stop the charges and get refunds; they absorb costs they cannot itemize"
+    },
+    {
+     "name": "Recyclers and composters",
+     "stake": "Depend on program funding and the infrastructure commitments in the plan"
+    }
+   ],
+   "hints": [
+    "Treat 2027 as a staggered-adoption setting: compare California with other state packaging EPR programs and with non-EPR states on packaging redesign.",
+    "Look at cost pass-through when fees cannot be shown as a line item: where does the incidence fall?",
+    "Conditional approval is an unusual regulatory instrument. A principal-agent model of a regulator overseeing a PRO could shed light on it."
+   ],
+   "data_leads": "CalRecycle SB 54 docket and the CAA plan with its conditions, state EPR program reports, Mintel GNPD packaging launch data for material changes, and Sacramento County Superior Court filings.",
+   "keywords": [
+    "extended producer responsibility",
+    "packaging regulation",
+    "eco-modulation",
+    "litigation risk",
+    "state environmental policy"
+   ],
+   "dataset_candidates": [
+    "CalRecycle SB 54 rulemaking and program plan documents"
+   ],
+   "datasets": [
+    "state_epr",
+    "mintel_gnpd"
+   ],
+   "related": [
+    {
+     "title": "E-waste Take-Back and Producer Eco-innovation: Empirical Analysis of State Regulations in the United States",
+     "journal": "Production and Operations Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1177/10591478251328587",
+     "cites": 16,
+     "why": "Uses staggered difference-in-differences across US state e-waste take-back laws to estimate effects on producer eco-innovation, a template for evaluating state packaging EPR."
+    },
+    {
+     "title": "Do E‐Waste Laws Create Behavioral Spillovers? Quasi‐Experimental Evidence from California",
+     "journal": "Production and Operations Management",
+     "year": 2020,
+     "url": "https://doi.org/10.1111/poms.13182",
+     "cites": 51,
+     "why": "Provides quasi-experimental evidence from California on spillovers from an e-waste fee law, which is relevant for the behavioural effects of SB 54."
+    }
+   ],
+   "url": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/",
+   "follows": [],
+   "source": "Packaging Dive",
+   "date": "Dec 29"
+  },
+  {
+   "candidate_id": 132,
+   "headline": "Samsung SDI to buy Stellantis' 49% stake in StarPlus Energy for ₩1 trillion as the Kokomo plant shifts toward storage batteries",
+   "theme": "Critical Minerals & Batteries",
+   "original_url": "https://www.koreaherald.com/article/10984583",
+   "summary": "On Dec. 30, 2026 Samsung SDI said it will buy Stellantis' 49% stake in StarPlus Energy (SPE), their US battery joint venture in Kokomo, Indiana, for 1 trillion won ($751 million), becoming the sole owner. The deal needs US Department of Energy approval and other customary closing conditions. Stellantis says the sale is part of a broader resolution of commercial and contractual matters.",
+   "background": "SPE was launched in 2022. It has already converted some EV battery lines to make batteries for energy storage systems. Alongside its nickel cobalt aluminum (NCA) lines, it has recently ramped up mass production of lithium iron phosphate (LFP) storage batteries. SPE will be Samsung SDI's second wholly owned North American battery base, after Synergy Cells. The two firms say they will keep a strategic partnership on battery supply and technical collaboration.",
+   "problem": "Capacity built in a joint venture with an automaker no longer matches the JV's original purpose as plant lines pivot from EV batteries to storage. Sole ownership lets Samsung SDI reallocate capacity, which its CEO described as wanting to 'optimize our US manufacturing operations'. The trade-off is that the automaker's captive supply link becomes looser. The undisclosed 'commercial and contractual matters', the closing date, Stellantis' future supply from the plant and the effect on jobs are all unknown.",
+   "where_why": "The friction is in governance and capacity allocation at the cell-manufacturing stage. A JV designed around one buyer's EV demand creates misaligned incentives once that demand softens and another market, energy storage, offers better use of the capacity. Converting lines to LFP is a technology and product-mix switch that is easier to carry out under one owner.",
+   "stakeholders": [
+    {
+     "name": "Samsung SDI",
+     "stake": "Gains full control to redeploy US capacity toward energy storage and improve utilization"
+    },
+    {
+     "name": "Stellantis",
+     "stake": "Exits the capital commitment and settles contractual disputes, but relies on a partnership instead of ownership for battery supply"
+    },
+    {
+     "name": "US Department of Energy",
+     "stake": "Must approve the transaction"
+    },
+    {
+     "name": "Kokomo workforce and Indiana",
+     "stake": "Exposure to changes in plant use and employment, which have not been disclosed"
+    },
+    {
+     "name": "Storage developers and utilities",
+     "stake": "Potential new domestic supply of LFP storage cells"
+    }
+   ],
+   "hints": [
+    "Use vertical integration versus JV theory: when does a demand shift make shared ownership of dedicated capacity too costly?",
+    "Production flexibility under demand uncertainty is the lens for the EV-to-storage line conversions; compare with other US automaker-battery JVs.",
+    "Is the chemistry shift from NCA to LFP a capacity-retooling decision or a market-entry decision?"
+   ],
+   "data_leads": "Samsung SDI and Stellantis disclosures (DART and investor filings), EIA-860 data on US battery storage capacity additions to proxy storage demand, and Benchmark or BNEF cell plant capacity trackers (or DOE and press tracking of announced plants as a public alternative).",
+   "keywords": [
+    "battery storage",
+    "battery chemistry shift",
+    "vertical integration",
+    "capacity utilization",
+    "capital expenditure"
+   ],
+   "dataset_candidates": [
+    "Korea DART electronic disclosure filings"
+   ],
+   "datasets": [
+    "eia860",
+    "battery_supply"
+   ],
+   "related": [
+    {
+     "title": "Disruptive Innovation, Market Entry and Production Flexibility in Heterogeneous Oligopoly",
+     "journal": "Production and Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1111/poms.12995",
+     "cites": 40,
+     "why": "Models market entry and production flexibility under stochastic demand, which fits redeploying EV cell capacity into storage."
+    }
+   ],
+   "url": "https://www.koreaherald.com/article/10984583",
+   "follows": [],
+   "source": "The Korea Herald",
+   "date": "Dec 30"
+  },
+  {
+   "candidate_id": 18,
+   "headline": "English-proficiency out-of-service orders pass 38,400 in 18 months, with enforcement concentrated in a few states",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped",
+   "summary": "A FreightWaves analysis published Dec. 29, 2026 reports that English-proficiency out-of-service orders passed 38,400 by the end of December 2026. They were reinstated as out-of-service criteria on June 25, 2025. Texas and California account for more than a quarter of all such orders, with enforcement clustered along the southern border and the freight corridors feeding the mid-South. The count is of orders, not unique drivers: one order stops a truck for a single trip and does not revoke a license.",
+   "background": "English proficiency has been a driver qualification under 49 CFR 391.11 for decades, but CVSA removed it from the out-of-service criteria in 2015. An April 2025 executive order led to its reinstatement. Congress put the trigger into law through an appropriations act effective February 2026. In August 2026 FMCSA proposed codifying it, with comments closing in October. In the first half of 2025 there were 7,812 violations but only 33 out-of-service orders. In the second half of 2025 there were more than 12,000 orders. By March 19, 2026, FMCSA counted 60,399 violations and 19,045 orders, and the total passed 31,000 by the end of September. During the May 2026 International Roadcheck, English proficiency accounted for 361 orders, about 9% of driver out-of-service violations. Earlier reporting found California issued 8 such violations from May through September 2025 out of 176,074 inspections, and DOT withheld $40 million in safety funds from the state.",
+   "problem": "A federal labor-eligibility standard is applied through officer judgment at roadside inspections, and the intensity of enforcement varies widely by state. That turns a single rule into very different effective constraints on driver supply across corridors. The true capacity effect is unclear. About one in six flagged drivers was put out of service again at the next inspection, but no one knows how many distinct drivers are permanently off the road.",
+   "where_why": "The friction sits at the roadside inspection stage of truckload operations, where federal rules are implemented by state enforcement. Federal-state jurisdictional tension and enforcer discretion create geographic variation in how binding the rule is. Carriers face uncertainty about which drivers and lanes are exposed, while the out-of-service order itself disrupts individual trips.",
+   "stakeholders": [
+    {
+     "name": "Truck drivers with limited English proficiency",
+     "stake": "Lose trips and income, and face repeated stoppages"
+    },
+    {
+     "name": "Carriers, especially small fleets on southern border lanes",
+     "stake": "Face lost capacity, delays and compliance or hiring costs"
+    },
+    {
+     "name": "State enforcement agencies (e.g., Texas, California)",
+     "stake": "Choose how intensively to enforce; federal safety funding is at risk"
+    },
+    {
+     "name": "FMCSA and DOT",
+     "stake": "Want uniform enforcement and a finalized rule"
+    },
+    {
+     "name": "Shippers and freight brokers",
+     "stake": "Exposed to rate and service changes on affected corridors"
+    }
+   ],
+   "hints": [
+    "Differences in state enforcement intensity, plus the June 2025 reinstatement, could identify effects on lane-level capacity and spot rates.",
+    "There is a measurement puzzle: orders are not the same as unique drivers. Repeat out-of-service events could help separate a capacity shock from friction on individual trips.",
+    "Look at carrier responses such as vetting, reassigning drivers to lanes, or rerouting away from strict states."
+   ],
+   "data_leads": "FMCSA MCMIS roadside inspection and violation records by state, the Federal Register docket for the FMCSA rulemaking, BTS TransBorder freight flows for border lanes, and DAT or SONAR spot rates and tender rejections (with BTS or Cass indices as public alternatives).",
+   "keywords": [
+    "driver supply shock",
+    "regulatory enforcement",
+    "federal-state jurisdiction",
+    "freight rates",
+    "cross-border trucking"
+   ],
+   "dataset_candidates": [
+    "FMCSA MCMIS roadside inspection data"
+   ],
+   "datasets": [
+    "freight_rates",
+    "bts_transborder"
+   ],
+   "related": [
+    {
+     "title": "Shock and Awe: A Theoretical Framework and Data Sources for Studying the Impact of 2025 Tariffs on Global Supply Chains",
+     "journal": "Journal of Supply Chain Management",
+     "year": 2025,
+     "url": "https://doi.org/10.1111/jscm.12350",
+     "cites": 38,
+     "why": "Provides a framework and catalogue of data sources for studying a sudden 2025 US policy shock to supply chains, adaptable to this labor-side regulatory shock."
+    }
+   ],
+   "url": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped",
+   "follows": [],
+   "source": "FreightWaves",
+   "date": "Dec 29"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 4,
+   "takeaway": "The paper uses the 2020 McGirt v. Oklahoma ruling, which raised policy uncertainty in eastern but not western Oklahoma, in a difference-in-differences design. Firms sped up drilling and oil production under the uncertainty, and high-resolution spatial data show the environmental costs.",
+   "connection": "It is a template for how regulatory uncertainty, such as the conditional SB 54 approval or the repeatedly delayed EUDR, can trigger front-loading behavior before rules harden.",
+   "title": "Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2024.07354"
+  },
+  {
+   "candidate_id": 8,
+   "takeaway": "Studying well-level chemical disclosure in US fracking from 2011 to 2019, the paper looks at the trade-off between transparency for accountability and protecting proprietary process know-how through trade-secret redactions.",
+   "connection": "EUDR's geolocation and traceability requirements raise a similar tension: disclosure granular enough to prove deforestation-free sourcing can also expose supplier networks to rivals.",
+   "title": "Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2024.06060"
+  }
+ ],
+ "thread_to_pull": "Three of today's stories show a uniform rule colliding with uneven implementation capacity. EUDR depends on origin countries' traceability systems, SB 54 is being built condition by condition through a single PRO, and the English-proficiency rule depends on state enforcement choices. Comparing how firms respond when the binding constraint is enforcement or infrastructure, rather than the rule's text, could link these cases. Paper 4's uncertainty-driven acceleration offers one lens on what firms do in the meantime.",
+ "also": [
+  {
+   "title": "India’s $1.95 Billion Battery Cell Scheme Has Paid No Incentives",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjcUNmS1hrTE11SU1Vb1NVaE9mNDQzbXB5dXdmTFFfTkFrNlFJVHh5QTBGMWNZODBZUFc4WldmMllYc2U3TzRPQTE5a0laZHFhaUpuWi1hdldVUGE2S0ZmY01zdGk3TmU5M2RubWo3TkNrQQ?oc=5",
+   "source": "ESG News",
+   "theme": "Trade & Industrial Policy"
+  },
+  {
+   "title": "United Solar says audit traces Oman polysilicon back to quartz mines",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5VOXNvOERRNHFaRmFaOUhQZEw3RG1ONWhlaF9vcXQtX1EwSlM5SWtleEhrb3hMczNpd1pXTG1vdGRfR3RBZWpkVkxMZkFMNF85cERzZ00zTmdpQXluMEFId2dNN0dRS3lHcmhaZFpnbUhnZTVYZGZ1cUJlWTRfN2loQW1JNlNFTVZHSVRrbGNPTHJ5ZDdjNURoMTFjd0dsNTl2R3I2TnR3ZXRV?oc=5",
+   "source": "pv magazine Global",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
+   "url": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "UPS wins court order to recover 170K stranded parcels from UniUni",
+   "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Power auction spells higher bills for Ohio utility customers",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1NwQS13c1dkekFPdEdpWWpwallxVi11ZU5mWm05X1ltMy1OTVE5ajNxdGx6MXA1WlV0TzhfaDczMHVBWUNMeWdkTjdaS1MtelFzZVY1Z2Uwck13c0JhZ3NBQ1ZYSE5jSFZ4OTdMeDdKTmRTMkY5akRKMDg4MnJZc3JTZUFmSGpTQ1g0dmJ3QUF0QzFmTTZydlY1RzVZZ2JDNWVCdFRn?oc=5",
+   "source": "Ohio Capital Journal",
+   "theme": "Energy & AI Data Centers"
+  }
+ ]
+}

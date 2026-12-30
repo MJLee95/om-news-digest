@@ -500,9 +500,10 @@
    "2026-11-13#4",
    "2026-11-22#5",
    "2026-11-26#4",
-   "2026-12-23#3"
+   "2026-12-23#3",
+   "2026-12-30#2"
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-30"
  },
  "ghg protocol scope 2 public consultation responses": {
   "name": "GHG Protocol Scope 2 public consultation responses",
@@ -765,9 +766,10 @@
   "first_seen": "2026-11-01",
   "items": [
    "2026-11-01#3",
-   "2026-11-30#2"
+   "2026-11-30#2",
+   "2026-12-30#2"
   ],
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-30"
  },
  "trase supply chain soy trade data": {
   "name": "Trase supply chain soy trade data",
@@ -1039,9 +1041,10 @@
   "name": "ENTSO-E Transparency Platform",
   "first_seen": "2026-11-09",
   "items": [
-   "2026-11-09#1"
+   "2026-11-09#1",
+   "2026-12-30#1"
   ],
-  "last_seen": "2026-11-09"
+  "last_seen": "2026-12-30"
  },
  "nord pool day-ahead prices by bidding zone": {
   "name": "Nord Pool day-ahead prices by bidding zone",
@@ -2213,9 +2216,10 @@
   "name": "Korea DART electronic disclosure filings",
   "first_seen": "2026-12-08",
   "items": [
-   "2026-12-08#3"
+   "2026-12-08#3",
+   "2026-12-30#4"
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-30"
  },
  "cbp uyghur forced labor prevention act enforcement statistics": {
   "name": "CBP Uyghur Forced Labor Prevention Act enforcement statistics",
@@ -2922,5 +2926,29 @@
    "2026-12-29#3"
   ],
   "last_seen": "2026-12-29"
+ },
+ "eurohpc joint undertaking ai factories selection results": {
+  "name": "EuroHPC Joint Undertaking AI Factories selection results",
+  "first_seen": "2026-12-30",
+  "items": [
+   "2026-12-30#1"
+  ],
+  "last_seen": "2026-12-30"
+ },
+ "calrecycle sb 54 rulemaking and program plan documents": {
+  "name": "CalRecycle SB 54 rulemaking and program plan documents",
+  "first_seen": "2026-12-30",
+  "items": [
+   "2026-12-30#3"
+  ],
+  "last_seen": "2026-12-30"
+ },
+ "fmcsa mcmis roadside inspection data": {
+  "name": "FMCSA MCMIS roadside inspection data",
+  "first_seen": "2026-12-30",
+  "items": [
+   "2026-12-30#5"
+  ],
+  "last_seen": "2026-12-30"
  }
 }
