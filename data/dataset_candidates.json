@@ -2950,5 +2950,53 @@
    "2026-12-30#5"
   ],
   "last_seen": "2026-12-30"
+ },
+ "central electricity authority (india) daily generation reports": {
+  "name": "Central Electricity Authority (India) daily generation reports",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#3"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "wri aqueduct water risk atlas": {
+  "name": "WRI Aqueduct water risk atlas",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#3"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "miit whitelist of compliant battery recycling enterprises": {
+  "name": "MIIT whitelist of compliant battery recycling enterprises",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#4"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "smm scrap lead-acid battery price series": {
+  "name": "SMM scrap lead-acid battery price series",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#4"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "mts-k / tankerkönig german station-level fuel prices": {
+  "name": "MTS-K / Tankerkönig German station-level fuel prices",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#5"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "umweltbundesamt ghg quota (thg-quote) reports": {
+  "name": "Umweltbundesamt GHG quota (THG-Quote) reports",
+  "first_seen": "2026-12-31",
+  "items": [
+   "2026-12-31#5"
+  ],
+  "last_seen": "2026-12-31"
  }
 }

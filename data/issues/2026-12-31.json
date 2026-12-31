@@ -1,0 +1,365 @@
+{
+ "intro": "Today's issue covers an NRG gas plant built for a single hyperscaler, a Spectee report on how the Hormuz closure hit Japanese manufacturing, a reported water-driven shutdown at India's Parli power plant (details unverified), China's tighter battery-recycling oversight, and a January 2027 fuel-cost jump in Germany. Several items carry verification caveats, so check primary sources before building on specifics.",
+ "items": [
+  {
+   "candidate_id": 68,
+   "headline": "NRG to build $3.2B, 1.2 GW gas plant in Texas backed by 15-year PPA with unnamed AI hyperscaler",
+   "theme": "Energy & AI Data Centers",
+   "original_url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
+   "summary": "On December 30, 2026, NRG Energy announced a long-term PPA with an unnamed investment-grade cloud and AI hyperscaler to serve about 1 GW of new data center load. NRG will build, own and operate two combined-cycle gas units totaling 1.2 GW near Donie, Texas, next to the load, for about $3.2B. The roughly 200 MW not taken by the data center will be available to ERCOT. NRG expects about $500M a year in Adjusted EBITDA, a 12–15% pre-tax unlevered IRR, first power in late 2029 and full capacity by early 2030.",
+   "background": "This is the first project under NRG's 'Bring Your Own Power' data center strategy. It draws on equipment and construction slots from NRG's existing venture with GE Vernova and TIC (a Kiewit subsidiary), which matters when gas turbines are scarce. The PPA locks in expected earnings for 15 years from commercial operation. The plant will use dry cooling, which NRG says uses up to 96% less water than wet cooling. NRG is keeping its $3B buyback plan for 2026–27, and its shares rose 2.6% premarket.",
+   "problem": "Building generation co-located with one large customer shifts who carries capacity and fuel risk. The hyperscaler gets dedicated, firm supply. NRG gets contracted cash flows, but the plant's useful life far exceeds the 15-year contract. The grid receives only the ~200 MW surplus. The timeline still depends on project milestones and on ad valorem (property tax) agreements, and the buyer has not been named.",
+   "where_why": "The friction sits where large AI loads meet the shared grid and the generation build cycle. Data center load arrives faster than conventional interconnection and capacity additions can follow, and turbine and EPC capacity is scarce. A long bilateral contract plus pre-reserved equipment is the developer's answer to demand uncertainty and supply-chain lead times. Local tax negotiations add a siting constraint.",
+   "stakeholders": [
+    {
+     "name": "NRG Energy",
+     "stake": "Contracted 12–15% returns and about $375M a year in free cash flow, without disrupting its buybacks; exposed to post-contract merchant risk."
+    },
+    {
+     "name": "Unnamed hyperscaler",
+     "stake": "Firm, dedicated power for about 1 GW of load by 2029–30, avoiding grid queue delays."
+    },
+    {
+     "name": "ERCOT and Texas ratepayers",
+     "stake": "Gain about 200 MW of surplus capacity but may face reliability and cost effects from large co-located loads."
+    },
+    {
+     "name": "Local community and taxing authorities near Donie",
+     "stake": "About $500M in tax revenue over 35+ years and 3,000 construction jobs, which depend on the ad valorem agreements."
+    },
+    {
+     "name": "GE Vernova and TIC",
+     "stake": "Their reserved turbine and construction capacity is being converted into a firm order."
+    }
+   ],
+   "hints": [
+    "Capacity expansion under uncertainty: how does a 15-year offtake change the optimal size of the build? Note the deliberate 200 MW surplus.",
+    "Compare 'bring your own power' co-location with grid-connected PPAs for data centers: who bears fuel, stranding and reliability risk in each?",
+    "Event study on announcements of hyperscaler-backed generation deals; NRG's 2.6% premarket move is one data point."
+   ],
+   "data_leads": "ERCOT large-load interconnection reports, EIA-860 planned-generator inventory, NRG's 8-K press release on SEC EDGAR, and CRSP for announcement returns.",
+   "keywords": [
+    "data center electricity demand",
+    "power purchase agreements",
+    "capacity investment under uncertainty",
+    "gas turbines",
+    "facility siting"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "ercot_reports",
+    "eia860"
+   ],
+   "related": [
+    {
+     "title": "Generation Capacity Expansion in Imperfectly Competitive Restructured Electricity Markets",
+     "journal": "Operations Research",
+     "year": 2005,
+     "url": "https://doi.org/10.1287/opre.1050.0211",
+     "cites": 429,
+     "why": "Models generation capacity expansion in restructured markets under different competitive assumptions, a baseline for thinking about merchant versus contracted gas builds in ERCOT."
+    },
+    {
+     "title": "Strategic Investment in Renewable Energy Sources: The Effect of Supply Intermittency",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2017,
+     "url": "https://doi.org/10.1287/msom.2017.0621",
+     "cites": 202,
+     "why": "Analyzes the trade-off between investing in intermittent renewables and reliable gas capacity, relevant to why a firm-supply data center contract favors combined-cycle gas."
+    }
+   ],
+   "url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
+   "follows": [],
+   "source": "Reuters",
+   "date": "Dec 30"
+  },
+  {
+   "candidate_id": 29,
+   "headline": "Spectee report examines how the Hormuz closure, Chinese mineral export controls and chip shortages disrupted Japanese manufacturing in 2026",
+   "theme": "Supply Chain Resilience",
+   "original_url": "https://jp.ibtimes.com/spectee-publishes-report-hormuz-blockade-japans-wider-manufacturing-supply-disruptions-105624",
+   "summary": "On December 28, 2026, Tokyo-based supply-chain risk firm Spectee said it had published a report on three 2026 shocks to Japanese manufacturing: the effective closure of the Strait of Hormuz, Chinese export controls on critical minerals, and semiconductor shortages. The report's specific findings could not be verified from the available source.",
+   "background": "In April 2026, Spectee released a free 28-page white paper on how the Hormuz closure affected Japan's manufacturing supply chains, reflecting conditions as of April 5. A copy of that release dates the crisis from the US/Israeli strikes on Iran on February 28, 2026. It argued the closure exposed Japan's double dependence on the Middle East, for energy and for chemical raw materials. It is unclear whether the December report is new or an update of the April paper.",
+   "problem": "Japanese manufacturers faced several overlapping shocks at once: energy, petrochemical feedstocks, critical minerals and chips. That makes it hard to tell which shock caused which disruption, and to decide where buffers or alternative suppliers pay off.",
+   "where_why": "The vulnerability lies upstream, in concentrated sourcing through a single maritime chokepoint (Hormuz) and from a single policy-controlled supplier country (China's minerals). The shocks travel down through tiers that firms often cannot see, so disruptions surface late at final assemblers. Concentration and poor multi-tier visibility are the core frictions.",
+   "stakeholders": [
+    {
+     "name": "Japanese manufacturers",
+     "stake": "Production continuity and input costs across energy, chemicals, minerals and chips."
+    },
+    {
+     "name": "Middle Eastern energy and petrochemical suppliers",
+     "stake": "Ability to deliver through Hormuz, and the risk of losing Japanese share to alternative sources."
+    },
+    {
+     "name": "Chinese government and mineral exporters",
+     "stake": "Leverage from export controls weighed against buyers shifting to other suppliers."
+    },
+    {
+     "name": "Supply-chain risk vendors such as Spectee",
+     "stake": "Demand for monitoring and early-warning services."
+    }
+   ],
+   "hints": [
+    "Compounding disruptions: can effects be separated when chokepoint, export-control and chip shocks overlap in 2026?",
+    "Compare with the 2011 Great East Japan Earthquake as a benchmark for how Japanese supply networks propagate and recover from shocks.",
+    "Network lens: how does double dependence (energy plus chemical feedstock through the same chokepoint) create common-mode failure?"
+   ],
+   "data_leads": "UN Comtrade for Japanese imports of crude, naphtha and critical minerals by origin and month; Japanese firm disclosures and earnings calls; FactSet Revere for supplier tiers (public alternative: Compustat customer segments).",
+   "keywords": [
+    "chokepoint disruption",
+    "cascading disruptions",
+    "export controls",
+    "common-mode failure",
+    "semiconductor supply chain"
+   ],
+   "dataset_candidates": [],
+   "datasets": [
+    "un_comtrade",
+    "factset_revere"
+   ],
+   "related": [
+    {
+     "title": "Stock Market Reaction to Supply Chain Disruptions from the 2011 Great East Japan Earthquake",
+     "journal": "Manufacturing & Service Operations Management",
+     "year": 2019,
+     "url": "https://doi.org/10.1287/msom.2019.0777",
+     "cites": 191,
+     "why": "Measures stock-market reactions to supply chain disruptions from the 2011 Japanese earthquake, a direct methodological template for valuing the 2026 Japanese shocks."
+    },
+    {
+     "title": "Supply network disruption and resilience: A network structural perspective",
+     "journal": "Journal of Operations Management",
+     "year": 2014,
+     "url": "https://doi.org/10.1016/j.jom.2014.10.006",
+     "cites": 988,
+     "why": "Uses graph theory to show how network structure shapes disruption propagation, useful for mapping how Hormuz and mineral shocks moved through Japanese tiers."
+    }
+   ],
+   "url": "https://jp.ibtimes.com/spectee-publishes-report-hormuz-blockade-japans-wider-manufacturing-supply-disruptions-105624",
+   "follows": [],
+   "source": "International Business Times",
+   "date": "Dec 30"
+  },
+  {
+   "candidate_id": 110,
+   "headline": "Reported water-shortage shutdown at India's Parli thermal plant (unverified) revisits a long record of drought outages",
+   "theme": "Climate Risk & Adaptation",
+   "original_url": "",
+   "summary": "The Times of India reportedly says a water shortage has forced the Parli power plant to shut down, the first such disruption since 2019-20. The original article could not be located, so the date, affected units, lost megawatts and expected duration are all unconfirmed. Treat this item as a pointer to a recurring risk, not a confirmed event.",
+   "background": "Parli belongs to Maharashtra's state utility Mahagenco and sits in Beed district, in the drought-prone Marathwada region. Global Energy Monitor says it normally draws water from the Khadka dam and that units 1–5 have been retired. It has a long record of water-related shutdowns: February 2013, a long outage from mid-2015 into 2016, and 89 days fully shut in 2016 according to WRI. WRI also reports an average capacity factor of only 38% in 2013–16.",
+   "problem": "A thermal plant that depends on a single reservoir in a drought region keeps losing output when water runs short. That raises questions about whether siting, cooling technology and dispatch decisions price in water risk.",
+   "where_why": "The constraint arises at the cooling-water intake. Generation is limited by reservoir levels shared with farming and towns, not by fuel or demand. The underlying frictions are climate-driven supply variability, competing water uses, and a siting decision made before water risk was well understood.",
+   "stakeholders": [
+    {
+     "name": "Mahagenco",
+     "stake": "Lost generation and stranded capacity at a plant that is repeatedly idled."
+    },
+    {
+     "name": "Maharashtra electricity consumers and grid operator",
+     "stake": "Supply adequacy and the cost of replacement power during outages."
+    },
+    {
+     "name": "Marathwada farmers and municipal users",
+     "stake": "Access to the same scarce reservoir water."
+    }
+   ],
+   "hints": [
+    "Water as a binding capacity constraint: model plant dispatch under random water availability, a random-yield problem in a new setting.",
+    "Contrast with NRG's dry-cooling choice in Texas; cooling technology is a resilience decision as well as an environmental one.",
+    "Use the repeated outages (2013, 2015–16, 2019-20) as a panel to test whether drought exposure predicts capacity factor or retirement."
+   ],
+   "data_leads": "India's Central Electricity Authority daily generation and outage reports; Maharashtra reservoir storage data; WRI Aqueduct water-risk indicators; Global Energy Monitor plant tracker.",
+   "keywords": [
+    "data center water use",
+    "climate adaptation",
+    "capacity utilization",
+    "random yield",
+    "stranded assets"
+   ],
+   "dataset_candidates": [
+    "Central Electricity Authority (India) daily generation reports",
+    "WRI Aqueduct water risk atlas"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Climate Change, Firm Performance, and Investor Surprises",
+     "journal": "Management Science",
+     "year": 2023,
+     "url": "https://doi.org/10.1287/mnsc.2023.4685",
+     "cites": 849,
+     "why": "Links heat exposure to lower firm revenues and earnings surprises across 17,000 firms, a template for quantifying climate-driven operational losses like water-constrained generation."
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQUV3Vkd5Qmk3c2JMY1J2d0J3cU9ZYXpyNm1yUGxNckFaSmRyei1kbjBZeXo1T0ZNaXRmTV85aFRtX1lneFY5SC1JSjRSLThjWmVNZC0ycUFncnB0WEdpYmQxXzBTYWNvY1Q3aHRpcmF5eHNCN0ttYlVETUUzbFNHTmdWMk9lc3VQT0VRVVdfT1V0dGJQemswWDByY2QxeTE1NDJ6Z1ROSXVHS1hnbTgtTUZXY2pXR1hVLVdhWU5CMm1vZUZfWVRINC0wdG8wOEkwcGM4SzJ3dEh4N2JsSl8xSVdnZVozemVsSEhtYTJhTDZLNFZkdjdpRtIB_gFBVV95cUxPQWlwbjVNM2xQQ19oRkd0bzcxRlhxNWM5aElvdXNDU0hOLW9McFlqT3RVQ0ZvWHJhQXVoamhWUWl3RC1NYW5La3NlUnV1OU1YYmt5bUstN0lSWm9xQ0g2cTB3ek1zcUZtUmo0eHhNZTJEV0MyMWRsSFJhaVd3TTZaUHdHT0RCN2VPbFI5SjhGWDFZYzdFSThKeU5BNDFXY1ZGVm5TZkxfV04yM193YkhkV01PZDdCQXdkaTZRTEZUZ1ZFZF9lc3NFUFZab0E4Zm42NHhWd3h5RW1yb2JPelA5dmh1Q0g5SVZQVncxcWRqVDJPaHpXVWo3cWt5c3NUdw?oc=5",
+   "follows": [],
+   "source": "The Times of India",
+   "date": "Dec 30"
+  },
+  {
+   "candidate_id": 57,
+   "headline": "China government notice calls for tighter supervision of battery retirement, recycling and dismantling firms",
+   "theme": "Circular Economy",
+   "original_url": "https://news.metal.com/newscontent/SZYNN5UPUBGOO7ROFEP3NUSMWPEGSO6V5FAYY5I-china-boosts-circular-economy-tightens-scrap-battery-recycling-supervision",
+   "summary": "On December 30, 2026, Shanghai Metals Market summarized Article 9 of a Chinese government 'Notice' cited from gov.cn. The article calls for upgrading the circular economy industry and tapping 'urban mines', building large specialised recycling firms sector by sector, and using more recycled materials. It also calls for tighter supervision of companies that retire, recycle and dismantle batteries, and a strict crackdown on environmental violations. The Notice's title, issuing body, date and any numeric targets are not confirmed.",
+   "background": "China's Interim Measures for recycling retired EV batteries took effect April 1, 2026. A five-agency joint enforcement campaign against illegal battery recycling began April 27, 2026. SMM filed the item under its scrap lead-acid battery market update, so it is unclear whether the new language targets lead-acid batteries, lithium/EV batteries, or both.",
+   "problem": "Regulators want recycling to consolidate into large, compliant firms and want enforcement against polluting operators. Tighter oversight may squeeze informal and small recyclers that currently absorb much of the scrap flow. That could shift scrap prices, collection volumes and where recycling happens.",
+   "where_why": "The friction is in the reverse supply chain, at collection and dismantling, where informal operators can outbid compliant ones because they skip environmental costs. Weak monitoring and fragmented capacity create this misaligned incentive. Supervision and scale-building aim to close the cost gap through enforcement.",
+   "stakeholders": [
+    {
+     "name": "Licensed large-scale recyclers",
+     "stake": "Higher volumes and pricing power if informal competitors are squeezed out."
+    },
+    {
+     "name": "Informal and small dismantlers",
+     "stake": "Risk of closure or forced upgrading costs."
+    },
+    {
+     "name": "Battery makers and automakers",
+     "stake": "Recycled-material supply and compliance with take-back duties."
+    },
+    {
+     "name": "Chinese regulators",
+     "stake": "Environmental enforcement and resource security from urban mining."
+    }
+   ],
+   "hints": [
+    "Formal versus informal recycling competition: enforcement changes the cost advantage of the informal channel, a direct parallel to the energy-theft paper in today's issue.",
+    "Staggered policy rollout (April 2026 measures, April enforcement campaign, December notice) may support before/after comparisons in scrap prices or recycler entry and exit.",
+    "Check the scope question (lead-acid versus lithium) before building a design; the answer changes which markets are treated."
+   ],
+   "data_leads": "SMM scrap lead-acid and black-mass price series; MIIT list of compliant battery recycling firms (the 'whitelist'); UN Comtrade for scrap battery and recycled-metal trade flows.",
+   "keywords": [
+    "battery recycling",
+    "regulatory enforcement",
+    "reverse logistics",
+    "secondary materials",
+    "closed-loop supply chain"
+   ],
+   "dataset_candidates": [
+    "MIIT whitelist of compliant battery recycling enterprises",
+    "SMM scrap lead-acid battery price series"
+   ],
+   "datasets": [
+    "un_comtrade"
+   ],
+   "related": [],
+   "url": "https://news.metal.com/newscontent/SZYNN5UPUBGOO7ROFEP3NUSMWPEGSO6V5FAYY5I-china-boosts-circular-economy-tightens-scrap-battery-recycling-supervision",
+   "follows": [],
+   "source": "Shanghai Metals Market",
+   "date": "Dec 30"
+  },
+  {
+   "candidate_id": 45,
+   "headline": "German pump prices could rise by up to about 30 cents a litre in January 2027 as tax cut ends and GHG quota rises to 17.5%",
+   "theme": "Logistics Decarbonization",
+   "original_url": "https://esgnews.com/germany-fuel-prices-2027-ghg-quota/",
+   "summary": "The German fuel industry body en2x warned that petrol and diesel could rise sharply from January 1, 2027, by up to about 30 cents a litre by its estimate (ESG News cites 32 cents; other outlets cite 26–30). Several changes land on the same date. The temporary fuel tax cut (Tankrabatt) expires, adding back about 17 cents including VAT. The greenhouse-gas reduction quota for fuel suppliers rises from 12% to 17.5%. A CO2-price change adds about 1 cent.",
+   "background": "The GHG quota obliges fuel suppliers to cut the lifecycle emissions of the fuel they sell, for example by blending biofuels or buying credits. Its cost shows up in pump prices. The '12 o'clock rule', which limits when stations can raise prices, also lapses at year-end. A state maximum price from January 6 has been reported but is unconfirmed. en2x itself reportedly said the effect at the pump cannot yet be reliably calculated.",
+   "problem": "Fleets, shippers and consumers face a large, overlapping cost shock on a single date. That makes it hard to separate how much comes from tax reinstatement and how much from climate policy, and how fully suppliers pass the quota cost through.",
+   "where_why": "The cost enters upstream, at fuel suppliers, who carry the quota obligation. It then reaches haulers and consumers through retail prices, and changes in the rules on station price adjustments alter how quickly it arrives. The frictions are an uncertain quota compliance cost and pricing conduct at retail stations.",
+   "stakeholders": [
+    {
+     "name": "Fuel suppliers and en2x members",
+     "stake": "Quota compliance costs and how much of them can be passed through."
+    },
+    {
+     "name": "Trucking and logistics fleets",
+     "stake": "Higher diesel costs, fuel-surcharge renegotiation, and the case for alternative drivetrains."
+    },
+    {
+     "name": "German government",
+     "stake": "Climate targets weighed against political backlash over fuel prices."
+    },
+    {
+     "name": "Biofuel and credit providers",
+     "stake": "Higher demand from the step-up in the quota."
+    }
+   ],
+   "hints": [
+    "Several measures change at once on January 1, 2027, a natural experiment in cost pass-through; separating the tax piece from the quota piece is the identification puzzle.",
+    "Compare with neighbouring countries' pump prices, or with fuels and stations affected differently.",
+    "Watch for pre-buying behaviour by fleets in late December, and for how freight contracts' fuel surcharge clauses respond."
+   ],
+   "data_leads": "Station-level German fuel prices from the Markttransparenzstelle für Kraftstoffe (MTS-K, also via Tankerkönig); Umweltbundesamt GHG quota compliance reports.",
+   "keywords": [
+    "cost pass-through",
+    "fuel surcharges",
+    "pre-buy behavior",
+    "emissions standards",
+    "regulatory uncertainty"
+   ],
+   "dataset_candidates": [
+    "MTS-K / Tankerkönig German station-level fuel prices",
+    "Umweltbundesamt GHG quota (THG-Quote) reports"
+   ],
+   "datasets": [],
+   "related": [
+    {
+     "title": "Economic and Emissions Implications of Load-Based, Source-Based, and First-Seller Emissions Trading Programs Under California AB32",
+     "journal": "Operations Research",
+     "year": 2011,
+     "url": "https://doi.org/10.1287/opre.1110.0917",
+     "cites": 79,
+     "why": "Compares the economic and emissions effects of regulating carbon at different points in the supply chain, relevant to Germany placing the quota obligation upstream on fuel suppliers."
+    }
+   ],
+   "url": "https://esgnews.com/germany-fuel-prices-2027-ghg-quota/",
+   "follows": [],
+   "source": "ESG News",
+   "date": "Dec 29"
+  }
+ ],
+ "papers": [
+  {
+   "candidate_id": 0,
+   "takeaway": "Using utility micro-data and a structural model, the paper shows that when electricity theft is large (over 50% of the formal market in parts of Brazil), the option of migrating to informal use makes demand more price-elastic, which changes optimal utility pricing.",
+   "connection": "The same formal-versus-informal channel logic applies to China's battery-recycling crackdown, where enforcement targets the informal option that disciplines formal recyclers.",
+   "title": "Pricing and Informality: Evidence from Energy Theft in Brazil",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2025.00490"
+  },
+  {
+   "candidate_id": 16,
+   "takeaway": "Studying China's Green Audit of Outgoing Officials with a difference-in-differences design, the paper finds that tying officials' promotions to environmental performance lowered audit fees for high-polluting firms, especially in regions with departing officials and among less economically important or less state-owned firms.",
+   "connection": "It shows how China's political incentive design reaches firm behaviour, useful context for predicting how local enforcement of the new battery-recycling supervision might actually play out.",
+   "title": "Politicians’ Green Incentives and External Auditing",
+   "journal": "Management Science",
+   "url": "https://doi.org/10.1287/mnsc.2024.08575"
+  }
+ ],
+ "thread_to_pull": "Water and cooling run through two of today's stories. NRG chose dry cooling for its Texas plant, while Parli's recurring outages show what reservoir-dependent cooling costs in a drought region. As AI load drives new generation siting, cooling technology looks like a capacity-reliability decision as much as an environmental disclosure item. Separately, China's recycling crackdown and the Brazil energy-theft paper share one mechanism: enforcement that shrinks the informal channel changes demand elasticity and pricing in the formal one.",
+ "also": [
+  {
+   "title": "State clean energy policies leave a loophole for off-grid data centers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFBJMWR0UW13d0lFTTlIZTVMc3FZUXZWNXFlLWN6S3VOOGVLczgxODNoTm5Oa0JLZFVxcmlqbFk4Q3lCZ1pRWUd1ck04TkhDSlpsRFJ4bEdYUVV0YkxaLUJ5VjR1SE5RMVQ2eEx4VzdDRC00MElJNkRyWE9XUHR2LUZlMXlYYXotN1VvanMzbko0bm1BVWhNLXliT1otUzJmWVhrRll5dUFJUQ?oc=5",
+   "source": "Latitude Media",
+   "theme": "Energy & AI Data Centers"
+  },
+  {
+   "title": "Kesko Puts Supplier Emissions at Core of 2034 Climate Plan",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1UUo1UTdIVlg5STFISTRJLW9qWEIyczV1WGFxYncxNWFwQUdOcW4xZFcwR1hVbXFJdmZ4c252cmV3TkZ1TFZYNzk5cmVEbnFVLXZxeGFETllPUXE5TjAyeU9DOUFtRDJLc1R1SV9KTQ?oc=5",
+   "source": "ESG News",
+   "theme": "ESG & Disclosure"
+  },
+  {
+   "title": "Cuba's cobalt supply chain in the crossfire",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHltdkVITThpeG9ZWW5qZXdMT2xqV2ZrZVFyaWJLUmJLRnYxMFAzeXl4N21YYWRFTEhSTWk0S0xiVTRtb2xVeVJnbUlDUEliQWlISHpDSDg1czlRQ205c3J6ZXhBMUZteFRNNUIwOGgwVlA5eC1SQU5lYjVic01rbkE5bGRKWVB6c2xZTElaaDR0TVlaYXo2ZzQzblo2RWVTZmt5UzNCNTdhT1lpSjktbA?oc=5",
+   "source": "Metal Tech News",
+   "theme": "Critical Minerals & Batteries"
+  },
+  {
+   "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
+   "url": "https://www.freightwaves.com/news/reefer-capacity-is-breaking-away-from-van-and-higher-rates-arent-bringing-trucks-back",
+   "source": "FreightWaves",
+   "theme": "Supply Chain Resilience"
+  },
+  {
+   "title": "Snake River dam removal would raise shipping costs, emissions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaTl5dC1wdmxRalg2ZlZseVpUZXVvNkozTjg4VHJwcTZYYmVhTUVfYmxzNVpKU21GM19HT3VQaU1WMllpV1ViX1IwSWtNSkhaQThxTEc2cE1ZejRub2twdVdPR3RyNFM2N2xBQlhsYzBNNzZlNjlCRndBUEVFSktZMGJWSThLOWtPeFBlOTlkaGlSOUxKOFFIdWNVMDE2UQ?oc=5",
+   "source": "Capital Press",
+   "theme": "Trade & Industrial Policy"
+  }
+ ]
+}
